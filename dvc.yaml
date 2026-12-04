@@ -1,0 +1,282 @@
+stages:
+  freeze:
+    cmd: python -m ml.pipeline --stage 1
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/01.json
+    always_changed: true
+  inspect:
+    cmd: python -m ml.pipeline --stage 2
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/01.json
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/02.json
+  harmonize:
+    cmd: python -m ml.pipeline --stage 3
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/02.json
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/03.json
+    - data/interim/03.parquet
+  labels:
+    cmd: python -m ml.pipeline --stage 4
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/03.json
+    - data/interim/03.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/04.json
+    - data/interim/04.parquet
+  nulls:
+    cmd: python -m ml.pipeline --stage 5
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/04.json
+    - data/interim/04.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/05.json
+    - data/interim/05.parquet
+  decode:
+    cmd: python -m ml.pipeline --stage 6
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/05.json
+    - data/interim/05.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/06.json
+    - data/interim/06.parquet
+  syntax:
+    cmd: python -m ml.pipeline --stage 7
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/06.json
+    - data/interim/06.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/07.json
+    - data/interim/07.parquet
+  dedupe:
+    cmd: python -m ml.pipeline --stage 8
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/07.json
+    - data/interim/07.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/08.json
+    - data/interim/08.parquet
+  conflicts:
+    cmd: python -m ml.pipeline --stage 9
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/08.json
+    - data/interim/08.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/09.json
+    - data/interim/09.parquet
+  templates:
+    cmd: python -m ml.pipeline --stage 10
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/09.json
+    - data/interim/09.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/10.json
+    - data/interim/10.parquet
+  cross_source:
+    cmd: python -m ml.pipeline --stage 11
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/10.json
+    - data/interim/10.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/11.json
+    - data/interim/11.parquet
+  balance:
+    cmd: python -m ml.pipeline --stage 12
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/11.json
+    - data/interim/11.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/12.json
+    - data/interim/12.parquet
+  split:
+    cmd: python -m ml.pipeline --stage 13
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/12.json
+    - data/interim/12.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/13.json
+    - data/interim/13.parquet
+  heldout:
+    cmd: python -m ml.pipeline --stage 14
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/13.json
+    - data/interim/13.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/14.json
+    - data/interim/14.parquet
+    - data/processed/samples.parquet
+  load_db:
+    cmd: python -m ml.pipeline --stage 15
+    deps:
+    - ml/load_samples.py
+    - db/migrations/003_dataset_snapshots.sql
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/14.json
+    - data/processed/samples.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/15.json
+    always_changed: true
+  leakage:
+    cmd: python -m ml.pipeline --stage 16
+    deps:
+    - ml/pipeline.py
+    - data/manifest.csv
+    - reports/data/15.json
+    - data/processed/samples.parquet
+    - ml/source_io.py
+    - ml/preprocess.py
+    - ml/csic.py
+    - ml/split_dataset.py
+    - ml/profile_data.py
+    - ml/acquire.py
+    - config/label_map.yaml
+    outs:
+    - reports/data/16.json
+    - reports/data/leakage.md
+  train:
+    cmd: python -m ml.train
+    deps:
+    - data/processed/samples.parquet
+    - ml/train.py
+    - app/detection/rules.py
+    outs:
+    - models/pipeline.joblib
+    - models/metadata.json
+    metrics:
+    - reports/metrics/threshold_selection.json

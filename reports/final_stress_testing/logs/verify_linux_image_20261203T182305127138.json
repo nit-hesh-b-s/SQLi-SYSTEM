@@ -1,0 +1,14 @@
+{
+  "name": "verify_linux_image",
+  "started_utc": "2026-12-03T18:22:56.331973+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\docker_checks.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\docker_checks.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 8.7951,
+  "stdout": "{\"name\": \"docker_full_regression\", \"exit_code\": 0, \"duration_s\": 7.9827, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\docker_full_regression_20261203T182305045014.json\", \"stdout\": \"........................................................................ [ 62%]\\n............................................                             [100%]\\n-------------- generated xml file: /output/docker_regression.xml ---------------\\n116 passed in 5.55s\\n\", \"stderr\": \"\"}\nPackaged Linux image regression succeeded; frozen artifacts mounted read-only, QA database only.\n",
+  "stderr": ""
+}

@@ -1,0 +1,14 @@
+# Stress-test strategy
+
+1. Baseline: reproduce all 74 collected cases on a newly provisioned PostgreSQL 16.6 cluster. Record actual Python/package versions, current commit, ports and preserved-database digests.
+2. Contracts: use actual Pydantic limits (payload 0–4096; endpoint pattern; page limit 1–200; offset 0–100000; row version >=1; IDs >0 where specified). Treat specified 4xx defensive responses as expected. Probe coercion, numeric range, Unicode, malformed JSON and content types through the real application.
+3. Detection: eight implemented signature categories plus formatting/encoding/compound variants and benign terminology. Verify explanations and spans; report unsupported encodings and false positives as detector limitations unless a software invariant fails. No external target or active vulnerable-lab traffic.
+4. Frozen ML: independently verify trust hashes and compatible TF-IDF/Logistic Regression, finite deterministic predictions, bounded batches and safe model/metadata failure. Recompute authentic frozen test/held-out metrics without fitting or tuning; keep nine synthetic coverage fixtures separate.
+5. PostgreSQL/security: actual authentication, least privilege, RLS, keys/checks/cascades, append-only audit, atomic rollback, optimistic conflict, idempotency, all reports/views and data provenance. Use QA-only owner actions with rollback/cleanup.
+6. Live integration/load: independently running QA FastAPI/Streamlit use QA-only database and tokens. Exercise benign/suspicious/correlated/triage/investigation/restart/fallback workflows, then bounded request tiers and service recovery. Measure results rather than inventing a performance SLO.
+7. Browser: inspect all nine sections, perform meaningful controls, forms and mutations only on QA data. Normal services receive read-only checks. Record browser blockers separately from AppTest results.
+8. Data/DVC: hash original sources/artifacts, validate every stage's provenance and split leakage, and reproduce preprocessing in a separate workspace with original inputs read-only or copied. Never run the training stage or overwrite frozen outputs.
+9. Repairs: first save minimal reproducer, classify cause, then change only demonstrated defects and add corresponding regression tests. Preserve legitimate restrictions and rerun affected plus full suites.
+10. Final: compare normal database/model/data/source baseline, secret-scan new evidence and changed tracked files, verify laboratory stopped, preserve real failure receipts and report all blocked/N/A items explicitly.
+
+Every machine-recorded case must include ID, area, input, expected and actual outcome, status, evidence path and optional defect. Counters derive from final case records/JUnit, never estimates or sums of repeated suites. Stress cases use `run_mode=synthetic`; they are functional/load evidence and not authentic accuracy benchmarks.

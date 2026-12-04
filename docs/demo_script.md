@@ -1,0 +1,13 @@
+# 9-minute demonstration
+
+Use synthetic fixtures only. The normal services must pass /health and /_stcore/health first. Current container services are verified on API 8004/dashboard 8504; native fallback remains available. Keep the lab stopped outside its measured fixed comparison.
+
+1. **0:00â€“1:00 â€” ER and mapping.** Open er_diagram.md. Explain users, requests, per-version detections, alerts, incident_alerts M:N and immutable audit events. Show the partition-key composite PK.
+2. **1:00â€“2:00 â€” Schema and constraints.** Show database_schema.md, key/check/FK definitions, role/status constraints and idempotent seed test evidence. Explain nullable user FK and ON DELETE SET NULL.
+3. **2:00â€“3:00 â€” Benign and SQLi events.** Open dashboard Live Playground, enter a local analyst token from ignored configuration, submit coffee and the fixed tautology fixture. Observe linked IDs, explanation, hybrid mode (or explicitly disclosed rules fallback when artifacts are absent) and parameterized lookup result. Never paste credentials into payloads.
+4. **3:00â€“4:00 â€” Scenario.** Run `.venv/Scripts/python.exe scripts/with_docker_env.py .venv/Scripts/python.exe -m scripts.demo_simulation`. It sends ten localhost-only synthetic events, verifies nine linked alerts, one incident, triage and zero missing detections.
+5. **4:00â€“5:00 â€” Queue and workbench.** Filter open alerts, select a linked incident, load its timeline. Show a stale row_version returning 409 in test evidence. Explain why hidden assignees cannot be selected via a client-supplied role.
+6. **5:00â€“6:00 â€” Transactions and isolation.** Show rollback/audit failure evidence, the coordinated READ COMMITTED title counter anomaly, FOR UPDATE fix and observed SERIALIZABLE 40001 retry. Explain fifty parallel writes and duplicate-safe correlation.
+7. **6:00â€“7:00 â€” SQL analysis.** Show the six Analytics views, R05 rolling window, R06 endpoint rank and R07 chained timeline. Open actual before/after index plans; distinguish measured workload benefit from universal guarantees.
+8. **7:00â€“8:00 â€” Investigator and model lineage.** Open Facts/Hypotheses with event IDs. Demonstrate no arbitrary SQL tool exists. Model and Data shows actual source statuses; show actual D1/D2/D3/D4 evaluation scopes, denominators, baseline comparison and weak D4 performance.
+9. **8:00â€“9:00 â€” Evidence and limitations.** Open audit completeness screenshot and final_summary.md. Show the actual prevention CSV and isolation evidence; any repeated lab run requires the documented flag/profile and stops both lab containers afterwards.

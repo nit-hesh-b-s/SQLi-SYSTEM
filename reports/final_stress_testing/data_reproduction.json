@@ -1,0 +1,74 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "exit_code": 0
+    },
+    {
+      "stage": 2,
+      "exit_code": 0
+    },
+    {
+      "stage": 3,
+      "exit_code": 0
+    },
+    {
+      "stage": 4,
+      "exit_code": 0
+    },
+    {
+      "stage": 5,
+      "exit_code": 0
+    },
+    {
+      "stage": 6,
+      "exit_code": 0
+    },
+    {
+      "stage": 7,
+      "exit_code": 0
+    },
+    {
+      "stage": 8,
+      "exit_code": 0
+    },
+    {
+      "stage": 9,
+      "exit_code": 0
+    },
+    {
+      "stage": 10,
+      "exit_code": 0
+    },
+    {
+      "stage": 11,
+      "exit_code": 0
+    },
+    {
+      "stage": 12,
+      "exit_code": 0
+    },
+    {
+      "stage": 13,
+      "exit_code": 0
+    },
+    {
+      "stage": 14,
+      "exit_code": 0
+    },
+    {
+      "stage": 15,
+      "exit_code": 0
+    },
+    {
+      "stage": 16,
+      "exit_code": 0
+    }
+  ],
+  "raw_cache_archive_sha256": "82df1f621f4da529ce70832bf68beb8532350f7d79ad308841d5135a71aaa29d",
+  "processed_sha256": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "byte_identical_to_frozen_processed_data": true,
+  "training_stage_executed": false,
+  "workspace": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "original_data_unmodified": true
+}

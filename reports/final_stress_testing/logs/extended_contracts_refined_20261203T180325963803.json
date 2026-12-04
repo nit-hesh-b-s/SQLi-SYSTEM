@@ -1,0 +1,14 @@
+{
+  "name": "extended_contracts_refined",
+  "started_utc": "2026-12-03T18:03:18.144825+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\extended_cases.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\extended_cases.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 1,
+  "duration_s": 7.8179,
+  "stdout": "API-AUTH-INVALID-3 FAILED {'exception': 'AssertionError', 'message': \"(500, 'Internal Server Error')\"}\nDB-END-INTEGRITY-catalog FAILED {'exception': 'ProgrammingError', 'message': '(psycopg.errors.InsufficientPrivilege) permission denied for table catalog\\n[SQL: select count(*) from catalog]\\n(Background on this error at: https://sqlalche.me/e/20/f405)'}\n{\n  \"unique_cases\": 383,\n  \"VERIFIED\": 381,\n  \"FAILED\": 2\n}\n",
+  "stderr": ""
+}

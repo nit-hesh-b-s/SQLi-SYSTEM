@@ -1,0 +1,156 @@
+[
+  {
+    "name": "sqli-continuation-postgres-1",
+    "image_id": "sha256:557fea37a744d5f4c8faab304b0a90858b53ab119735a88c131fd19dab802f36",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-20T13:27:56.0400747Z",
+    "ports": {
+      "5432/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "55434"
+        }
+      ]
+    },
+    "restart_policy": "unless-stopped",
+    "networks": [
+      "sqli-continuation_default"
+    ],
+    "mounts": [
+      {
+        "destination": "/schema",
+        "read_only": true,
+        "type": "bind"
+      },
+      {
+        "destination": "/docker-entrypoint-initdb.d/01-init.sh",
+        "read_only": true,
+        "type": "bind"
+      },
+      {
+        "destination": "/var/lib/postgresql/data",
+        "read_only": false,
+        "type": "volume"
+      }
+    ],
+    "runtime_has_migration_url": false
+  },
+  {
+    "name": "sqli-continuation-api-1",
+    "image_id": "sha256:a7703e33e68b3e1781f1bfd827f5a5b9d373843ca9069fb52f3065de6ec35fa6",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-20T13:46:28.548791Z",
+    "ports": {
+      "8000/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "8004"
+        }
+      ]
+    },
+    "restart_policy": "unless-stopped",
+    "networks": [
+      "sqli-continuation_default"
+    ],
+    "mounts": [
+      {
+        "destination": "/project/models",
+        "read_only": true,
+        "type": "bind"
+      }
+    ],
+    "runtime_has_migration_url": false
+  },
+  {
+    "name": "sqli-continuation-dashboard-1",
+    "image_id": "sha256:a7703e33e68b3e1781f1bfd827f5a5b9d373843ca9069fb52f3065de6ec35fa6",
+    "state": "running",
+    "health": "healthy",
+    "started_at": "2026-11-20T13:46:34.356834084Z",
+    "ports": {
+      "8501/tcp": [
+        {
+          "HostIp": "127.0.0.1",
+          "HostPort": "8504"
+        }
+      ]
+    },
+    "restart_policy": "unless-stopped",
+    "networks": [
+      "sqli-continuation_default"
+    ],
+    "mounts": [],
+    "runtime_has_migration_url": false
+  },
+  {
+    "name": "sqli-continuation-model_registry-1",
+    "image_id": "sha256:a7703e33e68b3e1781f1bfd827f5a5b9d373843ca9069fb52f3065de6ec35fa6",
+    "state": "exited",
+    "health": null,
+    "started_at": "2026-11-20T13:46:22.242571865Z",
+    "ports": {},
+    "restart_policy": "no",
+    "networks": [
+      "sqli-continuation_default"
+    ],
+    "mounts": [
+      {
+        "destination": "/project/models",
+        "read_only": true,
+        "type": "bind"
+      },
+      {
+        "destination": "/project/data/processed",
+        "read_only": true,
+        "type": "bind"
+      }
+    ],
+    "runtime_has_migration_url": true
+  },
+  {
+    "name": "sqli-continuation-vuln_lab-1",
+    "image_id": "sha256:7a4150bb316640256dc0f612d9904537aaadab1fee22a0c705e5f455fc57ca63",
+    "state": "exited",
+    "health": "unhealthy",
+    "started_at": "2026-11-19T06:12:23.621184641Z",
+    "ports": {},
+    "restart_policy": "no",
+    "networks": [
+      "sqli-continuation_lab_internal"
+    ],
+    "mounts": [],
+    "runtime_has_migration_url": false
+  },
+  {
+    "name": "sqli-continuation-lab_postgres-1",
+    "image_id": "sha256:557fea37a744d5f4c8faab304b0a90858b53ab119735a88c131fd19dab802f36",
+    "state": "exited",
+    "health": "unhealthy",
+    "started_at": "2026-11-19T06:12:19.824707336Z",
+    "ports": {},
+    "restart_policy": "no",
+    "networks": [
+      "sqli-continuation_lab_internal"
+    ],
+    "mounts": [
+      {
+        "destination": "/docker-entrypoint-initdb.d/01-init.sql",
+        "read_only": true,
+        "type": "bind"
+      },
+      {
+        "destination": "/docker-entrypoint-initdb.d/02-password.sh",
+        "read_only": true,
+        "type": "bind"
+      },
+      {
+        "destination": "/var/lib/postgresql/data",
+        "read_only": false,
+        "type": "volume"
+      }
+    ],
+    "runtime_has_migration_url": false
+  }
+]

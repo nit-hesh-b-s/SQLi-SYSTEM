@@ -1,0 +1,21 @@
+{
+  "local_python": "3.12.14",
+  "packages": {
+    "fastapi": "0.115.6",
+    "uvicorn": "0.34.0",
+    "SQLAlchemy": "2.0.36",
+    "psycopg": "3.2.3",
+    "scikit-learn": "1.6.0",
+    "pandas": "2.2.3",
+    "streamlit": "1.41.1",
+    "dvc": "3.59.0",
+    "pytest": "8.3.4",
+    "ruff": "0.8.4",
+    "joblib": "1.4.2",
+    "alembic": "1.14.0"
+  },
+  "docker": "29.10.0 / 29.10.0",
+  "compose": "5.8.0",
+  "dependencies_copied": false,
+  "licensing_clearance": "No third-party runtime/dependency files included; versions are factual inventory, not a redistribution licence"
+}

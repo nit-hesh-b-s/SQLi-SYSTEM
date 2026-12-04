@@ -1,0 +1,17 @@
+.git
+.venv
+.tools
+.env
+data/raw
+data/interim
+data/processed
+data/dvc/*.json
+data/artifacts/*.zip
+models
+.dvc/cache
+reports/evidence_bundle
+reports/data/dedupe_log.csv
+reports/data/conflicts.csv
+reports/data/empty_rows.csv
+reports/data/overlap_*.csv
+__pycache__

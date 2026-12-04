@@ -1,0 +1,52 @@
+{
+  "persisted": false,
+  "cases": [
+    {
+      "case": "SYNTHETIC benign inference",
+      "result": {
+        "rule_score": 0.0,
+        "ml_score": 0.06482684423563174,
+        "risk_score": 0.038896106541379045,
+        "classification": "benign",
+        "decision": "ALLOW",
+        "reasons": {
+          "rules": [],
+          "fallback": null,
+          "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+        },
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+        "latency_ms": 720.1303000038024,
+        "mode": "hybrid"
+      }
+    },
+    {
+      "case": "SYNTHETIC tautology inference",
+      "result": {
+        "rule_score": 0.9,
+        "ml_score": 0.983028814367081,
+        "risk_score": 0.9498172886202487,
+        "classification": "sqli",
+        "decision": "REJECT",
+        "reasons": {
+          "rules": [
+            {
+              "id": "R01",
+              "category": "tautology",
+              "weight": 0.9,
+              "pattern": "\\bOR\\s+(['\\\"]?)(\\w+)\\1\\s*=\\s*(['\\\"]?)\\2\\3",
+              "span": [
+                2,
+                8
+              ]
+            }
+          ],
+          "fallback": null,
+          "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+        },
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+        "latency_ms": 4.716700001154095,
+        "mode": "hybrid"
+      }
+    }
+  ]
+}

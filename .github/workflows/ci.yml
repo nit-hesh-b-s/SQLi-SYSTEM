@@ -1,0 +1,32 @@
+name: quality
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16.6-bookworm
+        env:
+          POSTGRES_DB: sqli_test_ci
+          POSTGRES_USER: migration_login
+          POSTGRES_PASSWORD: ci-disposable-only
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U migration_login -d sqli_test_ci"
+          --health-interval 3s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r requirements.lock
+      - run: python scripts/bootstrap.py
+      - run: python -m scripts.ci_environment
+        env:
+          MIGRATION_DATABASE_URL: postgresql://migration_login:ci-disposable-only@127.0.0.1:5432/sqli_test_ci
+      - run: ruff check .
+      - run: pytest -q --junitxml=reports/ci-tests.xml
+      - run: docker build -t sqli-dbms:ci .
+      - run: dvc repro .ci/dvc.yaml --dry
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: evidence, path: reports/}

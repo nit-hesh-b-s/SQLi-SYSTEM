@@ -1,0 +1,17 @@
+{
+  "name": "full_regression_after_auth_fix",
+  "started_utc": "2026-12-03T18:04:29.765443+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=reports/final_stress_testing/regression_after_auth_fix.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=reports/final_stress_testing/regression_after_auth_fix.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 8.3867,
+  "stdout": "........................................................................ [ 79%]\n...................                                                      [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\regression_after_auth_fix.xml -\n91 passed in 7.02s\n",
+  "stderr": ""
+}

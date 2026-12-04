@@ -1,0 +1,17 @@
+{
+  "name": "data_stage_16",
+  "started_utc": "2026-12-03T18:02:06.420648+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m ml.pipeline --stage 16",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ml.pipeline",
+    "--stage",
+    "16"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 2.9628,
+  "stdout": "{\"input_rows\": 66705, \"pairs\": [{\"a\": \"adversarial\", \"b\": \"heldout\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"adversarial\", \"b\": \"test\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"adversarial\", \"b\": \"train\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"adversarial\", \"b\": \"val\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"heldout\", \"b\": \"test\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"heldout\", \"b\": \"train\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"heldout\", \"b\": \"val\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"test\", \"b\": \"train\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"test\", \"b\": \"val\", \"exact_overlap\": 0, \"template_overlap\": 0}, {\"a\": \"train\", \"b\": \"val\", \"exact_overlap\": 0, \"template_overlap\": 0}], \"output_rows\": 66705}\n",
+  "stderr": ""
+}

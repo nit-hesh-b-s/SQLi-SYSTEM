@@ -1,0 +1,17 @@
+{
+  "name": "final_native_regression",
+  "started_utc": "2026-12-03T18:22:11.318999+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=reports/final_stress_testing/final_regression.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=reports/final_stress_testing/final_regression.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 9.5931,
+  "stdout": "........................................................................ [ 62%]\n............................................                             [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\final_regression.xml -\n116 passed in 8.09s\n",
+  "stderr": ""
+}

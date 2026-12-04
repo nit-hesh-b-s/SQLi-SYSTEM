@@ -1,0 +1,5 @@
+rule_weight: 0.4
+ml_weight: 0.6
+flag: 0.35
+reject: 0.70
+status: initial defaults; validation tuning required before ML release

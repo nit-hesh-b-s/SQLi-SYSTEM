@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-20T15:08:57.783638+00:00",
+  "runtime_rows": 14,
+  "rows_outside_known_owned_synthetic_fixtures": 0,
+  "audit_detail_keys": [
+    "row_version"
+  ],
+  "training_tables_excluded": [
+    "labelled_samples",
+    "sample_snapshot_members"
+  ],
+  "dump_executed": false,
+  "backup_created": false,
+  "complete_hybrid_recovery_backup": false
+}

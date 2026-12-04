@@ -1,0 +1,21 @@
+{
+  "name": "compose_version",
+  "started_utc": "2026-12-03T17:53:42.058925+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker compose version",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "compose",
+    "version"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.3559,
+  "stdout": "Docker Compose version v5.8.0\n",
+  "stderr": ""
+}

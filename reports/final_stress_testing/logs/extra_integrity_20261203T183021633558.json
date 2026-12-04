@@ -1,0 +1,14 @@
+{
+  "name": "extra_integrity",
+  "started_utc": "2026-12-03T18:30:18.816161+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\extra_integrity_checks.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\extra_integrity_checks.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 2.8167,
+  "stdout": "[\n  {\n    \"id\": \"MODEL-ARTIFACT-untrusted_corruption\",\n    \"area\": \"ML inference\",\n    \"input\": {\n      \"artifact\": \"separate harmless invalid QA file\",\n      \"expected_digest_kind\": \"original anchor\"\n    },\n    \"expected\": \"Corruption or serialization rejected; rules fallback\",\n    \"actual\": {\n      \"mode\": \"rules\",\n      \"fallback\": \"model unavailable: ValueError\"\n    },\n    \"status\": \"VERIFIED\",\n    \"evidence\": \"reports/final_stress_testing/extra_integrity_checks.json\"\n  },\n  {\n    \"id\": \"MODEL-ARTIFACT-invalid_serialization\",\n    \"area\": \"ML inference\",\n    \"input\": {\n      \"artifact\": \"separate harmless invalid QA file\",\n      \"expected_digest_kind\": \"test-supplied digest\"\n    },\n    \"expected\": \"Corruption or serialization rejected; rules fallback\",\n    \"actual\": {\n      \"mode\": \"rules\",\n      \"fallback\": \"model unavailable: KeyError\"\n    },\n    \"status\": \"VERIFIED\",\n    \"evidence\": \"reports/final_stress_testing/extra_integrity_checks.json\"\n  },\n  {\n    \"id\": \"DB-CATALOG-AND-ROLE-ATTRIBUTES\",\n    \"area\": \"PostgreSQL\",\n    \"input\": {\n      \"source\": \"actual PostgreSQL 16 catalog\"\n    },\n    \"expected\": \"16 logical tables; keys/types/indexes saved; runtime roles non-superuser and no RLS bypass\",\n    \"actual\": {\n      \"logical_tables\": 16,\n      \"constraints\": 65,\n      \"indexes\": 29,\n      \"runtime_role_attributes_restricted\": true\n    },\n    \"status\": \"VERIFIED\",\n    \"evidence\": \"reports/final_stress_testing/postgres_catalog.json\"\n  }\n]\n",
+  "stderr": ""
+}

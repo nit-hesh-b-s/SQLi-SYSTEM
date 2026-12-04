@@ -1,0 +1,910 @@
+schema: '2.0'
+stages:
+  freeze:
+    cmd: python -m ml.pipeline --stage 1
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    outs:
+    - path: reports/data/01.json
+      hash: md5
+      md5: 1be27e787c9244108db37290b1c2635d
+      size: 110
+  inspect:
+    cmd: python -m ml.pipeline --stage 2
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/01.json
+      hash: md5
+      md5: 1be27e787c9244108db37290b1c2635d
+      size: 110
+    outs:
+    - path: reports/data/02.json
+      hash: md5
+      md5: 9c4019bd2b0105c99a26ec523c3de05c
+      size: 88
+  harmonize:
+    cmd: python -m ml.pipeline --stage 3
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/02.json
+      hash: md5
+      md5: 9c4019bd2b0105c99a26ec523c3de05c
+      size: 88
+    outs:
+    - path: data/interim/03.parquet
+      hash: md5
+      md5: 1bd775ced95daa40cd45ddc3d62c38d3
+      size: 5790366
+    - path: reports/data/03.json
+      hash: md5
+      md5: 716e69f6816b5666732d1d2889dfaf88
+      size: 54
+  labels:
+    cmd: python -m ml.pipeline --stage 4
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/03.parquet
+      hash: md5
+      md5: 1bd775ced95daa40cd45ddc3d62c38d3
+      size: 5790366
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/03.json
+      hash: md5
+      md5: 716e69f6816b5666732d1d2889dfaf88
+      size: 54
+    outs:
+    - path: data/interim/04.parquet
+      hash: md5
+      md5: 0b98f96dcd65ff5bf48036a46a7f07fd
+      size: 5790963
+    - path: reports/data/04.json
+      hash: md5
+      md5: 716e69f6816b5666732d1d2889dfaf88
+      size: 54
+  nulls:
+    cmd: python -m ml.pipeline --stage 5
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/04.parquet
+      hash: md5
+      md5: 0b98f96dcd65ff5bf48036a46a7f07fd
+      size: 5790963
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/04.json
+      hash: md5
+      md5: 716e69f6816b5666732d1d2889dfaf88
+      size: 54
+    outs:
+    - path: data/interim/05.parquet
+      hash: md5
+      md5: ef9dade8ee7126f0dff15cdfe3afad5b
+      size: 5792579
+    - path: reports/data/05.json
+      hash: md5
+      md5: 63cf1d4ba5e41b5ecd9d58f12027b727
+      size: 54
+  decode:
+    cmd: python -m ml.pipeline --stage 6
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/05.parquet
+      hash: md5
+      md5: ef9dade8ee7126f0dff15cdfe3afad5b
+      size: 5792579
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/05.json
+      hash: md5
+      md5: 63cf1d4ba5e41b5ecd9d58f12027b727
+      size: 54
+    outs:
+    - path: data/interim/06.parquet
+      hash: md5
+      md5: 50f830769d3a41307ba71ba057b45dac
+      size: 10125216
+    - path: reports/data/06.json
+      hash: md5
+      md5: 9012f1f368efe9583ca82a4088a75661
+      size: 54
+  syntax:
+    cmd: python -m ml.pipeline --stage 7
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/06.parquet
+      hash: md5
+      md5: 50f830769d3a41307ba71ba057b45dac
+      size: 10125216
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/06.json
+      hash: md5
+      md5: 9012f1f368efe9583ca82a4088a75661
+      size: 54
+    outs:
+    - path: data/interim/07.parquet
+      hash: md5
+      md5: a6d7f370006e460b0b0ed3d95d7868fe
+      size: 19064352
+    - path: reports/data/07.json
+      hash: md5
+      md5: 9012f1f368efe9583ca82a4088a75661
+      size: 54
+  dedupe:
+    cmd: python -m ml.pipeline --stage 8
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/07.parquet
+      hash: md5
+      md5: a6d7f370006e460b0b0ed3d95d7868fe
+      size: 19064352
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/07.json
+      hash: md5
+      md5: 9012f1f368efe9583ca82a4088a75661
+      size: 54
+    outs:
+    - path: data/interim/08.parquet
+      hash: md5
+      md5: 7661c833201bfc19068b285065e83f37
+      size: 12088659
+    - path: reports/data/08.json
+      hash: md5
+      md5: 887d7bd36681c040af05cdcd9c2e1934
+      size: 53
+  conflicts:
+    cmd: python -m ml.pipeline --stage 9
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/08.parquet
+      hash: md5
+      md5: 7661c833201bfc19068b285065e83f37
+      size: 12088659
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/08.json
+      hash: md5
+      md5: 887d7bd36681c040af05cdcd9c2e1934
+      size: 53
+    outs:
+    - path: data/interim/09.parquet
+      hash: md5
+      md5: 7661c833201bfc19068b285065e83f37
+      size: 12088659
+    - path: reports/data/09.json
+      hash: md5
+      md5: d3d8324da892fdade29120f7cb6b4f3f
+      size: 151
+  templates:
+    cmd: python -m ml.pipeline --stage 10
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/09.parquet
+      hash: md5
+      md5: 7661c833201bfc19068b285065e83f37
+      size: 12088659
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/09.json
+      hash: md5
+      md5: d3d8324da892fdade29120f7cb6b4f3f
+      size: 151
+    outs:
+    - path: data/interim/10.parquet
+      hash: md5
+      md5: e4a1e1e94f871f758fe3ee7e51146994
+      size: 16485306
+    - path: reports/data/10.json
+      hash: md5
+      md5: 9782ae3d79353ec303b1045769b0c424
+      size: 52
+  cross_source:
+    cmd: python -m ml.pipeline --stage 11
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/10.parquet
+      hash: md5
+      md5: e4a1e1e94f871f758fe3ee7e51146994
+      size: 16485306
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/10.json
+      hash: md5
+      md5: 9782ae3d79353ec303b1045769b0c424
+      size: 52
+    outs:
+    - path: data/interim/11.parquet
+      hash: md5
+      md5: d15a7ca786c6e9b30a7921a7c942c22d
+      size: 14979456
+    - path: reports/data/11.json
+      hash: md5
+      md5: 4db1ffb2269fd997b197bfc98b63f323
+      size: 52
+  balance:
+    cmd: python -m ml.pipeline --stage 12
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/11.parquet
+      hash: md5
+      md5: d15a7ca786c6e9b30a7921a7c942c22d
+      size: 14979456
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/11.json
+      hash: md5
+      md5: 4db1ffb2269fd997b197bfc98b63f323
+      size: 52
+    outs:
+    - path: data/interim/12.parquet
+      hash: md5
+      md5: d15a7ca786c6e9b30a7921a7c942c22d
+      size: 14979456
+    - path: reports/data/12.json
+      hash: md5
+      md5: 81d60511c6726f7d93ed81056110ed91
+      size: 202
+  split:
+    cmd: python -m ml.pipeline --stage 13
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/12.parquet
+      hash: md5
+      md5: d15a7ca786c6e9b30a7921a7c942c22d
+      size: 14979456
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/12.json
+      hash: md5
+      md5: 81d60511c6726f7d93ed81056110ed91
+      size: 202
+    outs:
+    - path: data/interim/13.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: reports/data/13.json
+      hash: md5
+      md5: 79ec9a86206358dd6577eb51055316cf
+      size: 422
+  heldout:
+    cmd: python -m ml.pipeline --stage 14
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/interim/13.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/13.json
+      hash: md5
+      md5: 79ec9a86206358dd6577eb51055316cf
+      size: 422
+    outs:
+    - path: data/interim/14.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: data/processed/samples.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: reports/data/14.json
+      hash: md5
+      md5: 85458a1816e58a389b7ac3e6f777f947
+      size: 52
+  load_db:
+    cmd: python -m ml.pipeline --stage 15
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: data/processed/samples.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: db/migrations/003_dataset_snapshots.sql
+      hash: md5
+      md5: 3be87daf3126cb74cf4a7b5283075b57
+      size: 1041
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/load_samples.py
+      hash: md5
+      md5: 7fc92deb7bd9e29323177c8ec5f16d6b
+      size: 4674
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/14.json
+      hash: md5
+      md5: 85458a1816e58a389b7ac3e6f777f947
+      size: 52
+    outs:
+    - path: reports/data/15.json
+      hash: md5
+      md5: 85458a1816e58a389b7ac3e6f777f947
+      size: 52
+  leakage:
+    cmd: python -m ml.pipeline --stage 16
+    deps:
+    - path: config/label_map.yaml
+      hash: md5
+      md5: aba7422f6cc91bf44ab8a343798e0e60
+      size: 203
+    - path: data/manifest.csv
+      hash: md5
+      md5: 5680e249d3e17bd713b113f3d8d6d573
+      size: 6965
+    - path: data/processed/samples.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: ml/acquire.py
+      hash: md5
+      md5: 1c3d9263f4876761b17c649640189124
+      size: 2645
+    - path: ml/csic.py
+      hash: md5
+      md5: f2fb957d360477841241912d38c4a8cb
+      size: 2287
+    - path: ml/pipeline.py
+      hash: md5
+      md5: 16970653a0d8c742ea1bd0d70815b037
+      size: 9145
+    - path: ml/preprocess.py
+      hash: md5
+      md5: 42e4e288ef1f365c4f92916aceac7613
+      size: 1649
+    - path: ml/profile_data.py
+      hash: md5
+      md5: 97616c8828834c14a699c168d5740784
+      size: 2918
+    - path: ml/source_io.py
+      hash: md5
+      md5: a50be8072e6669b1952fb12ecc59191a
+      size: 2222
+    - path: ml/split_dataset.py
+      hash: md5
+      md5: 40e98424e0f1685d294224b49a7ccaad
+      size: 2477
+    - path: reports/data/15.json
+      hash: md5
+      md5: 85458a1816e58a389b7ac3e6f777f947
+      size: 52
+    outs:
+    - path: reports/data/16.json
+      hash: md5
+      md5: cd5552cbdcb1bae3c003c6fa7fbd94bd
+      size: 1221
+    - path: reports/data/leakage.md
+      hash: md5
+      md5: 994002271373b47ae51a7fc2dcc96147
+      size: 1216
+  train:
+    cmd: python -m ml.train
+    deps:
+    - path: app/detection/rules.py
+      hash: md5
+      md5: 6573fff019c52c8ccb99f6792e33a021
+      size: 1650
+    - path: data/processed/samples.parquet
+      hash: md5
+      md5: 641e5504b4e3753aa9fc43ea1d1bd846
+      size: 14989972
+    - path: ml/train.py
+      hash: md5
+      md5: b01ad4d34f724d0d3ae9b09e569dacef
+      size: 6310
+    outs:
+    - path: models/metadata.json
+      hash: md5
+      md5: c347a684d913f3de8c905edb3f424b5c
+      size: 1122
+    - path: models/pipeline.joblib
+      hash: md5
+      md5: d9539f3ed7fc556d2ae7c4be9a3e2d03
+      size: 2534708
+    - path: reports/metrics/threshold_selection.json
+      hash: md5
+      md5: c347a684d913f3de8c905edb3f424b5c
+      size: 1122

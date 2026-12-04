@@ -1,0 +1,15 @@
+{
+  "name": "preserved_snapshot",
+  "started_utc": "2026-12-03T17:53:37.656902+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\bootstrap_qa.py snapshot",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\bootstrap_qa.py",
+    "snapshot"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 1.9969,
+  "stdout": "{\"preserved_database\": \"sqli\", \"version\": \"PostgreSQL 16.6 (Debian 16.6-1.pgdg120+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit\", \"counts\": {\"active_dataset\": 1, \"alerts\": 11, \"audit_log\": 72, \"catalog\": 2, \"data_sources\": 8, \"dataset_snapshots\": 1, \"detection_results\": 14, \"evaluation_metrics\": 255, \"incident_alerts\": 11, \"incidents\": 3, \"labelled_samples\": 66705, \"model_runs\": 3, \"principal_map\": 4, \"requests\": 14, \"sample_snapshot_members\": 66705, \"users\": 4}}\n",
+  "stderr": ""
+}

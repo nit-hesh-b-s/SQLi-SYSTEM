@@ -1,0 +1,18 @@
+{
+  "name": "select_verified_local_image",
+  "started_utc": "2026-12-03T18:23:33.373793+00:00",
+  "command": ".venv\\Scripts\\python.exe -m scripts.docker tag sqli-dbms:qa-20261203 sqli-dbms:local",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.docker",
+    "tag",
+    "sqli-dbms:qa-20261203",
+    "sqli-dbms:local"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.4875,
+  "stdout": "",
+  "stderr": ""
+}

@@ -1,0 +1,17 @@
+{
+  "name": "replica_cache_restore",
+  "started_utc": "2026-12-03T18:00:36.682423+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m dvc checkout raw_sources.dvc",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "dvc",
+    "checkout",
+    "raw_sources.dvc"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 1.5665,
+  "stdout": "A       data\\artifacts\\raw_sources.zip\n",
+  "stderr": ""
+}

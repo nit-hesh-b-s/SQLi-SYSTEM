@@ -1,0 +1,14 @@
+{
+  "name": "start_qa_services",
+  "started_utc": "2026-12-03T18:07:30.818555+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\start_services.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\start_services.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 5.6303,
+  "stdout": "QA api: loopback port 8016, health 200\nQA dashboard: loopback port 8516, health 200\nQA-only services ready; normal data and normal credentials unchanged; lab remains stopped.\n",
+  "stderr": ""
+}

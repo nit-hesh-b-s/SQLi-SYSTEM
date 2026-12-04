@@ -1,0 +1,390 @@
+{
+  "incident": {
+    "incident_id": 1,
+    "title": "Correlated SQLi activity",
+    "severity": "high",
+    "status": "escalated",
+    "assigned_to": 1,
+    "opened_at": "2026-11-19T06:00:55.617993+00:00",
+    "closed_at": null,
+    "row_version": 3,
+    "alert_count": 9
+  },
+  "timeline": [
+    {
+      "incident_id": 1,
+      "alert_id": 1,
+      "detection_id": 2,
+      "request_id": "67661e4b-0f4d-45a8-8fa2-2cf9deb1b982",
+      "ts": "2026-11-19T06:00:55.617993+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "REJECT",
+      "risk_score": 0.949817288620249,
+      "rule_score": 0.9,
+      "ml_score": 0.983028814367081,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R01",
+            "span": [
+              2,
+              8
+            ],
+            "weight": 0.9,
+            "pattern": "\\bOR\\s+(['\\\"]?)(\\w+)\\1\\s*=\\s*(['\\\"]?)\\2\\3",
+            "category": "tautology"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 2,
+      "detection_id": 3,
+      "request_id": "fb6ebe89-6b2d-4865-904c-1a9081f69ff8",
+      "ts": "2026-11-19T06:00:55.711890+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.687155626024818,
+      "rule_score": 0.975,
+      "ml_score": 0.49525937670803,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R02",
+            "span": [
+              2,
+              14
+            ],
+            "weight": 0.95,
+            "pattern": "\\bUNION\\s+(?:ALL\\s+)?SELECT\\b",
+            "category": "union"
+          },
+          {
+            "id": "R07",
+            "span": [
+              42,
+              45
+            ],
+            "weight": 0.5,
+            "pattern": "['\\\"]\\s*(?:--|#|/\\*)",
+            "category": "comment"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 3,
+      "detection_id": 4,
+      "request_id": "27e3f073-d002-4dc9-961b-e633bf28c8e7",
+      "ts": "2026-11-19T06:00:55.801447+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.58411831953971,
+      "rule_score": 0.75,
+      "ml_score": 0.473530532566183,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R03",
+            "span": [
+              8,
+              15
+            ],
+            "weight": 0.75,
+            "pattern": "\\bAND\\s+(?:\\d+\\s*[=<>]\\s*\\d+|(?:SUBSTRING|ASCII|LENGTH)\\s*\\()",
+            "category": "boolean_blind"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 4,
+      "detection_id": 5,
+      "request_id": "c500f179-2452-468d-82d6-bcddf9468a36",
+      "ts": "2026-11-19T06:00:55.902438+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.668693291388258,
+      "rule_score": 0.95,
+      "ml_score": 0.481155485647096,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R04",
+            "span": [
+              12,
+              21
+            ],
+            "weight": 0.95,
+            "pattern": "\\b(?:PG_SLEEP|SLEEP|BENCHMARK)\\s*\\(|\\bWAITFOR\\s+DELAY\\b",
+            "category": "time_based"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 5,
+      "detection_id": 6,
+      "request_id": "c3749cc6-7523-4f5a-af70-bdad4438b306",
+      "ts": "2026-11-19T06:00:55.982852+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.460152828558513,
+      "rule_score": 0.85,
+      "ml_score": 0.200254714264189,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R05",
+            "span": [
+              12,
+              33
+            ],
+            "weight": 0.85,
+            "pattern": "\\b(?:EXTRACTVALUE|UPDATEXML)\\s*\\(|\\bCAST\\s*\\([^)]*\\bAS\\s+INT",
+            "category": "error_based"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 6,
+      "detection_id": 7,
+      "request_id": "f3743913-e42b-4895-82ea-0e94a66b0ae7",
+      "ts": "2026-11-19T06:00:56.030625+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.45525093797515,
+      "rule_score": 0.975,
+      "ml_score": 0.108751563291917,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R06",
+            "span": [
+              7,
+              15
+            ],
+            "weight": 0.95,
+            "pattern": ";\\s*(?:SELECT|INSERT|UPDATE|DELETE|DROP|ALTER|EXEC)\\b",
+            "category": "stacked"
+          },
+          {
+            "id": "R07",
+            "span": [
+              43,
+              46
+            ],
+            "weight": 0.5,
+            "pattern": "['\\\"]\\s*(?:--|#|/\\*)",
+            "category": "comment"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 7,
+      "detection_id": 8,
+      "request_id": "cb01f0d8-c13a-43de-afee-eb7a48f82543",
+      "ts": "2026-11-19T06:00:56.072817+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.267089432229316,
+      "rule_score": 0.5,
+      "ml_score": 0.111815720382193,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R07",
+            "span": [
+              6,
+              9
+            ],
+            "weight": 0.5,
+            "pattern": "['\\\"]\\s*(?:--|#|/\\*)",
+            "category": "comment"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 8,
+      "detection_id": 9,
+      "request_id": "932def2e-fe79-48ab-b499-f069cf3cc015",
+      "ts": "2026-11-19T06:00:56.114881+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "FLAG",
+      "risk_score": 0.623677581803676,
+      "rule_score": 0.97,
+      "ml_score": 0.392795969672794,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R01",
+            "span": [
+              17,
+              23
+            ],
+            "weight": 0.9,
+            "pattern": "\\bOR\\s+(['\\\"]?)(\\w+)\\1\\s*=\\s*(['\\\"]?)\\2\\3",
+            "category": "tautology"
+          },
+          {
+            "id": "R08",
+            "span": [
+              0,
+              25
+            ],
+            "weight": 0.7,
+            "pattern": "(?:stored|profile|second[_ -]?order)\\s*[:=].*['\\\"].*(?:--|\\bOR\\b)",
+            "category": "second_order"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    },
+    {
+      "incident_id": 1,
+      "alert_id": 9,
+      "detection_id": 10,
+      "request_id": "20282180-644d-4617-a7f3-ac538dcf733f",
+      "ts": "2026-11-19T06:00:56.158981+00:00",
+      "endpoint": "/demo/815253dac75f45eeb259fc1f4ba2b333",
+      "decision": "REJECT",
+      "risk_score": 0.949817288620249,
+      "rule_score": 0.9,
+      "ml_score": 0.983028814367081,
+      "reasons": {
+        "rules": [
+          {
+            "id": "R01",
+            "span": [
+              2,
+              8
+            ],
+            "weight": 0.9,
+            "pattern": "\\bOR\\s+(['\\\"]?)(\\w+)\\1\\s*=\\s*(['\\\"]?)\\2\\3",
+            "category": "tautology"
+          }
+        ],
+        "fallback": null,
+        "model_version": "char-logreg-bb6ae2a2a6-504c09f31b"
+      },
+      "model_run_id": 2
+    }
+  ],
+  "summary": {
+    "Facts": [
+      "Incident 1 has 9 linked alerts; 9 events returned (limit 200).",
+      "Alert 1, detection 2, request 67661e4b-0f4d-45a8-8fa2-2cf9deb1b982: REJECT at 2026-11-19T06:00:55.617993+00:00.",
+      "Alert 2, detection 3, request fb6ebe89-6b2d-4865-904c-1a9081f69ff8: FLAG at 2026-11-19T06:00:55.711890+00:00.",
+      "Alert 3, detection 4, request 27e3f073-d002-4dc9-961b-e633bf28c8e7: FLAG at 2026-11-19T06:00:55.801447+00:00.",
+      "Alert 4, detection 5, request c500f179-2452-468d-82d6-bcddf9468a36: FLAG at 2026-11-19T06:00:55.902438+00:00.",
+      "Alert 5, detection 6, request c3749cc6-7523-4f5a-af70-bdad4438b306: FLAG at 2026-11-19T06:00:55.982852+00:00.",
+      "Alert 6, detection 7, request f3743913-e42b-4895-82ea-0e94a66b0ae7: FLAG at 2026-11-19T06:00:56.030625+00:00.",
+      "Alert 7, detection 8, request cb01f0d8-c13a-43de-afee-eb7a48f82543: FLAG at 2026-11-19T06:00:56.072817+00:00.",
+      "Alert 8, detection 9, request 932def2e-fe79-48ab-b499-f069cf3cc015: FLAG at 2026-11-19T06:00:56.114881+00:00.",
+      "Alert 9, detection 10, request 20282180-644d-4617-a7f3-ac538dcf733f: REJECT at 2026-11-19T06:00:56.158981+00:00.",
+      "Detection 2 used model run 2, risk score 0.949817288620249; R01 (tautology). Scores are detector outputs, not proof of exploitation.",
+      "Detection 3 used model run 2, risk score 0.687155626024818; R02 (union), R07 (comment). Scores are detector outputs, not proof of exploitation.",
+      "Detection 4 used model run 2, risk score 0.58411831953971; R03 (boolean_blind). Scores are detector outputs, not proof of exploitation.",
+      "Detection 5 used model run 2, risk score 0.668693291388258; R04 (time_based). Scores are detector outputs, not proof of exploitation.",
+      "Detection 6 used model run 2, risk score 0.460152828558513; R05 (error_based). Scores are detector outputs, not proof of exploitation.",
+      "Detection 7 used model run 2, risk score 0.45525093797515; R06 (stacked), R07 (comment). Scores are detector outputs, not proof of exploitation.",
+      "Detection 8 used model run 2, risk score 0.267089432229316; R07 (comment). Scores are detector outputs, not proof of exploitation.",
+      "Detection 9 used model run 2, risk score 0.623677581803676; R01 (tautology), R08 (second_order). Scores are detector outputs, not proof of exploitation.",
+      "Detection 10 used model run 2, risk score 0.949817288620249; R01 (tautology). Scores are detector outputs, not proof of exploitation."
+    ],
+    "Hypotheses": [
+      "Repeated linked alerts may represent related SQLi activity. Detector decisions alone do not prove exploitation."
+    ],
+    "event_ids": [
+      {
+        "incident_id": 1,
+        "alert_id": 1,
+        "detection_id": 2,
+        "request_id": "67661e4b-0f4d-45a8-8fa2-2cf9deb1b982"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 2,
+        "detection_id": 3,
+        "request_id": "fb6ebe89-6b2d-4865-904c-1a9081f69ff8"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 3,
+        "detection_id": 4,
+        "request_id": "27e3f073-d002-4dc9-961b-e633bf28c8e7"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 4,
+        "detection_id": 5,
+        "request_id": "c500f179-2452-468d-82d6-bcddf9468a36"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 5,
+        "detection_id": 6,
+        "request_id": "c3749cc6-7523-4f5a-af70-bdad4438b306"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 6,
+        "detection_id": 7,
+        "request_id": "f3743913-e42b-4895-82ea-0e94a66b0ae7"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 7,
+        "detection_id": 8,
+        "request_id": "cb01f0d8-c13a-43de-afee-eb7a48f82543"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 8,
+        "detection_id": 9,
+        "request_id": "932def2e-fe79-48ab-b499-f069cf3cc015"
+      },
+      {
+        "incident_id": 1,
+        "alert_id": 9,
+        "detection_id": 10,
+        "request_id": "20282180-644d-4617-a7f3-ac538dcf733f"
+      }
+    ]
+  },
+  "first_request_id": "67661e4b-0f4d-45a8-8fa2-2cf9deb1b982",
+  "first_alert_id": 1
+}

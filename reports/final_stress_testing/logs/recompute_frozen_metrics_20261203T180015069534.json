@@ -1,0 +1,14 @@
+{
+  "name": "recompute_frozen_metrics",
+  "started_utc": "2026-12-03T17:59:56.747958+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\recompute_metrics.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\recompute_metrics.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 18.3219,
+  "stdout": "D1_test: n=4635, 3 modes match archived frozen metrics; fit=False\nD2_heldout: n=1, 3 modes match archived frozen metrics; fit=False\nD3_adversarial: n=9185, 3 modes match archived frozen metrics; fit=False\nD4_heldout: n=26618, 3 modes match archived frozen metrics; fit=False\nD8_SYNTHETIC_COVERAGE: n=9, 3 modes match archived frozen metrics; fit=False\nAll 15 scope/mode metric sets recomputed and matched; original artifacts unchanged.\n",
+  "stderr": ""
+}

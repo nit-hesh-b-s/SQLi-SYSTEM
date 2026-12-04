@@ -1,0 +1,82 @@
+{
+  "scope": "D1_test",
+  "sources": [
+    "D1"
+  ],
+  "run_id": 9,
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "data_kind": "real",
+  "label_basis": "source labels with deterministic sanitation",
+  "n": 4635,
+  "positive": 1706,
+  "negative": 2929,
+  "baselines": {
+    "rules": {
+      "accuracy": 0.7799352750809061,
+      "precision": 0.9420103092783505,
+      "recall": 0.4284876905041032,
+      "f1": 0.589041095890411,
+      "fpr": 0.015363605326049846,
+      "fnr": 0.5715123094958968,
+      "roc_auc": 0.7059451569121015,
+      "tn": 2884,
+      "fp": 45,
+      "fn": 975,
+      "tp": 731,
+      "threshold": 0.35,
+      "p50_ms": 0.21449999621836469,
+      "p95_ms": 0.6279249901126605,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "unknown": 0.4284876905041032
+      },
+      "fp_saved_count": 20,
+      "fn_saved_count": 20
+    },
+    "ml": {
+      "accuracy": 0.9685005393743258,
+      "precision": 0.9271631982475356,
+      "recall": 0.9923798358733881,
+      "f1": 0.9586636466591166,
+      "fpr": 0.04540798907476955,
+      "fnr": 0.0076201641266119575,
+      "roc_auc": 0.9981468414052466,
+      "tn": 2796,
+      "fp": 133,
+      "fn": 13,
+      "tp": 1693,
+      "threshold": 0.125,
+      "p50_ms": 0.8879500019247644,
+      "p95_ms": 1.4363999980560038,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "unknown": 0.9923798358733881
+      },
+      "fp_saved_count": 20,
+      "fn_saved_count": 13
+    },
+    "combined": {
+      "accuracy": 0.9598705501618123,
+      "precision": 0.9072883172561629,
+      "recall": 0.9923798358733881,
+      "f1": 0.9479283314669653,
+      "fpr": 0.05906452714236941,
+      "fnr": 0.0076201641266119575,
+      "roc_auc": 0.9978960846321119,
+      "tn": 2756,
+      "fp": 173,
+      "fn": 13,
+      "tp": 1693,
+      "threshold": 0.075,
+      "p50_ms": 1.1102000062237494,
+      "p95_ms": 1.9599750012275763,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "unknown": 0.9923798358733881
+      },
+      "fp_saved_count": 20,
+      "fn_saved_count": 13
+    }
+  }
+}

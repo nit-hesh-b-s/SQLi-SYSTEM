@@ -1,0 +1,11 @@
+# Complex input test results
+
+The 383-case extended matrix is executable in `.tools/stress_qa_20261203/extended_cases.py`; exact generator seed, per-case input summaries, expected/actual outcomes and final statuses are in `reports/final_stress_testing/extended_cases.json` and `ALL_CASES.json`. Payloads are synthetic. Long strings are recorded with length, prefix and SHA-256; fixed generators reproduce their full value without storing arbitrary raw request bodies.
+
+Tested: empty/minimum strings, payload length 4096 and 4097, endpoint pattern limits, missing/extra fields, null/numeric/boolean/object/array types, malformed JSON, incorrect content type, valid/invalid UUIDs, dates as text, Kannada, emoji, combining marks, spaces/newlines/tabs, quotes/backslashes, punctuation, encoded strings, eight supported signature categories and formatting variants, harmless terminology, finite/deterministic model outputs, missing/untrusted artifacts, inclusive rule/ML/hybrid threshold boundaries, role restrictions, pagination limit1–200 and offset0–100000, unknown resources/figures/reports and unsupported methods.
+
+One hundred fixed-seed random strings use seed252080 and length<=256. NUL and lone surrogates correctly yield422; valid Unicode remains accepted. The failing NUL/surrogate storage inputs were minimized to one character before correction. Hypothesis was not added; this is deterministic bounded fuzzing, not an exhaustive proof.
+
+API contracts accept empty/whitespace payloads and parse some integer-like values through Pydantic; the QA did not invent stricter requirements. Nonexistent positive IDs may return empty permitted investigator results, 404 or409 according to the existing route. Timestamp fields are server-managed and are not writable API inputs; date/timestamp strings may be ordinary search payloads. Valid-input rejection is assessed against actual schema behavior.
+
+Intentional401/403/404/409/422 responses are recorded as verified defensive outcomes when expected. Supported detector signatures are tested as signatures, not as proof that SQL-looking documentation is malicious. Input classification does not authorize SQL structure: the catalog lookup always uses bound parameters, and its two fixtures remain intact.

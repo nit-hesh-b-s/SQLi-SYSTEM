@@ -1,0 +1,48 @@
+[
+  {
+    "id": "MODEL-ARTIFACT-untrusted_corruption",
+    "area": "ML inference",
+    "input": {
+      "artifact": "separate harmless invalid QA file",
+      "expected_digest_kind": "original anchor"
+    },
+    "expected": "Corruption or serialization rejected; rules fallback",
+    "actual": {
+      "mode": "rules",
+      "fallback": "model unavailable: ValueError"
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/extra_integrity_checks.json"
+  },
+  {
+    "id": "MODEL-ARTIFACT-invalid_serialization",
+    "area": "ML inference",
+    "input": {
+      "artifact": "separate harmless invalid QA file",
+      "expected_digest_kind": "test-supplied digest"
+    },
+    "expected": "Corruption or serialization rejected; rules fallback",
+    "actual": {
+      "mode": "rules",
+      "fallback": "model unavailable: KeyError"
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/extra_integrity_checks.json"
+  },
+  {
+    "id": "DB-CATALOG-AND-ROLE-ATTRIBUTES",
+    "area": "PostgreSQL",
+    "input": {
+      "source": "actual PostgreSQL 16 catalog"
+    },
+    "expected": "16 logical tables; keys/types/indexes saved; runtime roles non-superuser and no RLS bypass",
+    "actual": {
+      "logical_tables": 16,
+      "constraints": 65,
+      "indexes": 29,
+      "runtime_role_attributes_restricted": true
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/postgres_catalog.json"
+  }
+]

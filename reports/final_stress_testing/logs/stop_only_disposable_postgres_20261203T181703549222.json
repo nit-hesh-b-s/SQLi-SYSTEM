@@ -1,0 +1,23 @@
+{
+  "name": "stop_only_disposable_postgres",
+  "started_utc": "2026-12-03T18:17:02.681592+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker stop --time 10 sqli-stress-20261203-qa",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "stop",
+    "--time",
+    "10",
+    "sqli-stress-20261203-qa"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.8677,
+  "stdout": "Flag --time has been deprecated, use --timeout instead\nsqli-stress-20261203-qa\n",
+  "stderr": ""
+}

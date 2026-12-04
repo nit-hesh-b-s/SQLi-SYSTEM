@@ -1,0 +1,23 @@
+{
+  "candidate_commit": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+  "phase_tag_commits": {
+    "phase-0": "b31723dfbaaa6445b92095f780182f1d693bc043",
+    "phase-1": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-2": "7d8d460cbe99c3d9011e4be824198e3596a1ff15",
+    "phase-3": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-4": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-5": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-6": "a5d86d3b8e121ed908034ee4daf7b7baafa2c223",
+    "phase-7": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-8": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-9": "d18de263b19c9fc091d847c1f9f0dd0bb1dbec73",
+    "phase-10": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-11": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+    "phase-12": "a7e8c969168686e6b30fb857cf22c2959badd9d0"
+  },
+  "clean_checkout_commit": "5ddac951f2677539edf3472200c8a7ab49cb81b6",
+  "grouped_continuation_tags": true,
+  "git_remote_names": [],
+  "hosted_ci_executed": false,
+  "original_requirement_waivers_found": []
+}

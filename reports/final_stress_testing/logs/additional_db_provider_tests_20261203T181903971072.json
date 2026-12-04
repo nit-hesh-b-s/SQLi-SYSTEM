@@ -1,0 +1,19 @@
+{
+  "name": "additional_db_provider_tests",
+  "started_utc": "2026-12-03T18:19:01.696595+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q tests/db/test_stress_constraints.py tests/unit/test_acquisition_failures.py --junitxml=reports/final_stress_testing/additional_db_provider_tests.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/db/test_stress_constraints.py",
+    "tests/unit/test_acquisition_failures.py",
+    "--junitxml=reports/final_stress_testing/additional_db_provider_tests.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 1,
+  "duration_s": 2.2751,
+  "stdout": "........F...............                                                 [100%]\n================================== FAILURES ===================================\n_ test_invalid_domains_and_keys_rollback[update alerts set row_version=0-23514] _\n\ndb = <psycopg.Connection [IDLE] (host=127.0.0.1 port=55436 user=migration_login database=sqli_test_stress_20261203) at 0x25487a1fda0>\nstatement = 'update alerts set row_version=0', state = '23514'\n\n    @pytest.mark.parametrize(\n        \"statement,state\",\n        [\n            (\"insert into catalog values(1,'duplicate')\", \"23505\"),\n            (\"insert into catalog values(900001,null)\", \"23502\"),\n            (\"insert into incident_alerts values(900000001,900000001)\", \"23503\"),\n            (\"update requests set http_method='DELETE'\", \"23514\"),\n            (\"update requests set payload_redacted=repeat('x',513)\", \"23514\"),\n            (\"update requests set run_mode='unlabelled'\", \"23514\"),\n            (\"update detection_results set risk_score='NaN'\", \"23514\"),\n            (\"update detection_results set rule_score=-1\", \"23514\"),\n            (\"update alerts set row_version=0\", \"23514\"),\n        ],\n    )\n    def test_invalid_domains_and_keys_rollback(db, statement, state):\n        assert db.info.dbname.startswith(\"sqli_test_\")\n>       with pytest.raises(psycopg.Error) as failure:\nE       Failed: DID NOT RAISE <class 'psycopg.Error'>\n\ntests\\db\\test_stress_constraints.py:23: Failed\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\additional_db_provider_tests.xml -\n=========================== short test summary info ===========================\nFAILED tests/db/test_stress_constraints.py::test_invalid_domains_and_keys_rollback[update alerts set row_version=0-23514]\n1 failed, 23 passed in 1.16s\n",
+  "stderr": ""
+}

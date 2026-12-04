@@ -1,0 +1,17 @@
+{
+  "name": "replica_dvc_init",
+  "started_utc": "2026-12-03T18:00:32.349424+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m dvc init --no-scm",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "dvc",
+    "init",
+    "--no-scm"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 2.0371,
+  "stdout": "Initialized DVC repository.\n\n+---------------------------------------------------------------------+\n|                                                                     |\n|        DVC has enabled anonymous aggregate usage analytics.         |\n|     Read the analytics documentation (and how to opt-out) here:     |\n|             <https://dvc.org/doc/user-guide/analytics>              |\n|                                                                     |\n+---------------------------------------------------------------------+\n\nWhat's next?\n------------\n- Check out the documentation: <https://dvc.org/doc>\n- Get help and share ideas: <https://dvc.org/chat>\n- Star us on GitHub: <https://github.com/iterative/dvc>\n",
+  "stderr": ""
+}

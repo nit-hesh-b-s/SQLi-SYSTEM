@@ -1,0 +1,963 @@
+{
+  "timestamp": "2026-11-20T14:38:38.380299+00:00",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "role": "unauthenticated",
+      "expected": 200,
+      "status": 200,
+      "bytes": 18,
+      "response_sha256": "31bf75f4c0a97cc1f7b60df824fa390b3be9ba014f29b63c87c698ba63d9a9fd",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/docs",
+      "role": "unauthenticated",
+      "expected": 200,
+      "status": 200,
+      "bytes": 933,
+      "response_sha256": "10e72f8ae2ab0f7ae4728fe2a48245f61e92998a6f5934ae18b4297d29fc4723",
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "method": "GET",
+      "path": "/openapi.json",
+      "role": "unauthenticated",
+      "expected": 200,
+      "status": 200,
+      "bytes": 10315,
+      "response_sha256": "79a9bc6232ce559bdf6500afb5237bacd93c23cdf2a4f6f2bad892519a4ea1ad",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "role": "API",
+      "expected": 200,
+      "status": 200,
+      "bytes": 98,
+      "response_sha256": "2faa557b0cb67aa21a60ada0643d7339f8fa4ad5c7483b2298cb4785f2a9a970",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 102,
+      "response_sha256": "b62101948820312369b04146350f2adcdd9e1a0658587c2fb80d166f83ea55c7",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "role": "ADMIN",
+      "expected": 200,
+      "status": 200,
+      "bytes": 100,
+      "response_sha256": "0c066459b592d9baaa36d194b45d1beb5f4ac93da89f545e17164ff767c7e93b",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/requests?limit=5",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2094,
+      "response_sha256": "c33587612ede39f3a7cb3803072ed3af01282148266c965d32197a925fb35bf4",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/alerts?limit=5",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 905,
+      "response_sha256": "c6332a28f763d7960a8879621361160648a4bd04f2b2810fa3fcfc4d4f3144d4",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents?limit=5",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 608,
+      "response_sha256": "7ca57164737a82c9120db6a87697ccd75f75a7bf852914d113a8d961dc819060",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_top_attacking_sources",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 197,
+      "response_sha256": "dd25882a57f38349de14e2cf83a53103600726118bf1da96b8938420acb7f79b",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_hourly_attack_volume",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 121,
+      "response_sha256": "c7f19304f6d818017e48e7267922e23ea8790e29e94fd20db038861bcd55da70",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_incident_summary",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 608,
+      "response_sha256": "7ca57164737a82c9120db6a87697ccd75f75a7bf852914d113a8d961dc819060",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_detection_accuracy",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_model_comparison",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 28864,
+      "response_sha256": "2434cdac3401c35eea93dce0b53972d86318126d3af586862bb62d83e629c00f",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_dataset_split_summary",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 564,
+      "response_sha256": "6aa2ee39a559f259d283e17b2f008084d6407cfd86ed2159f1c1acf37995409a",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/v_audit_completeness",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 25,
+      "response_sha256": "24f2596d8be4949af3710eba8026702e29ceb0dcea4ba0cbdb2f7f47f7de0ac4",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/model_runs",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2163,
+      "response_sha256": "31befe33e97aef78f297ff8aa48d6b4163128deeb119940dc54e82129ac182c4",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/evaluation_metrics",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 18464,
+      "response_sha256": "4071c94d4d7fcdec66a30104879d220ab4f500a452a58f704b871a2e0889237f",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/data_sources",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 5096,
+      "response_sha256": "776a06fd40395b7c21c077bd09c73abf1c4ab8f3ab355bb8cd0117f2e7ee2586",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/alert_severity",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 55,
+      "response_sha256": "f94f53fea950acdb54a27e3b8721bdb79090b629447ac790f17eccb6c2c05caa",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/incident_status",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 81,
+      "response_sha256": "e473e345684ce7c0e80bd0ca26f6ece014e997b5cfa10a403fef4b7ebbc53508",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/security_overview",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 84,
+      "response_sha256": "c08e7e41d9c0d1035faee98861982bc5087f787b5645dd6f0156739257e3d92a",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_01",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 1273,
+      "response_sha256": "417558d8fe7f2874aadc70387d48510c7d46c14e0aded7ef02919d64cc50ae9c",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_02",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 98,
+      "response_sha256": "8ae08227898887beb67bfb03405234273323e3e8e7f8e6e1b9df715d54e37336",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_03",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 897,
+      "response_sha256": "237991ac80545a66a5187b7267fb120d629d02cbbcb49b3fa202da0b5f02f78d",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_04",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 62,
+      "response_sha256": "6542c55fd30781a50db9dc4adb76946329bd3683ec1e15913874f7f06abe7545",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_05",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 189,
+      "response_sha256": "2a1625f7a97204635c5ee94a4bb4ef75ce54e3ef5642402a407126be9226d795",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_06",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 251,
+      "response_sha256": "0dc5dbcc8221b6d3f0521444726151abb88bd20445d4cb31852535d44a3ec014",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_07",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2055,
+      "response_sha256": "8d152094c08a6dfb5e6a6ffd7a215860b225082b4794751591e7e2bb968980d0",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_08",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_09",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 2,
+      "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_10",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 25,
+      "response_sha256": "24f2596d8be4949af3710eba8026702e29ceb0dcea4ba0cbdb2f7f47f7de0ac4",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_11",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 111,
+      "response_sha256": "fbfd147918326f7a570f6f83b29405c2d60350f23317971b24d0d1ed54f7c569",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/report_12",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 892,
+      "response_sha256": "04e3646cd296077c3236fb04092fb9c3d7c5e435577a84b327bb49435a1aa6e2",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/summary",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 7763,
+      "response_sha256": "639f53ca199ea54dec55db7209ba13dba44b6d8f833ecedb8fe6854d79282deb",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/roc",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 33236,
+      "response_sha256": "0807720d1410f9688690385200caa9a11e566ddc5ec0eafa3690fd5e1a1f4fde",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/precision_recall",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 39798,
+      "response_sha256": "2ed2a2214305b5b6757f35c2ec65b710d7b5f5057e6dc9ba88d2be3c410157a3",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/combined_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 18405,
+      "response_sha256": "e1ca4c341b64e33a373b0f1cb7a1aea66438cc397edaeb83bf8eb807efef76d0",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/rules_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17392,
+      "response_sha256": "368fee7733ce5e5750a969049f8a117ad5c4c6fa88b8af327659907532e1ea9e",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/ml_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17376,
+      "response_sha256": "1ce9550e8cccb46d683a2d828c40b96c963902046c75e1c28846f7cb0aa6bd63",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/ablation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 30566,
+      "response_sha256": "24e1df76abae7d20b1ef41a7b98779cddc5b9d376740278033cbbaa96957a558",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/roc",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 20040,
+      "response_sha256": "a430f18b18f6b46368752f340ab90511d667abf1c14145af8174457f94dbde2d",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/precision_recall",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 21881,
+      "response_sha256": "a71f59f1beb93d53237b092cfa9a724c1ccf22c12e1310606fd5024285f28986",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/combined_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 14784,
+      "response_sha256": "5413ffc3fa8cc627061bcf01eb7ecb052bc35bab5abb0215e3abe1dfec1e19cb",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/rules_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 13847,
+      "response_sha256": "fb2e2e56f44ca370e07d1729eb211dd6a758ea08fb827520979085670cbdc629",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/ml_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 13410,
+      "response_sha256": "764f5ed01b379063368025f0735f22edb4e70dc639031b0aba7ab837b1365e4c",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D2_heldout/ablation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 26856,
+      "response_sha256": "558fcbe2c49c7933c30de6421172c6a9c92870c7ea3425a749ae8068a75e953a",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/roc",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 22163,
+      "response_sha256": "dd5329789d7895b4c5a5276f3be051f3dcb339ab4298a43736e3e9cc0db05554",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/precision_recall",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 23475,
+      "response_sha256": "03d5db9353d6215f25b64bc0ac95a0efd2ad24d2d15ee4cf7097475f1aca81b6",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/combined_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17842,
+      "response_sha256": "417377aca9088cf20b275de399baa7559e55b7ec9c1f68c108a7c6c077405f63",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/rules_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17847,
+      "response_sha256": "166a16bb223abe68b9bac5ffef2d378c26124a27bc9e21f7218cb6f1e5a40f1b",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/ml_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 16968,
+      "response_sha256": "47dda53089728e8467d9f484a2fb7503e2b4be28d4e35f91ad28cea35454e7af",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D3_adversarial/ablation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 30996,
+      "response_sha256": "4b5f32f457b663006a67db7595149e7f62179217fbd81ce7a9e68f346f8d0843",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/roc",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 38680,
+      "response_sha256": "93f812c1e5b1fdb6fb624bf13c0fb1ae8fdb87deb6a3ff9dd559d7b20e9af31f",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/precision_recall",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 46381,
+      "response_sha256": "f4abd2a0d0b637035b271fd6a20a236b78810589fe54b496d3fa539d566e25c0",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/combined_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 18812,
+      "response_sha256": "910b42780e198f146609027dfb0b6a4c4de150a4d33a99fbc37044fb7dd56196",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/rules_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17300,
+      "response_sha256": "2762d04f0fc3273f9150df933cab0ce31b7fe1848731b2b753db9062b5bea818",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/ml_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17539,
+      "response_sha256": "34fac92f8bdbadce401f038a8d62f421a37eb70d2976e6db56cc189eb9a947d8",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D4_heldout/ablation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 29886,
+      "response_sha256": "bc3686ce8509c426e3cf80b936a80e194743b99dedcb0f89fb3b470e425eb3f8",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/roc",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 25777,
+      "response_sha256": "50ef155452633e760a169a4b3ae407059af16726bcc42c42ee7a92c763ab12e1",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/precision_recall",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 28595,
+      "response_sha256": "28f17f5d0e19a0fb105db83951f8d4e23859b4204f2b4cb6131897e0031a95c0",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/combined_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 17283,
+      "response_sha256": "0718e620b8752cba90fe7007d2227a14721c858b5323279238838f6fa6454f78",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/rules_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 16927,
+      "response_sha256": "d56e7616b1b972039c4f12e921ab45a9e4a3288820ef833ae0fa7240f7127a3c",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/ml_confusion",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 16482,
+      "response_sha256": "9e53785d9162c2ee8e17fd2291988255ed434394f238c45045a433e064d98224",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D8_SYNTHETIC_COVERAGE/ablation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 32035,
+      "response_sha256": "1b197459fe0496e83fab3d6396c889a4f0eab1a4daaaa284d9f9126e352395de",
+      "content_type": "image/png"
+    },
+    {
+      "method": "GET",
+      "path": "/api/prevention/results",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 1992,
+      "response_sha256": "6b483ffef47c73114734c9afa7614b24d6b413299fcd96fdbc5087959c535941",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 608,
+      "response_sha256": "7ca57164737a82c9120db6a87697ccd75f75a7bf852914d113a8d961dc819060",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents/1/investigation",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 3396,
+      "response_sha256": "43799b1356d8f367c00e906070a1976a91d83a9b9316d8407fb0f8cdbc8eab49",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 5061,
+      "response_sha256": "32a504c15fdf7cb52d55224eab2e637792d0f0760c61ea1ce040379e37b551fd",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 205,
+      "response_sha256": "d612be224084858aae9630fe959f43b75c94c8ec0221d8eaeee7d7756d218a9c",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 456,
+      "response_sha256": "2cb7e4eeece51633a9c9ed2f02091a022e98393b7cfcf5162c4e91b30125a356",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 200,
+      "status": 200,
+      "bytes": 147,
+      "response_sha256": "e3e6901a682fbd8b58ee50aacdcc3893da912d0057c67d88287ea985e9d5a68b",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/status",
+      "role": "unauthenticated",
+      "expected": 401,
+      "status": 401,
+      "bytes": 36,
+      "response_sha256": "9a15b0a3fe33ddcd5af28fef761c068e8d2c5a3d736275728f3fbeef79f0cbc9",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/requests",
+      "role": "API",
+      "expected": 403,
+      "status": 403,
+      "bytes": 36,
+      "response_sha256": "c1edac620e31bdafb6a34b0b842ac8d2d5f086b603a548317d53b3042f837691",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/audit/events",
+      "role": "ANALYST",
+      "expected": 403,
+      "status": 403,
+      "bytes": 34,
+      "response_sha256": "931555577931e991411ceb649fea0e2aa5110d90b6bb4bd6b6f452599a33ec02",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/audit/events?limit=2",
+      "role": "ADMIN",
+      "expected": 200,
+      "status": 200,
+      "bytes": 404,
+      "response_sha256": "6feb162cd2ea163204361dce80d900854315d8bc793a940cac72c05fac09c7b9",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/audit/events?limit=201",
+      "role": "ADMIN",
+      "expected": 422,
+      "status": 422,
+      "bytes": 144,
+      "response_sha256": "c371b9603cb145b952ef5e776612fd328db3049a37877b3dfa0b737280fa72e6",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/alerts?limit=201",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 144,
+      "response_sha256": "c371b9603cb145b952ef5e776612fd328db3049a37877b3dfa0b737280fa72e6",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/unavailable",
+      "role": "ANALYST",
+      "expected": 404,
+      "status": 404,
+      "bytes": 33,
+      "response_sha256": "3827be1a6d6560ac06822b49c77e9c865ed64336a748fed4ce4f49c2ea0dfb6e",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/reports/unavailable",
+      "role": "ANALYST",
+      "expected": 404,
+      "status": 404,
+      "bytes": 31,
+      "response_sha256": "bc3111e08fae451eff86b03b9baa5356224075e9b0c6b65388918f1081adfd53",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/unknown/roc",
+      "role": "ANALYST",
+      "expected": 404,
+      "status": 404,
+      "bytes": 31,
+      "response_sha256": "50448c08b5fc3e517b7016aa70bafdcc44d25095cc6e76029291b27766e738c6",
+      "content_type": "application/json"
+    },
+    {
+      "method": "GET",
+      "path": "/api/evaluation/figure/D1_test/unknown",
+      "role": "ANALYST",
+      "expected": 404,
+      "status": 404,
+      "bytes": 31,
+      "response_sha256": "50448c08b5fc3e517b7016aa70bafdcc44d25095cc6e76029291b27766e738c6",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/requests/evaluate",
+      "role": "unauthenticated",
+      "expected": 401,
+      "status": 401,
+      "bytes": 36,
+      "response_sha256": "9a15b0a3fe33ddcd5af28fef761c068e8d2c5a3d736275728f3fbeef79f0cbc9",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/requests/evaluate",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 207,
+      "response_sha256": "6d897e39bd89d3bb100310cbecabd04777006e9dc2a40ff716d177fe0b093662",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/requests/evaluate",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 124,
+      "response_sha256": "536bccf3c9f3329c72601ffa9e20d3049bb90adf578a01808e02ddffa452fe37",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/incidents",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 126,
+      "response_sha256": "3af70bf3b897304d1ee1bf8592e064698e801fbfce3bd6453c781141a3c99009",
+      "content_type": "application/json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/incidents/1",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 147,
+      "response_sha256": "1107beffd3a47f4079e365fdde4e13b5ec21da89e425acc540b6293d2cf03e96",
+      "content_type": "application/json"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/alerts/1",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 147,
+      "response_sha256": "1107beffd3a47f4079e365fdde4e13b5ec21da89e425acc540b6293d2cf03e96",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 288,
+      "response_sha256": "09b9cbe488bdabd841aed944feb53e4ac81407003108d922257b4b09bffa4095",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "ANALYST",
+      "expected": 422,
+      "status": 422,
+      "bytes": 206,
+      "response_sha256": "a17472655aa99c5480711bbd67ca42734c7c79a5ae00f68dc5eea3f0d6266899",
+      "content_type": "application/json"
+    },
+    {
+      "method": "POST",
+      "path": "/api/investigation/tools",
+      "role": "API",
+      "expected": 403,
+      "status": 403,
+      "bytes": 36,
+      "response_sha256": "c1edac620e31bdafb6a34b0b842ac8d2d5f086b603a548317d53b3042f837691",
+      "content_type": "application/json"
+    }
+  ],
+  "total": 91,
+  "all_expected": true,
+  "openapi_routes": {
+    "/api/investigation/tools": [
+      "post"
+    ],
+    "/api/status": [
+      "get"
+    ],
+    "/api/prevention/results": [
+      "get"
+    ],
+    "/api/evaluation/summary": [
+      "get"
+    ],
+    "/api/evaluation/figure/{scope}/{name}": [
+      "get"
+    ],
+    "/api/audit/events": [
+      "get"
+    ],
+    "/api/incidents/{incident_id}/investigation": [
+      "get"
+    ],
+    "/api/requests/evaluate": [
+      "post"
+    ],
+    "/api/{kind}": [
+      "get"
+    ],
+    "/api/alerts/{record_id}": [
+      "patch"
+    ],
+    "/api/incidents/{record_id}": [
+      "patch"
+    ],
+    "/api/incidents": [
+      "post"
+    ],
+    "/api/reports/{name}": [
+      "get"
+    ],
+    "/health": [
+      "get"
+    ]
+  },
+  "write_success_paths": "Not re-executed: audit preserves DB; existing archived regression covers success paths",
+  "dashboard_health": 200
+}

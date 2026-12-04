@@ -1,0 +1,279 @@
+{
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "artifact_sha256": "44d10750a5919a3c4dfe0868fa80a56c6bd05dfc0ce4872d5112598f99e7175f",
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "scopes": [
+    {
+      "scope": "D1_test",
+      "status": "AUTHENTIC_SOURCE_LABELS",
+      "run_mode": "frozen_evaluation",
+      "n": 4635,
+      "positive": 1706,
+      "negative": 2929,
+      "fit_performed": false,
+      "thresholds_changed": false,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.7799352750809061,
+          "precision": 0.9420103092783505,
+          "recall": 0.4284876905041032,
+          "f1": 0.589041095890411,
+          "fpr": 0.015363605326049846,
+          "fnr": 0.5715123094958968,
+          "roc_auc": 0.7059451569121015,
+          "tn": 2884,
+          "fp": 45,
+          "fn": 975,
+          "tp": 731
+        },
+        "ml": {
+          "accuracy": 0.9685005393743258,
+          "precision": 0.9271631982475356,
+          "recall": 0.9923798358733881,
+          "f1": 0.9586636466591166,
+          "fpr": 0.04540798907476955,
+          "fnr": 0.0076201641266119575,
+          "roc_auc": 0.9981468414052466,
+          "tn": 2796,
+          "fp": 133,
+          "fn": 13,
+          "tp": 1693
+        },
+        "combined": {
+          "accuracy": 0.9598705501618123,
+          "precision": 0.9072883172561629,
+          "recall": 0.9923798358733881,
+          "f1": 0.9479283314669653,
+          "fpr": 0.05906452714236941,
+          "fnr": 0.0076201641266119575,
+          "roc_auc": 0.9978960846321119,
+          "tn": 2756,
+          "fp": 173,
+          "fn": 13,
+          "tp": 1693
+        }
+      },
+      "comparison_matches": true,
+      "elapsed_s": 1.6003154999343678
+    },
+    {
+      "scope": "D2_heldout",
+      "status": "AUTHENTIC_SOURCE_LABELS",
+      "run_mode": "frozen_evaluation",
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "fit_performed": false,
+      "thresholds_changed": false,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0
+        },
+        "ml": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0
+        },
+        "combined": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0
+        }
+      },
+      "comparison_matches": true,
+      "elapsed_s": 0.0030094000976532698
+    },
+    {
+      "scope": "D3_adversarial",
+      "status": "AUTHENTIC_SOURCE_LABELS",
+      "run_mode": "frozen_evaluation",
+      "n": 9185,
+      "positive": 9185,
+      "negative": 0,
+      "fit_performed": false,
+      "thresholds_changed": false,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.2753402286336418,
+          "precision": 1.0,
+          "recall": 0.2753402286336418,
+          "f1": 0.4317910192931535,
+          "fpr": null,
+          "fnr": 0.7246597713663582,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 6656,
+          "tp": 2529
+        },
+        "ml": {
+          "accuracy": 0.9932498639085465,
+          "precision": 1.0,
+          "recall": 0.9932498639085465,
+          "f1": 0.9966135022940791,
+          "fpr": null,
+          "fnr": 0.006750136091453457,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 62,
+          "tp": 9123
+        },
+        "combined": {
+          "accuracy": 0.993358737071312,
+          "precision": 1.0,
+          "recall": 0.993358737071312,
+          "f1": 0.9966683052050904,
+          "fpr": null,
+          "fnr": 0.006641262928688078,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 61,
+          "tp": 9124
+        }
+      },
+      "comparison_matches": true,
+      "elapsed_s": 9.76606829999946
+    },
+    {
+      "scope": "D4_heldout",
+      "status": "AUTHENTIC_SOURCE_LABELS",
+      "run_mode": "frozen_evaluation",
+      "n": 26618,
+      "positive": 63,
+      "negative": 26555,
+      "fit_performed": false,
+      "thresholds_changed": false,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.997633180554512,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "fnr": 1.0,
+          "roc_auc": 0.5,
+          "tn": 26555,
+          "fp": 0,
+          "fn": 63,
+          "tp": 0
+        },
+        "ml": {
+          "accuracy": 0.9785859193027274,
+          "precision": 0.027932960893854747,
+          "recall": 0.23809523809523808,
+          "f1": 0.05,
+          "fpr": 0.019657315006590095,
+          "fnr": 0.7619047619047619,
+          "roc_auc": 0.7665551879447567,
+          "tn": 26033,
+          "fp": 522,
+          "fn": 48,
+          "tp": 15
+        },
+        "combined": {
+          "accuracy": 0.9785859193027274,
+          "precision": 0.027932960893854747,
+          "recall": 0.23809523809523808,
+          "f1": 0.05,
+          "fpr": 0.019657315006590095,
+          "fnr": 0.7619047619047619,
+          "roc_auc": 0.7665551879447567,
+          "tn": 26033,
+          "fp": 522,
+          "fn": 48,
+          "tp": 15
+        }
+      },
+      "comparison_matches": true,
+      "elapsed_s": 2.549047700013034
+    },
+    {
+      "scope": "D8_SYNTHETIC_COVERAGE",
+      "status": "SYNTHETIC",
+      "run_mode": "synthetic",
+      "n": 9,
+      "positive": 8,
+      "negative": 1,
+      "fit_performed": false,
+      "thresholds_changed": false,
+      "baselines": {
+        "rules": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 0,
+          "tp": 8
+        },
+        "ml": {
+          "accuracy": 0.7777777777777778,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "fpr": 0.0,
+          "fnr": 0.25,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 2,
+          "tp": 6
+        },
+        "combined": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 0,
+          "tp": 8
+        }
+      },
+      "comparison_matches": true,
+      "elapsed_s": 0.006912800017744303
+    }
+  ],
+  "notes": [
+    "D2 has one positive and no negatives; it is missed.",
+    "D3 is positive-only adversarial coverage; no FPR or ROC-AUC.",
+    "D4 labels are weak and have no human adjudication; low F1 remains visible.",
+    "D8 is generator-labelled SYNTHETIC coverage and is reported separately.",
+    "No data/model training, threshold selection, archived metric replacement or DB evaluation writes were performed."
+  ]
+}

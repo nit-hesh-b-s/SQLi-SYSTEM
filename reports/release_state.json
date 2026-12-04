@@ -1,0 +1,110 @@
+{
+  "release_status": "VERIFIED LOCAL RELEASE",
+  "clean_evidence": "reports/evidence/phase_11/continuation_clean_commands_20261120T133711.json",
+  "phases": [
+    {
+      "phase": 0,
+      "name": "Audit and preserved baseline",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_0/continuation_baseline_20261119T050534950148.json",
+      "implementation": "AGENTS.md; CODEX_MASTER_PROMPT.md; scripts/audit.py",
+      "command": "pytest baseline"
+    },
+    {
+      "phase": 1,
+      "name": "Environment and container PostgreSQL",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_1/continuation_container_postgres_20261119T051400845541.json",
+      "implementation": "requirements.lock; Dockerfile; docker-compose.yml",
+      "command": "approved Docker install; compose postgres health"
+    },
+    {
+      "phase": 2,
+      "name": "Relational core and DBMS experiments",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_2/continuation_indexes_20261119T061508680228.json",
+      "implementation": "db; docs/database_schema.md; tests/db",
+      "command": "74-test suite; schema dictionary; rollback-only benchmark"
+    },
+    {
+      "phase": 3,
+      "name": "Authentic acquisition and lineage",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_3/continuation_profiles_complete_20261120T135136293292.json",
+      "implementation": "data/manifest.csv; ml/acquire.py; ml/recover_sources.py",
+      "command": "publisher clients; checksums; measured file profiles"
+    },
+    {
+      "phase": 4,
+      "name": "Sixteen DVC stages and zero leakage",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_4/continuation_provenance_dvc_20261120T135241934129.json",
+      "implementation": "dvc.yaml; ml/pipeline.py; ml/load_samples.py",
+      "command": "dvc repro; fresh-checkout restore/repro"
+    },
+    {
+      "phase": 5,
+      "name": "Rules, ML, hybrid and held-out evaluation",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_5/continuation_evaluation_protocol2_20261119T053803608414.json",
+      "implementation": "app/detection; ml/train.py; ml/evaluation.py",
+      "command": "train/validation protocol; mode tests; protocol2 evaluation; byte-identical clean retraining"
+    },
+    {
+      "phase": 6,
+      "name": "API atomic persistence and correlation",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_11/continuation_native_final_20261119T061348831716.json",
+      "implementation": "app; tests/integration",
+      "command": "full native/Linux/clean PostgreSQL regression"
+    },
+    {
+      "phase": 7,
+      "name": "Isolated prevention proof",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_7/continuation_prevention_verified_20261119T061238879039.json",
+      "implementation": "vuln_lab; scripts/prevention.py",
+      "command": "fixed local synthetic comparison and integrity assertion; lab stopped"
+    },
+    {
+      "phase": 8,
+      "name": "Nine-section Streamlit workbench",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_8/continuation_browser_actions.json",
+      "implementation": "dashboard/workbench.py; phase_8 screenshots",
+      "command": "actual browser interactions, all application controls, responsive/error/empty states"
+    },
+    {
+      "phase": 9,
+      "name": "Read-only cited investigator",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_9/continuation_workbench_security_20261119T055711067803.json",
+      "implementation": "app/investigator.py; db/migrations/004_investigator_diagnostics.sql",
+      "command": "typed four-tool tests; authorization/write negatives; browser citations"
+    },
+    {
+      "phase": 10,
+      "name": "Docker, DVC and local CI",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_10/continuation_cold_verified_20261120T135706098347.json",
+      "implementation": "Dockerfile; docker-compose.yml; raw_sources.dvc; .github/workflows/ci.yml",
+      "command": "Linux 74-test suite; fresh-volume cold start; source/model cache; persistent-ID restart; actual CI smoke"
+    },
+    {
+      "phase": 11,
+      "name": "Clean environment and live regression",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_11/continuation_clean_evaluation_repaired_20261120T133759892342.json",
+      "implementation": "scripts/continuation_regression.py",
+      "command": "fresh checkout/venv/DB; authentic DVC; retrain/evaluate; 74 tests; live demo"
+    },
+    {
+      "phase": 12,
+      "name": "Academic report and evidence release",
+      "status": "PASS",
+      "evidence": "reports/evidence/phase_12/continuation_package_verify_20261120T135910024580.json",
+      "implementation": "docs; reports; scripts/release_package.py",
+      "command": "package generation, UTF-8/document/viva checks, SHA-identical bundle, review and Git checkpoint"
+    }
+  ]
+}

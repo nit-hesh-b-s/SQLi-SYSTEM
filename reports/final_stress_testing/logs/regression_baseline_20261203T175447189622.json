@@ -1,0 +1,17 @@
+{
+  "name": "regression_baseline",
+  "started_utc": "2026-12-03T17:54:38.966322+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=reports/final_stress_testing/baseline_regression.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=reports/final_stress_testing/baseline_regression.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 8.2238,
+  "stdout": "........................................................................ [ 97%]\n..                                                                       [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\baseline_regression.xml -\n74 passed in 6.95s\n",
+  "stderr": ""
+}

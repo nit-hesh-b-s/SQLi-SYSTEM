@@ -1,0 +1,36 @@
+{
+  "rows": 50000,
+  "conditions": "same transaction, statistics refreshed; warm-up plus five runs; median",
+  "results": [
+    {
+      "index": "requests_ts_idx",
+      "before_ms": 4.742,
+      "after_ms": 0.216,
+      "benefit_observed": true
+    },
+    {
+      "index": "requests_hash_idx",
+      "before_ms": 6.851,
+      "after_ms": 0.027,
+      "benefit_observed": true
+    },
+    {
+      "index": "requests_endpoint_ts_idx",
+      "before_ms": 0.384,
+      "after_ms": 0.052,
+      "benefit_observed": true
+    },
+    {
+      "index": "alerts_open_idx",
+      "before_ms": 4.47,
+      "after_ms": 0.101,
+      "benefit_observed": true
+    },
+    {
+      "index": "incident_alerts_alert_idx",
+      "before_ms": 2.704,
+      "after_ms": 0.043,
+      "benefit_observed": true
+    }
+  ]
+}

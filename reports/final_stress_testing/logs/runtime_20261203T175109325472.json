@@ -1,0 +1,15 @@
+{
+  "name": "runtime",
+  "started_utc": "2026-12-03T17:50:57.936825+00:00",
+  "command": ".venv\\Scripts\\python.exe -c \"import sys,sklearn,psycopg,fastapi; print(sys.version); print(sklearn.__version__,psycopg.__version__,fastapi.__version__)\"",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-c",
+    "import sys,sklearn,psycopg,fastapi; print(sys.version); print(sklearn.__version__,psycopg.__version__,fastapi.__version__)"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 11.3882,
+  "stdout": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]\n1.6.0 3.2.3 0.115.6\n",
+  "stderr": ""
+}

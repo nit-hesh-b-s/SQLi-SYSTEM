@@ -1,0 +1,23 @@
+{
+  "name": "verify_qa_container_ownership",
+  "started_utc": "2026-12-03T18:30:22.346662+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker inspect --format \"{{index .Config.Labels \\\"sqli.qa\\\"}}\" sqli-stress-20261203-qa",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "inspect",
+    "--format",
+    "{{index .Config.Labels \"sqli.qa\"}}",
+    "sqli-stress-20261203-qa"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.2664,
+  "stdout": "20261203\n",
+  "stderr": ""
+}

@@ -1,0 +1,41 @@
+{
+  "unique_recorded_checks": 626,
+  "verified": 626,
+  "failed_final": 0,
+  "blocked_execution": 0,
+  "skipped_execution": 0,
+  "pytest_unique_cases": 116,
+  "windows_pytest_passed": 116,
+  "linux_pytest_passed": 116,
+  "repeated_suites_not_added_to_unique_total": true,
+  "extended_cases": 383,
+  "browser_observations": 22,
+  "areas": {
+    "PostgreSQL": 37,
+    "API": 87,
+    "Input validation": 162,
+    "Investigation assistant": 10,
+    "SQLi prevention": 50,
+    "External integrations (mocked)": 11,
+    "Dataset/DVC": 24,
+    "Streamlit": 23,
+    "Hybrid scoring": 24,
+    "ML inference": 57,
+    "SQLi detection": 74,
+    "Performance": 11,
+    "Recovery": 4,
+    "Operational verification": 44,
+    "Docker": 2,
+    "Release integrity": 6
+  },
+  "source_code_defects_fixed": 4,
+  "environment_defects_fixed": 1,
+  "scope_exceptions_not_counted_as_executed_tests": [
+    "No offensive/lab/external-target exploitation; latest instruction excludes it.",
+    "No live external-provider credential/quota tests or paid AI requests. HTTP acquisition failures mocked; no runtime external LLM adapter exists.",
+    "No hosted GitHub CI or publication.",
+    "No retraining of the frozen model; existing small synthetic unit-model fits remain isolated test fixtures.",
+    "No cross-browser, mobile or sustained-soak certification.",
+    "No user-supplied timestamp API exists: dates may be ordinary payload text; timestamp columns are server-managed."
+  ]
+}

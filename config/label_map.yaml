@@ -1,0 +1,7 @@
+D1: {"0": 0, "1": 1}
+D2: {"0": 0, "1": 1}
+D3: {sqli: 1, valid: 0}
+D4: {"0": 0, "1": 1}
+D5: {}
+D6: {}
+# Unknown D4 anomaly classes must be classified other_attack and excluded until SQLi evidence exists.

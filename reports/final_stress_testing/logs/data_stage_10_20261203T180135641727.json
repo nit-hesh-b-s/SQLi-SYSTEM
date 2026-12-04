@@ -1,0 +1,17 @@
+{
+  "name": "data_stage_10",
+  "started_utc": "2026-12-03T18:01:20.330993+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m ml.pipeline --stage 10",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ml.pipeline",
+    "--stage",
+    "10"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 15.3107,
+  "stdout": "{\"input_rows\": 77779, \"output_rows\": 77779}\n",
+  "stderr": ""
+}

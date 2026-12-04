@@ -1,0 +1,16 @@
+{
+  "name": "dependency_consistency",
+  "started_utc": "2026-12-03T18:22:22.187854+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pip check",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 4.4544,
+  "stdout": "No broken requirements found.\n",
+  "stderr": ""
+}

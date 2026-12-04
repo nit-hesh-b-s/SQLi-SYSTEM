@@ -1,0 +1,2799 @@
+{
+  "format_version": 1,
+  "created_at": "2026-11-20T15:08:58.675159+00:00",
+  "candidate_commit": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+  "candidate_tag": "release-local-2026-11-20",
+  "candidate_unchanged": true,
+  "master_prompt_sha256": "5e0787a897a38df827520ae2d1ef7ff8421a4f203f262a9a2e038d2ccf4b98c8",
+  "scope": "Private first-party source/audit backup selection; no archive or public licence is created",
+  "public_redistribution_authorized": false,
+  "top_level_project_license": "No explicit top-level distribution licence found; owner authorization required before any public release",
+  "release_status": "OPERATIONAL_LOCAL_RC_WITH_ORIGINAL_REQUIREMENT_QUALIFICATIONS",
+  "rights_policy": "No secret values, third-party dataset/reference records, derived dataset examples, model binaries, cache, dependencies, Git internals or database dumps are included. This is not a legal certification of project ownership or a full hybrid recovery image.",
+  "local_artifact_references_not_packaged": {
+    "model_path": "models/pipeline.joblib",
+    "model_sha256": "44d10750a5919a3c4dfe0868fa80a56c6bd05dfc0ce4872d5112598f99e7175f",
+    "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+    "processed_data_sha256": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2"
+  },
+  "excluded_patterns": [
+    ".env",
+    "kaggle.json",
+    ".tools/**",
+    ".venv/**",
+    ".git/**",
+    "data/raw/**",
+    "data/interim/**",
+    "data/processed/**",
+    "data/artifacts/*.zip",
+    "models/* except .gitkeep",
+    ".dvc/cache/**",
+    "reports/data/**",
+    "reports/metrics/**",
+    "reports/evidence/**",
+    "reports/evidence_bundle/**",
+    "reports/releases/**",
+    "database volume/dump contents",
+    "third-party runtimes and vendor/reference assets"
+  ],
+  "known_source_rights": {
+    "D1": "UNKNOWN; data and trained binary withheld",
+    "D2": "UNKNOWN; source/derived records withheld",
+    "D3": "MIT observed; omitted as third-party source data",
+    "D4": "UNKNOWN; source/derived records withheld",
+    "D5": "Not acquired",
+    "D6": "CC BY4.0 observed; numeric raw data omitted",
+    "D7": "MIT pinned LICENSE verified; reference payload material omitted",
+    "D8": "Project synthetic fixtures; code and controlled demo facts allowed in private backup scope"
+  },
+  "included_files": [
+    {
+      "path": ".ci/dvc.lock",
+      "size": 463,
+      "sha256": "0ec65883a6035305b0ef626510c89ec808e7bd89cbbcaa1adde357309a7dc108",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".ci/dvc.yaml",
+      "size": 184,
+      "sha256": "fbbcd72328c0c131ce4ca650b68cd7f143284eb3eabefbda573ba0db62889ea5",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".dockerignore",
+      "size": 261,
+      "sha256": "9dbdf16f96b6cfb4e0506929d4e9753eb2e480b6e7d1446e3a446a5121505646",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".dvc/.gitignore",
+      "size": 23,
+      "sha256": "ccf8728155330105a2c2c6d784c1f1a558b530dcf7148a88837927a29e2b3a7d",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".dvc/config",
+      "size": 31,
+      "sha256": "8aeda15a4ea1144b142cace499ffdbf32046a1f0695366c3cce736263f3917a1",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".dvcignore",
+      "size": 142,
+      "sha256": "caf35ffe00329e1ac4bcec1947f19d1cd85955d7f4327e942cd647fb7a5a7bc6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".env.example",
+      "size": 418,
+      "sha256": "ff44b382702de4fdcdf28b1b1c31b89e672e44a0bfd6a732bf60969815945871",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 158,
+      "sha256": "e47c27ec7be69cfef39255157c06fe1201a95149a6a904d84909a911f7fef1b6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".github/workflows/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 1133,
+      "sha256": "1c19954f3d34277f95ed610fb2b99811fc2c6022ca304ead0416fc584a77855f",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": ".gitignore",
+      "size": 439,
+      "sha256": "aa8e2419d2b6878186b4bcee7fa4783d078f580f991f1a0b289c837cff27fa70",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 4563,
+      "sha256": "a76e8a7365338ab0328c3a6153bf8b5e068f381a438352eebd4547dffb1d0392",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "CODEX_MASTER_PROMPT.md",
+      "size": 43503,
+      "sha256": "5e0787a897a38df827520ae2d1ef7ff8421a4f203f262a9a2e038d2ccf4b98c8",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "CONTINUATION_REQUEST.md",
+      "size": 13455,
+      "sha256": "32ec507b3a755afbf68c7fe3e7c2cf43a42eb601fd0d67e299b933853b972c8d",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "Dockerfile",
+      "size": 312,
+      "sha256": "902ef5f9469ce4ed3f0f582c3ff638d01f8a5e62cb8a25a7d206984ffd029eba",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "Makefile",
+      "size": 668,
+      "sha256": "27107012cc8f14ae5437a41eb4ca2ec2f886c5f1ef69edccdafd0f495ea1bb3f",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "PLAN.md",
+      "size": 5579,
+      "sha256": "ed4bd6f94e2ab231c89ac5f6015059097769c2b6d7c87a25cf9ac2efd6af31eb",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "README.md",
+      "size": 4978,
+      "sha256": "fefaf4a4b6438d3df6b1425f682f741b65f1aeca2aa50b59c24b6c843a807938",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/auth.py",
+      "size": 761,
+      "sha256": "d1ac457983ad6e621c49f32b879100cb4017b65e551d01f6242b5b17ebb4d812",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/config.py",
+      "size": 556,
+      "sha256": "474cdbd662d57fc8d4ca984113f49dce5485a894bbf0b13d71a9c30a64692bc3",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/detection/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/detection/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/detection/ml_model.py",
+      "size": 804,
+      "sha256": "9fd527ad5ae3b64191863821f22dd3a90530ccd22bda8c74b3b7f2c29cb17c08",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/detection/rules.py",
+      "size": 1650,
+      "sha256": "0339ddc81f922eee2246ba91656cedc562018e53a1f47c1f2a078f8c22f9e19c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/detection/scoring.py",
+      "size": 3496,
+      "sha256": "fd531c58e36efa0332166736bfef6c5674d9e3cde05f784dbbf349db37e751c0",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/investigator.py",
+      "size": 3488,
+      "sha256": "cb0b28153514784d6f012d58c153c6c431a829690d28a54d1a343bea2c8513f8",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/main.py",
+      "size": 998,
+      "sha256": "8414a4cdaad39c6f38cdc19403491d6713ca4cc0870266b38d932941093c0058",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/routes.py",
+      "size": 7926,
+      "sha256": "f333e52ecf4ec38e5487ed0a907b6cd8c856b8207797f4f49763da365392374e",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/schemas.py",
+      "size": 677,
+      "sha256": "f09ed54a6abdbe9879dfa0253fc6a0811d10f03e9ecbf796b4e8b22f9e1d159b",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "app/services.py",
+      "size": 4952,
+      "sha256": "4a989137bf64868f1af759bfcb7218b04917f7ff0d00910ad59b91bf284fb8fd",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "config/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "config/detection.yaml",
+      "size": 127,
+      "sha256": "062c85703cbe134b6d9cbfa260ce06500eda17bab4221929bb2f90eb0a0f9eac",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "config/label_map.yaml",
+      "size": 203,
+      "sha256": "60a7291ea27edb20afe3fa67047040aa9ba5214dba8ad3ec70a955910146cac6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "config/model_trust.json",
+      "size": 264,
+      "sha256": "fac6da2e58530312e7174fd4e50356b7cf56f4ccde1d6b36476d752c87a9eb3a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "config/thresholds.json",
+      "size": 1122,
+      "sha256": "f60d124479f0722b19b6da242ebb1b503712b3331eb21fe6cde5a5a94c2b1c7d",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "dashboard/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "dashboard/app.py",
+      "size": 45,
+      "sha256": "c0b4fa23733396f51bef0d5669b1b9a2c013e8908c3aaec76153af933139e7fa",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "dashboard/workbench.py",
+      "size": 16038,
+      "sha256": "128c657e59d0538fa734fc5c571394a9ca4d2737462c561c7946b80447b7da8a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "data/dvc/D3_SQLiV5.json.dvc",
+      "size": 102,
+      "sha256": "239b93967f134338722b78aea4cf0e9e4f9ddb6b18f78279baa517a922762b4c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "data/manifest.csv",
+      "size": 6965,
+      "sha256": "4fde2ed7b170febefe1d8bed6f7ff5930a26dab7c8141c1c6fc4ca7b9fcbf6ff",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/grants.sql",
+      "size": 1828,
+      "sha256": "7a27c08553832eebeaf68ea96749dbaf9ab1510329b3c17170fc33440de36e03",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/init.sh",
+      "size": 948,
+      "sha256": "ba31fd636fdbcbca86d7a0078a0f8992de4c8c17caa24ecf5bc4f77c521a4169",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/migrations/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/migrations/002_dataset_profiles.sql",
+      "size": 204,
+      "sha256": "02771ae8095e4b376387964324a6c26e5f4165358c09417b25fdaf50f543b971",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/migrations/003_dataset_snapshots.sql",
+      "size": 1041,
+      "sha256": "0f595c5af104dbdc506aad9b6481003b7099743e58faef2ccc2e563d4dc2b782",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/migrations/004_investigator_diagnostics.sql",
+      "size": 628,
+      "sha256": "369e8ebe9d59690622032e5c8348350df486c179cec8f2619fd078c5b6f0eda9",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/reports.sql",
+      "size": 2621,
+      "sha256": "41d69477ee87042231fb534121a2f79982aa6cd724cad298a5a0461f026dcd37",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/roles.sql",
+      "size": 947,
+      "sha256": "434a5eaed3639fb7358c6030a7b1ef2efc8d8ce6f8f464e0c850cd14d5e8ceb4",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/schema.sql",
+      "size": 10418,
+      "sha256": "f423e7d7dc300c28973874a80e51d80d7bdbbee5de61ff639b7a4f01990cd09c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/seed.sql",
+      "size": 1051,
+      "sha256": "144214cd77b2b2fcc2afa25932ef1723a7540109cdd8772902d9d5952a173152",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "db/views.sql",
+      "size": 2246,
+      "sha256": "86ad01d368604ae0ea2c72171b87034a9f0db779d19d9c6467db1448abdaa4ec",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docker-compose.yml",
+      "size": 5256,
+      "sha256": "1bbceb21ad082624f6cf04870c647578d73969494c2ff74ff0225795134eca6e",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/concurrency.md",
+      "size": 1790,
+      "sha256": "978444af5c92798c8c2a62b6af3fa00a3500097fba05f5f2b74744d31abca6f8",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/correlation.md",
+      "size": 981,
+      "sha256": "3c8447ce96b415903a3b3311272f496d090da3291f246ea436b7a9df0ce39d25",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/data_acquisition.md",
+      "size": 3958,
+      "sha256": "cd3d6214b808ee445d99148f666dadd964247836712aedaf2022029f1cdfdb37",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/database_schema.md",
+      "size": 11789,
+      "sha256": "d1d1cdebe4b234f8c031fd95dc37a965b8bf25ffc785f1844e7e5c8db06f7e6c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/dbms_mapping.md",
+      "size": 3140,
+      "sha256": "61a14cbdc16b5f89b49343a5d12934497fcd3745d9720edcbbccebdc3456b9ca",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/decisions.md",
+      "size": 2739,
+      "sha256": "b9be53186184e255d087e92ee555cb501e7ed0af97cf0753dff292a22ade6cc6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/demo_script.md",
+      "size": 2707,
+      "sha256": "a49527f359a171b7ccc058c513f646cd3d460ed34af524e13bb91aed2f61fe58",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/er_diagram.md",
+      "size": 1225,
+      "sha256": "7e92ac3eaf1271da9b1f440f9adbee5b6e9387a4f72d8c52f6a9620d9c751262",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/indexing.md",
+      "size": 2003,
+      "sha256": "e35421da4f2b471ed0d8970b7d92e10e9358f2b0d1f6332a64a43a519066d3d0",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/limitations.md",
+      "size": 2813,
+      "sha256": "f966bfea6e6fd8d1c300e98b5aa31ec5be48aac55c4929f4cb38f3261f5f8452",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/normalization.md",
+      "size": 3537,
+      "sha256": "a70aceba212916f95ed3df3ff9b031004aca35fe4dff3462c5919d9a4d064cf9",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/presentation.md",
+      "size": 1907,
+      "sha256": "9104ff93580dd95362749a651e041014de21a66af094f7f63e2458ee0ab44983",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/relational_mapping.md",
+      "size": 1992,
+      "sha256": "78cd729d8cde1954f611427116ef896d4840177d4283dce3f602ef5748500b53",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/system_flows.md",
+      "size": 2904,
+      "sha256": "79ac1a26b11dd0d1e9f589519bef2ee20a9e3b1d1a03ae3c4f9aae8e15c3b743",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/threat_model.md",
+      "size": 1797,
+      "sha256": "b357c0b37d49db2b424d6f3f2734c7ec363d3032f0e7a6405f38fada75d3d3f3",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "docs/viva_questions.md",
+      "size": 8075,
+      "sha256": "8c0a7efd8d28f01b8690e95543f043c21c6236f1598c67eefdc8caafa8ae16ae",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "dvc.lock",
+      "size": 24839,
+      "sha256": "65f61b99b8a3c2cab520be59582a6713aeb3770b01cbfccca97583b082eede1b",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "dvc.yaml",
+      "size": 6793,
+      "sha256": "7e54630a812c69a3ac32a0d6f673a06195e8b089adfc9bd24363349258bd718a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/acquire.py",
+      "size": 2645,
+      "sha256": "23d03f94df4ae3385d383f44ccd472c79c9aa4e071d54e7661d0353f47e91629",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/csic.py",
+      "size": 2287,
+      "sha256": "453188e61e0e266697db7eb231101183afdfef557a6b36e4b92b111271293d24",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/deduplicate.py",
+      "size": 261,
+      "sha256": "8153f97cbe1d73e0ae7a8568769efd7d2037e71685f7c72ef41846090cfb6089",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/evaluate.py",
+      "size": 110,
+      "sha256": "f11232a18d7b5760733cefb8f2fe76cbf683e544f646848abae1fc5866dd2c2e",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/evaluation.py",
+      "size": 10817,
+      "sha256": "1e3b4c71920f7d86e9ba820ad5c9a32b1e1b28cac88e53b2537ee2e0853e798f",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/inspect.py",
+      "size": 2143,
+      "sha256": "c7788d1eaf4bc6c5e57c290b298aaf76bb8054a50104efb766205bfdb7458025",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/leakage_check.py",
+      "size": 892,
+      "sha256": "e890ebf0d59f9f67952c1c864205a57f5c38860f71df451c108d21270f742579",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/load_samples.py",
+      "size": 4674,
+      "sha256": "3806e576b935105c12bbe07b455dedec45d3dd9f40ea3e2fbedb3eea67bd53b7",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/pipeline.py",
+      "size": 9145,
+      "sha256": "24520b1bc58151f6c42483e68946f474ed738399c4d5443ee4ab6e318d2725c1",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/preprocess.py",
+      "size": 1649,
+      "sha256": "27e876f8d12c57755ac1aaf9fd618b13dd91e1cb6c88ee9307180bc10c51ae1a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/profile_data.py",
+      "size": 2918,
+      "sha256": "7306cdb221e10d6b9ae1908e37261343f4984cd8d16011b67d5762b553b5b565",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/recover_sources.py",
+      "size": 6694,
+      "sha256": "106145654a833225a55834e0ea0e13cb2fb45c2a882d09ea6b2e81c11aa41515",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/register.py",
+      "size": 2314,
+      "sha256": "7eb94b10be59e541a1c6a8de045b6246699bdffeebc895098f1cb54402d78efa",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/source_io.py",
+      "size": 2222,
+      "sha256": "b7709d78728722e22a9b1dce2ebc482bf38d670abef16d5f60e6fc066bb2110e",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/split_dataset.py",
+      "size": 2477,
+      "sha256": "e41adb41e9ae543128108ed919e7924e6bde9d092ac309c2d6f4cd5c60818257",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "ml/train.py",
+      "size": 6310,
+      "sha256": "be8488955f74311c482665c01c1fe0fb9578dad86a6c6a486bbc356e103d1452",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "models/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "pyproject.toml",
+      "size": 218,
+      "sha256": "617fc78b71ca7eed8020c3a3aa5b1354f7ce281997d6d44f789fd78195d577cd",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "raw_sources.dvc",
+      "size": 119,
+      "sha256": "67a240d5249587f5d03ca33a85a3bfda7343c9dd354dc53704276b39086e6284",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "requirements.lock",
+      "size": 2718,
+      "sha256": "a5dbae12399370ac20722f96053f618226252d5e93544d011621980c59ab0f20",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 451,
+      "sha256": "6cfe84057b290ce5298ef72910666973621f6334f21f1657831d55450cddb7fe",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/audit.py",
+      "size": 1223,
+      "sha256": "f1f71195a01d505ac89e577a1b36115012e17b33cb4c44e18d9fbf1a74acb5ef",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/benchmark.py",
+      "size": 5117,
+      "sha256": "2c18cf697b073bc7f19290010f709d9a7b8973e1bb81761db79b17b743c4f183",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/bootstrap.py",
+      "size": 456,
+      "sha256": "5a2428e1eae184f3292ceb7abec626162a0206df08534edea93d25479172e8c2",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/cache_sources.py",
+      "size": 2316,
+      "sha256": "af773910952b299aae6443dbb57f6c110faa668fa8401e8c48699f05d8ce29a7",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/checkpoint.py",
+      "size": 1901,
+      "sha256": "f6c499506096fa2e64c819ddf1dc25116bddcf3350c40733b725aee6d93156da",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/ci_environment.py",
+      "size": 1837,
+      "sha256": "d0d9929e288334d767b7cd0a92b1e773057ad96bb08199715e3d4f0e8d218809",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/clean_regression.py",
+      "size": 4075,
+      "sha256": "0977fdecba4963cd90ec66fb1322dbf05a84bd2f83cacf918c69da0bee83e411",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/continuation_regression.py",
+      "size": 7176,
+      "sha256": "18243203c719eab56c0b4aa8eb7e4a558e38d70a6de80615160f9e55cb1b16a3",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/demo_simulation.py",
+      "size": 2795,
+      "sha256": "fc160b83b07c8cad6c4ff10a1c7301b7302ada5bfb85a3cbb6a474589bbe0851",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/docker.py",
+      "size": 1101,
+      "sha256": "dbf4b1aba8c6c4dbfae39d5306d8d6e3e7992eddddba55db4cb4d0430b566a51",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/evidence.py",
+      "size": 2803,
+      "sha256": "4e041e8566401f9ed2190da5782b20968b3b3734460bd826272d9aff53f60bcc",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/export_sql_evidence.py",
+      "size": 802,
+      "sha256": "a52f698d61d05471870fa34e4e77f1f5fd2f175f6fe291c194fe4c7804cda6b7",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/finalize_ledger.py",
+      "size": 6015,
+      "sha256": "2ec0e3ef55025033aebffdd58101a67ab3fcaef9de79d8d48cbeae9583123178",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/generate_traffic.py",
+      "size": 804,
+      "sha256": "c5c08693420d397d19fe167a4d82fe50c7191f2e07dbbd4db178cfa6047eac45",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/initialize_ml.py",
+      "size": 784,
+      "sha256": "1e25838eec92e8268e4dc5ba070b1ccab152ba50786922d9a80218a8398d0d52",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/install_docker_wsl.sh",
+      "size": 983,
+      "sha256": "e1b837b72478d626dfd70ff645eb5bc3ea64f1ed1af3a346d65254f05c1b897a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/local_postgres.ps1",
+      "size": 768,
+      "sha256": "f95df8a101ad6526df3213b18aba0dd54334446821d1b498b7c0c483ca1fff6c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/migrate.py",
+      "size": 1181,
+      "sha256": "7312d2968996c3a1e72f2c48656321a4c479264a6a2c2dbb217bb295b8ed199c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/package_evidence.py",
+      "size": 134,
+      "sha256": "ea02465930b2f079d253daa323073f53601b5fcb960638ae0b4aaa2f2e901587",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/prepare_docker.py",
+      "size": 786,
+      "sha256": "e86055c4d016534e718acf9b5eb38ad42063c2fbe9b3bc9b7c1786b5388d0595",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/prevention.py",
+      "size": 5960,
+      "sha256": "d84e04798a99980ae7748de3f44397cca101015b2c6e945bb6f20550f13f2c83",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/profile_sources.py",
+      "size": 3427,
+      "sha256": "280132d36fa21f894bfd50ffcb24a66bf565857537564cebf022298f688cc961",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/record_release.py",
+      "size": 7393,
+      "sha256": "50913a031a38f1740747377cb1aade3ed3f6a3cf32efb5b049eaf532d5562fc5",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/reference_categories.py",
+      "size": 2785,
+      "sha256": "f96214d154148e599e98cde1c7d69c2981c38a6ed84d8f00f68d55baa6dc8256",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/release_package.py",
+      "size": 19187,
+      "sha256": "567b2e1aadd4292b8b22276090139bda863b0eb760ab4f06776b0bd01cc1021c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/review.py",
+      "size": 2091,
+      "sha256": "d1d36e2e3f0fb0e444c1f250b6a4a6b958d7a92bf744a63f6d641aac23ecfca5",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/schema_dictionary.py",
+      "size": 1751,
+      "sha256": "48f196b2c9948a6a5c46e0b766aebca1a845490d03cacfb431b2ce55eb22e75a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/serve_local.py",
+      "size": 2331,
+      "sha256": "b5f8340220ce6a519400d6c85670af3db7603000f075806c2d0ff116ca1f32e3",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/stop_local.py",
+      "size": 684,
+      "sha256": "22f18a918f7b86dcd00ecc294e14c09731bb77288f8ae27fd2f1f252bf36465f",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/tasks.ps1",
+      "size": 860,
+      "sha256": "181cd3f8f6cb2a8621daacc53e0fd01a3fa36342a93181dd2edbd602160a72f5",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/test_environment.py",
+      "size": 2728,
+      "sha256": "de2c67730a5e6d29e0074be8a3eee3ad185edddc87c875668ac70131499911c2",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/upgrade.py",
+      "size": 370,
+      "sha256": "b51ee8135aa7e2857a2c87553dac964066d05ad724ae63da7e9b6333256ed431",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/verify_cold_start.py",
+      "size": 3123,
+      "sha256": "f5dfef3f3c7ab2911ebaee393c93b40814eff2dc75da100ee2c37e4f8591a585",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/verify_final.py",
+      "size": 3359,
+      "sha256": "3a9a0201847c666e363febac45d8acce0328abcc35d6a9fdc253cf0764c10fcc",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/verify_package.py",
+      "size": 1920,
+      "sha256": "f49261aa6f2860a4eeb520021578fb217fd6f69a9451aa1b0b010b0c4310741a",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/verify_recovery.py",
+      "size": 1907,
+      "sha256": "599d30bc27ea754793406f169b693cea92083ea33c1be4c9cb3f19ebb2503230",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/verify_services.py",
+      "size": 1588,
+      "sha256": "d1417d8092c1f8b2838bac4886aed45a37ef4ae1989b14155a16a3ca629febc6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/with_docker_env.py",
+      "size": 1118,
+      "sha256": "ada7ec94c53fb05b22be9165f4d6798fd41bb6299fd05c2236c22e262eda2327",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/with_env.py",
+      "size": 370,
+      "sha256": "2e405ec55a0cd8732d7eafc52ab7d8b539ab67094572a738616c19b192876b23",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "scripts/wsl_keepalive.ps1",
+      "size": 749,
+      "sha256": "2c426a9a273f44e4cfc29f884bbbff91742133797755a814bc2847f60fa4d4e0",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/conftest.py",
+      "size": 1124,
+      "sha256": "256d494687722da6a8e5d7c2e8a91ee490e60a326f10c434813e67d5a9b58f56",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/db/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/db/test_concurrency.py",
+      "size": 3059,
+      "sha256": "8305e0fd93c342164226503d24e85052392baa5b91f11d59d2008dc9ad5e2f0c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/db/test_core.py",
+      "size": 6830,
+      "sha256": "f20b2559b30937795e8e9b40c3353192e26f6da5444d6d8767308a596b74a890",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/db/test_snapshots.py",
+      "size": 1629,
+      "sha256": "51d3561969f82943fd76e44ae2f6f144ac3eff719226545ab71eb017f044d918",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/integration/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/integration/test_api.py",
+      "size": 4973,
+      "sha256": "a39c51ec0446fa2ae3fb02af630c215fa014754a3b01f61dfb74e89e1291f003",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/integration/test_workbench.py",
+      "size": 2192,
+      "sha256": "3f6cfc338fd67c258057366d576b0761df1b85c59201afd7e48dfc2eafbfdd97",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/security/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/security/test_investigator.py",
+      "size": 2052,
+      "sha256": "9ab94e342da18a6f9f12a3e5bdbb1c36f9de83d9455aee1469ec36640edd3364",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/security/test_roles.py",
+      "size": 1792,
+      "sha256": "0dae6550d3ea1512878f97c774d93e09ad0a8c79beba0f382b050359573442a1",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/smoke/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/smoke/test_postgres.py",
+      "size": 350,
+      "sha256": "449418dbeab58c1b4ac73b55a1888da463d614d9342927ea4117780dc1dd1545",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/.gitkeep",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_csic.py",
+      "size": 850,
+      "sha256": "84064b401c58845f1606c6deab14e5c3c6c0be196618832906e213d92a5ce59c",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_dashboard.py",
+      "size": 337,
+      "sha256": "1ff5cf3be14b361908042ab432397fe4e8a7574724df29a72a37175ec8fc2b0e",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_detector_modes.py",
+      "size": 2335,
+      "sha256": "f3d0c079cbed186c263f955f5b89f8bb4f265b62c6a4b4a781659154320bd383",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_model.py",
+      "size": 1473,
+      "sha256": "47853a8b967b05b3e15f87898e1ff54506c278f35700f5b946d21c874d1b12d2",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_preprocess.py",
+      "size": 1236,
+      "sha256": "e8878ed624950e4c51a90e8899db82864c3607387b507823aabe3ae7c8666063",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_rules.py",
+      "size": 2786,
+      "sha256": "1cc80b5fada08a9c6f5f6d130c92f3ec4dca61d7e45e77859249c18f47210087",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "tests/unit/test_source_io.py",
+      "size": 781,
+      "sha256": "6e2bcba3f38b6e5ee78d200bdca2b312426e183c0205c78bef0ead333205645b",
+      "basis": "First-party project source/config/documentation or provenance metadata; private owner-controlled backup selection, not public redistribution authorization"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/api_checks.json",
+      "size": 29873,
+      "sha256": "d38b5307574eae70d23f6fb67b686d3452f29dea08ea8b71adb86081a1f4d975",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/backup_scope_verification.json",
+      "size": 377,
+      "sha256": "1e8e5a5277c063cad6cc7be965e45f64d84511a32d8c76ac20c23caca874f599",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/browser_checks.json",
+      "size": 140795,
+      "sha256": "aa207ecb63444f607462ec508c5c76fc545278aa0e1e7ae1f48127d0cd3f7150",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/commands.json",
+      "size": 75186,
+      "sha256": "1daa24d397ae571b69f3d561f4b030f550a62b2586c09abb3beeb8beaa04f3cb",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/database_after.json",
+      "size": 2321,
+      "sha256": "9057179132c5a5d7f9e0f99b520128dbc429ae517d6f8f62385e978c401bee53",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/database_before.json",
+      "size": 2321,
+      "sha256": "9057179132c5a5d7f9e0f99b520128dbc429ae517d6f8f62385e978c401bee53",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/database_catalog_and_runtime.json",
+      "size": 29887,
+      "sha256": "0733960cae38be194a9ca0b4eadc6b30e2384d9a895b6962e829675a7c4289d0",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/demo_existing_records.json",
+      "size": 12893,
+      "sha256": "87c0253eb9bf122ab081d70daf29b8b2f595a2c15917ec307ed0fa428bb66a71",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/DEMONSTRATION.md",
+      "size": 7322,
+      "sha256": "db8335d0131e33959779a706a3fd85f8c141dd40a77762043e29ddef8f27817f",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/DIRECTORY_STRUCTURE.txt",
+      "size": 32344,
+      "sha256": "ca0d60eee33c17cc86a26d58ea65dd79c3eb2df75a400f9e63adcd89302de757",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/evidence_verification.json",
+      "size": 4834,
+      "sha256": "09d20c0ce46f10b9e5043e38610f188c464387ba952bd9267c30dcda8e2c56d2",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/historical_gate_provenance.json",
+      "size": 1098,
+      "sha256": "eab9500d19188d8decd2adc5ad26c1253a31ec66c7159914cf317457e04d8d0e",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/IMPORTANT_FILES.md",
+      "size": 2526,
+      "sha256": "b5cc10cdc539517af4358871266ee9a2a8d7b65124c6e87184bc235faa34dff4",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/operational_status.json",
+      "size": 842,
+      "sha256": "1692d2a00c6c2f41e1cc11218961d2c4dd9490ec134cdcb9944dcbec15d7a90b",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/OPERATIONS_AND_BACKUP.md",
+      "size": 8654,
+      "sha256": "807b62a25fd11ad2c10b207d049b1e7a384096e14e634de3450aef4848b9a770",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/original_requirements.csv",
+      "size": 52213,
+      "sha256": "6b1081260d098b09925b3c30f3c380c487b45901caa00ae2513f5665ab8e8040",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/original_requirements.json",
+      "size": 74317,
+      "sha256": "98c113a2cac3424b429788915bde2ab28a72737c7e37f6c35b57d6a9cdc6bd4c",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/ORIGINAL_REQUIREMENTS_REVIEW.md",
+      "size": 54815,
+      "sha256": "56c21f13cf3a617a625e3df29e4b7cb902ac0a52dd15c740a4ac3d90f47c5de9",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/readonly_inference.json",
+      "size": 1451,
+      "sha256": "01074e0f0a451f25a30945436045afab55583ca4ad5995430be9ce77539cb061",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/release_baseline.json",
+      "size": 98378,
+      "sha256": "b0d02457a8f5fb27cbe6cf43a5b7b1298c214573d08a809328106a95e1e486b7",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/01-overview.jpg",
+      "size": 58886,
+      "sha256": "baa38596b311a96ff3f7f148059be182c828a9c611c67d153e311381609d312c",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/02-playground.jpg",
+      "size": 66210,
+      "sha256": "32fa2ff0c289403ef6d44fdc0d7e321261fe04baca44bcd2de57e02f0d5e50c5",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/03-alerts.jpg",
+      "size": 86715,
+      "sha256": "90d18c00a030e67df73b9d1bf56fe06628937d364f48d5898ec4a10d73cb3e84",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/04-incidents.jpg",
+      "size": 119800,
+      "sha256": "16906ad9f2f5e3dc593906a672b690b82f7024ac08388ed8dae51ce016a3f6e5",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/05-analytics.jpg",
+      "size": 86391,
+      "sha256": "b5e9a1d768e2f630ed592c2d5d55f70ced887e09f1f1258a7be5641f16616acf",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/06-model-evaluation.jpg",
+      "size": 78655,
+      "sha256": "038aac60858a0be1540508384ce74a396af9d5c6a0e692e129be1af383a96191",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/06b-d2-limit.jpg",
+      "size": 67472,
+      "sha256": "12324af380f40fc846bcfa55c40429b75506872858b83e32a342cccadd766a25",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/06c-d4-domain-shift.jpg",
+      "size": 81719,
+      "sha256": "9633bb3168377f355c3bccec1352db5e85374c24e94dd161167809bae658f68f",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/07-datasets.jpg",
+      "size": 60472,
+      "sha256": "f67537d29bd598bf38b98786ece5d2178f50adee7e56810958dfa75586223fd4",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/08-audit-analyst.jpg",
+      "size": 52203,
+      "sha256": "e467a928b41ec66b80972001a40959c95e57cc44a45c2365df30a70ba9993cf3",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/08b-audit-admin.jpg",
+      "size": 96350,
+      "sha256": "92cafd4075af9de29fedf1d280b14921b3dbb53abfb0126931d45e6bb1771911",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/screenshots/09-investigator.jpg",
+      "size": 58442,
+      "sha256": "901f3cc2d5880c2e3423c8209d1a3ccb89969407d47957373db06e689b4b8760",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/services_begin.json",
+      "size": 4076,
+      "sha256": "058b8b9f83e45c3d4018d84b3c092af63069da8e479c99b8541f85c62b3e1d39",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/software_inventory.json",
+      "size": 592,
+      "sha256": "90eeb84c7968ea7d84948bdea139970d680a230347154dc02dc8e3a75a5182c7",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/source_and_database_integrity.json",
+      "size": 4639,
+      "sha256": "8bf7d7fe1711482a9371e74dee9eb75a0d625d51ef7bba1f6165cdcfb72befaa",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/SUMMARY.md",
+      "size": 3574,
+      "sha256": "ec05d1db9b4d71e96442913f69be1536a44464f07a79952751defd67b2cd545a",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    },
+    {
+      "path": "reports/audits/rc-a7e8c96-20261120/training_source_integrity.json",
+      "size": 301,
+      "sha256": "77178a65590dd34072f520fd69fb4050d085d06e96cbba4c0ec9f4d8991f7fa7",
+      "basis": "New first-party audit findings, aggregate facts, hashes or screenshots of owned synthetic/aggregate dashboard evidence"
+    }
+  ],
+  "excluded_existing_tracked_files": [
+    {
+      "path": "data/.gitkeep",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/.gitignore",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D1_pipeline_profile.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D1_schema_actions.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D2_pipeline_profile.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D2_schema_actions.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D3_pipeline_profile.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D3_profile.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D3_profile.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D4_other_attack_exclusions.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D4_pipeline_profile.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D7_reference_categories.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/D7_reference_coverage.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/class_distribution.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/D1_publisher_20261119T051107.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/D1_publisher_20261119T051659.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/D2_publisher_20261119T051107.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/D2_publisher_20261119T051659.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/manifest_20261119T051107.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/history/manifest_20261119T051659.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D1.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D1_review_queue.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D2.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D2_review_queue.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D3.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/profiles/D4.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/data/source_file_profiles.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/demo_results.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_0/baseline_20261119T034553033217.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_0/continuation_baseline.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_0/continuation_baseline_20261119T050534950148.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/compose_20261119T034947780696.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/continuation_compose_config_20261119T051257867815.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/continuation_container_postgres_20261119T051400845541.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/continuation_docker_install_20261119T051010612049.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/dependencies_20261119T034604093190.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/dependencies_retry_20261119T034952037036.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/dependency_check_20261119T035228648727.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/postgres_start_20261119T034948192462.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/postgresql_binary_provenance.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_1/smoke_20261119T035233230397.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/compile_20261119T040502273305.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/compose_build_20261119T042358871602.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/config_static_20261119T042521331621.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_ci_actual_20261120T135818598258.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_ci_dry_20261120T133956117561.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_cold_gate_20261120T135624170647.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_cold_start.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_cold_verified_20261120T135706098347.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_dependency_fix_20261119T051507717968.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_deploy_20261119T061551983826.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_docker_build_20261119T052003747578.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_final_image_20261119T055555714817.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_final_linux_regression_20261120T134419063745.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_hybrid_stack_20261119T055624834114.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_integrated_build_20261119T055555713819.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_integrated_up_20261119T055558363566.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_lineage_sync_20261120T135145569032.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_linux_tests_20261119T061604724149.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_local_cache_20261119T054726484831.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_recovery.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_release_build_20261120T134110697629.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_release_image_20261119T061050951434.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_release_up_20261120T134132895721.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_restart_recovery_20261120T132801651059.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_single_image_20261119T052100939702.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_track_all_raw_20261119T054730765564.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_ui_release_build_20261120T134617796228.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_ui_release_linux_20261120T134654453159.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_ui_release_up_20261120T134640554950.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/continuation_unit_regression_20261119T053757471481.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dependency_final_20261119T042402197432.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dependency_repair_20261119T041009421707.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_cache_20261119T042404623865.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_cache_retry_20261119T042520807900.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_dry_20261119T040842719078.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_dry_fixed_20261119T041048045475.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_init_20261119T040838334941.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_init_fixed_20261119T041034125659.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_init_recovered_20261119T041145982470.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_smoke_dry_20261119T041249423354.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_smoke_final_20261119T041458126139.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_track_d3_20261119T041148064011.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_track_d3_fixed_20261119T041245978922.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/dvc_track_final_20261119T041455379399.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/final_lint_20261119T042522264594.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/lint_20261119T040441368750.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/lint_fixed_20261119T040501189418.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/lint_latest_20261119T042057820527.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_10/lint_release_20261119T041831388592.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/checkout_refresh_failure.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_checkout_20261119T043119149380.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_checkout_commands.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_demo_results.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_final_commit.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_regression.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/clean_regression_final.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_commands_20261119T062407.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_commands_20261120T132946.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_commands_20261120T133711.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_demo.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_evaluation_repaired_20261120T133759892342.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_repaired_20261120T133600611798.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_clean_run_20261119T062728445154.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_hybrid_demo_20261119T060056742604.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_metric_repro.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_native.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_native_final.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_native_final_20261119T061348831716.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/continuation_native_regression_20261119T055217238264.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/final_clean_20261119T043159215247.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/final_release_clean_20261119T043614558787.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/full_regression_20261119T042134399577.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/local_demo_20261119T041239994493.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/regression.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/regression_latest.xml",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_11/regression_latest_20261119T042302853872.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/cleanup_recorder_20261119T043725094628.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_dependencies_20261120T135501298591.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_health.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_lint_20261120T135456852684.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_review_20261120T135503161474.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_services_20261120T134724218346.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_final_services_20261120T135150092243.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_package_draft_20261120T134230939797.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_package_final_20261120T135308982539.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_package_verify_20261120T134907286445.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_package_verify_20261120T135310729418.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_package_verify_20261120T135910024580.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_release_bundle_20261120T135908147626.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_release_lint_20261120T135904319658.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_release_review_20261120T135906609678.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_secret_final_20261120T134534176276.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/continuation_secret_review_20261119T061753809619.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/diff_review_20261119T043113692282.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_demo_20261119T043318826031.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_diff_20261119T043954282823.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_diff_check_20261119T043659769745.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_health_20261119T043655467986.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_lineage_20261119T043309812166.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_lint_20261119T043657136118.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_quality_20261119T043951931621.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_scan_20261119T043953847710.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/final_secret_review_20261119T043659308505.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/keyword_review_20261119T043114143060.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/keyword_review_fixed_20261119T043200509622.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/ledger_20261119T043951244029.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/lint_package_20261119T043007468682.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/package_20261119T043727222714.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/package_utf8_20261119T043813434566.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/package_verify_20261119T043814770311.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/refresh_services_20261119T043646920507.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/restart_final_services_20261119T043315986534.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/review_latest_20261119T042406690587.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/run_final_20261119T043653034524.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/source_review_20261119T042100345793.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_12/stop_old_services_20261119T043308215184.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/actual_sql_20261119T043502696017.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/benchmark_results.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/benchmark_results.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_alerts_open_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_alerts_open_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_incident_alerts_alert_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_incident_alerts_alert_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_endpoint_ts_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_endpoint_ts_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_hash_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_hash_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_ts_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/explain_requests_ts_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_benchmark/index_comparison.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_dictionary_20261119T061455747329.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_indexes_20261119T061508680228.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_investigator_upgrade_20261119T054231988184.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_snapshot_upgrade_20261119T053257489359.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/continuation_upgrade_20261119T053132126857.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/db_final_20261119T040813595564.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/db_gate_20261119T035729923185.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/db_gate_fixed_20261119T035749615033.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/dictionary_20261119T040815308559.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_alerts_open_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_alerts_open_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_incident_alerts_alert_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_incident_alerts_alert_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_endpoint_ts_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_endpoint_ts_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_hash_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_hash_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_ts_idx_after.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/explain_requests_ts_idx_before.txt",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/final_schema_20261119T042253862117.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/fresh_final_20261119T040808385566.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/indexing_20261119T035858369853.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/indexing_final_20261119T040520026455.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/indexing_fixed_20261119T040415275159.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/migrate_20261119T035525338110.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/migrate_fixed_20261119T035744812875.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/migrate_retry_20261119T035632302350.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/privilege_migration_20261119T042125630756.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_2/sql_reports.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/acquisition_20261119T035449100096.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/acquisition_fixed_20261119T035758874941.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_file_profiles_20261119T061619734377.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_final_checksums_20261120T135137704048.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_kaggle_sdk_20261119T050731457116.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_profile_fixed_20261119T061651310195.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_profiles_complete_20261119T061751223891.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_profiles_complete_20261120T135136293292.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_recovery_20261119T051119052928.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_recovery_final_20261119T051705304197.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_reference_categories_20261120T135043086805.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_sdk_install_20261119T050634087681.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/continuation_verify_20261119T051706758656.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/hashes_20261119T040848564502.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/lineage_20261119T040847274438.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_3/profiles_20261119T041623034139.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_cache_final_20261119T061659781856.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_context_dvc_20261119T053151555136.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_csic_unit_20261119T052932750195.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_dvc_final_20261119T052751232374.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_final_dvc_verified_20261119T062004955988.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_full_dvc_20261119T052008947134.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_pipeline_unit_20261119T052532278678.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/continuation_provenance_dvc_20261120T135241934129.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/dvc_repro_20261119T040840416794.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/dvc_repro_fixed_20261119T041044730739.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_4/preprocess_unit_20261119T041627259617.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/continuation_evaluation_protocol2_20261119T053803608414.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/continuation_heldout_evaluation_20261119T053629029675.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/continuation_model_register_20261119T054233866080.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/continuation_modes_20261119T054457227559.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/detection_final_20261119T041737805757.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/detection_repaired_20261119T041809257121.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/detection_temp_fixed_20261119T041830681796.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/evaluate_20261119T041745519768.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/fallback_metadata_repair_20261119T043056860021.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/rules_20261119T035756079727.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/train_20261119T041741239142.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_5/unit_detection_20261119T040320117502.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_6/api_final_20261119T041003229872.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_6/api_gate_20261119T035753684356.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_6/api_release_20261119T041813375282.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_6/continuation_api_regression_20261119T054507019885.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_6/sql_report_api_20261119T043500912379.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_isolation.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_repaired_start_20261119T061145454682.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_repaired_stop_20261119T061158742810.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_start_20261119T060642516617.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_stop_20261119T060656710230.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_verified_start_20261119T061227595826.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_lab_verified_stop_20261119T061241692667.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_prevention_20261119T060653756078.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_prevention_repaired_20261119T061156957628.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/continuation_prevention_verified_20261119T061238879039.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_7/prevention_20261119T040444505278.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/browser_verification.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_alerts.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_analytics.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_audit.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_benign.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_browser_actions.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_dashboard_component_20261119T054238231521.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_datasets.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_final_component_20261120T134530660733.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_investigator.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_mobile.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_model_evaluation.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_overview.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_playground.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/continuation_workbench.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/dashboard_analytics.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/dashboard_audit.jpg",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/dashboard_component_20261119T040326106166.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/dashboard_release_20261119T042331752912.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_8/services_20261119T041237231455.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_9/continuation_workbench_security_20261119T055711067803.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_9/investigator_20261119T040418983428.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_9/investigator_release_20261119T042335801257.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence/phase_9/security_final_20261119T041008599604.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence_bundle/README.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/evidence_index.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/final_report.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/final_summary.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/.gitignore",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/active.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_ablation.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_combined_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_ml_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_precision_recall.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_roc.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_rules_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D1_test_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_ablation.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_combined_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_ml_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_precision_recall.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_roc.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_rules_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D2_heldout_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_ablation.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_combined_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_ml_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_precision_recall.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_roc.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_rules_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D3_adversarial_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_ablation.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_combined_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_ml_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_precision_recall.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_roc.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_rules_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D4_heldout_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_ablation.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_combined_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_ml_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_precision_recall.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_roc.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_rules_confusion.png",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/D8_SYNTHETIC_COVERAGE_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/comparison.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2/evaluation_plan.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D1_test_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D2_heldout_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D3_adversarial_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_combined_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_combined_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_ml_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_ml_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_rules_fn.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b/D4_heldout_rules_fp.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/prevention_results.csv",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/qa_progress.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/release_state.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/evidence_index.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/final_report.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/final_summary.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/limitations.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/qa_progress.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/releases/132b339/verification_matrix.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/training_history/initial_authentic_run.json",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "reports/verification_matrix.md",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "vuln_lab/.gitkeep",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "vuln_lab/init.sh",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "vuln_lab/init.sql",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    },
+    {
+      "path": "vuln_lab/main.py",
+      "reason": "Historical/derived reports or evidence may contain extracted dataset records/environment traces; locally verified but not cleared into the minimal portable selection"
+    }
+  ],
+  "control_files_without_self_hash": [
+    "checksums.sha256",
+    "release_manifest.json"
+  ],
+  "known_private_credential_scan": {
+    "files_checked": 192,
+    "matches": 0,
+    "secret_values_or_credential_hashes_exported": false,
+    "images": "Masked token fields only; no show-password control used"
+  }
+}

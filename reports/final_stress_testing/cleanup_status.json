@@ -1,0 +1,15 @@
+{
+  "qa_services_stopped": true,
+  "qa_volume_retained": "sqli_stress_20261203_data",
+  "data_deleted": false,
+  "normal_api_ready": true,
+  "normal_dashboard_ready": true,
+  "ports_open": {
+    "55436": false,
+    "8016": false,
+    "8017": false,
+    "8516": false,
+    "8004": true,
+    "8504": true
+  }
+}

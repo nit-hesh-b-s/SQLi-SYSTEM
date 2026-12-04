@@ -1,0 +1,82 @@
+{
+  "scope": "D3_adversarial",
+  "sources": [
+    "D3"
+  ],
+  "run_id": 9,
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "data_kind": "real",
+  "label_basis": "source labels with deterministic sanitation",
+  "n": 9185,
+  "positive": 9185,
+  "negative": 0,
+  "baselines": {
+    "rules": {
+      "accuracy": 0.2753402286336418,
+      "precision": 1.0,
+      "recall": 0.2753402286336418,
+      "f1": 0.4317910192931535,
+      "fpr": null,
+      "fnr": 0.7246597713663582,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 6656,
+      "tp": 2529,
+      "threshold": 0.35,
+      "p50_ms": 0.5984999952488579,
+      "p95_ms": 2.0742750020872336,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "adversarial_candidate": 0.2753402286336418
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    },
+    "ml": {
+      "accuracy": 0.9932498639085465,
+      "precision": 1.0,
+      "recall": 0.9932498639085465,
+      "f1": 0.9966135022940791,
+      "fpr": null,
+      "fnr": 0.006750136091453457,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 62,
+      "tp": 9123,
+      "threshold": 0.125,
+      "p50_ms": 1.3401000032899901,
+      "p95_ms": 2.4108000070555136,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "adversarial_candidate": 0.9932498639085465
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    },
+    "combined": {
+      "accuracy": 0.993358737071312,
+      "precision": 1.0,
+      "recall": 0.993358737071312,
+      "f1": 0.9966683052050904,
+      "fpr": null,
+      "fnr": 0.006641262928688078,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 61,
+      "tp": 9124,
+      "threshold": 0.075,
+      "p50_ms": 2.0114000071771443,
+      "p95_ms": 4.182175012829248,
+      "latency_sample_count": 256,
+      "per_category_recall": {
+        "adversarial_candidate": 0.993358737071312
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    }
+  }
+}

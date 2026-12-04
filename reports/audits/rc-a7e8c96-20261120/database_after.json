@@ -1,0 +1,97 @@
+{
+  "database": "sqli",
+  "version": "16.6 (Debian 16.6-1.pgdg120+1)",
+  "tables": {
+    "active_dataset": {
+      "rows": 1,
+      "multiset_md5": "6715fcb5de42736762652070d92dde65"
+    },
+    "alerts": {
+      "rows": 11,
+      "multiset_md5": "30150dfdd2f944cb6601527637d15f77"
+    },
+    "audit_log": {
+      "rows": 72,
+      "multiset_md5": "3893dbf5a889dcf2f991bde577ab95e5"
+    },
+    "catalog": {
+      "rows": 2,
+      "multiset_md5": "984f36ec38501bdfcee12acb58b3834b"
+    },
+    "data_sources": {
+      "rows": 8,
+      "multiset_md5": "f228a838dd332d58cdb00ac0f1d2a23b"
+    },
+    "dataset_snapshots": {
+      "rows": 1,
+      "multiset_md5": "5770954ffc08843fb800cbf679b08915"
+    },
+    "detection_results": {
+      "rows": 14,
+      "multiset_md5": "03b654a85f56255e96d1927cda4d3357"
+    },
+    "evaluation_metrics": {
+      "rows": 255,
+      "multiset_md5": "6eccbedf37bc605a0f6d3269e8be91d8"
+    },
+    "incident_alerts": {
+      "rows": 11,
+      "multiset_md5": "8ddf018b226ad6d315b8a39a4184aa13"
+    },
+    "incidents": {
+      "rows": 3,
+      "multiset_md5": "0b21d377b0fb59aa2a408809b2f4d761"
+    },
+    "labelled_samples": {
+      "rows": 66705,
+      "multiset_md5": "9ab141e6a960f1ddbcc6139f4881203f"
+    },
+    "model_runs": {
+      "rows": 3,
+      "multiset_md5": "967e7614ea5acae03b19de6989a67ab4"
+    },
+    "principal_map": {
+      "rows": 4,
+      "multiset_md5": "d89545ea118838da6bc992eaa7f10d84"
+    },
+    "requests": {
+      "rows": 14,
+      "multiset_md5": "c6cf3671f6ef7e7acd5a51ece8db3b89"
+    },
+    "sample_snapshot_members": {
+      "rows": 66705,
+      "multiset_md5": "f24c6107f8882a2b6d0017d6b4f6b238"
+    },
+    "users": {
+      "rows": 4,
+      "multiset_md5": "19af428d0d7780394d79a16b66cf3b0b"
+    }
+  },
+  "sequences": [
+    [
+      "alerts_alert_id_seq",
+      11
+    ],
+    [
+      "audit_log_audit_id_seq",
+      72
+    ],
+    [
+      "detection_results_detection_id_seq",
+      14
+    ],
+    [
+      "incidents_incident_id_seq",
+      11
+    ],
+    [
+      "model_runs_model_run_id_seq",
+      11
+    ],
+    [
+      "users_user_id_seq",
+      4
+    ]
+  ],
+  "method": "Explicit READ ONLY transaction; sorted hashes of complete JSONB rows, no row contents exported"
+}

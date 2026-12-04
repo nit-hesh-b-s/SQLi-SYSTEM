@@ -1,0 +1,444 @@
+{
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "evaluation_dir": "reports/metrics/char-logreg-bb6ae2a2a6-504c09f31b-protocol2",
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "scopes": [
+    {
+      "scope": "D1_test",
+      "sources": [
+        "D1"
+      ],
+      "run_id": 9,
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+      "data_kind": "real",
+      "label_basis": "source labels with deterministic sanitation",
+      "n": 4635,
+      "positive": 1706,
+      "negative": 2929,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.7799352750809061,
+          "precision": 0.9420103092783505,
+          "recall": 0.4284876905041032,
+          "f1": 0.589041095890411,
+          "fpr": 0.015363605326049846,
+          "fnr": 0.5715123094958968,
+          "roc_auc": 0.7059451569121015,
+          "tn": 2884,
+          "fp": 45,
+          "fn": 975,
+          "tp": 731,
+          "threshold": 0.35,
+          "p50_ms": 0.21449999621836469,
+          "p95_ms": 0.6279249901126605,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "unknown": 0.4284876905041032
+          },
+          "fp_saved_count": 20,
+          "fn_saved_count": 20
+        },
+        "ml": {
+          "accuracy": 0.9685005393743258,
+          "precision": 0.9271631982475356,
+          "recall": 0.9923798358733881,
+          "f1": 0.9586636466591166,
+          "fpr": 0.04540798907476955,
+          "fnr": 0.0076201641266119575,
+          "roc_auc": 0.9981468414052466,
+          "tn": 2796,
+          "fp": 133,
+          "fn": 13,
+          "tp": 1693,
+          "threshold": 0.125,
+          "p50_ms": 0.8879500019247644,
+          "p95_ms": 1.4363999980560038,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "unknown": 0.9923798358733881
+          },
+          "fp_saved_count": 20,
+          "fn_saved_count": 13
+        },
+        "combined": {
+          "accuracy": 0.9598705501618123,
+          "precision": 0.9072883172561629,
+          "recall": 0.9923798358733881,
+          "f1": 0.9479283314669653,
+          "fpr": 0.05906452714236941,
+          "fnr": 0.0076201641266119575,
+          "roc_auc": 0.9978960846321119,
+          "tn": 2756,
+          "fp": 173,
+          "fn": 13,
+          "tp": 1693,
+          "threshold": 0.075,
+          "p50_ms": 1.1102000062237494,
+          "p95_ms": 1.9599750012275763,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "unknown": 0.9923798358733881
+          },
+          "fp_saved_count": 20,
+          "fn_saved_count": 13
+        }
+      }
+    },
+    {
+      "scope": "D2_heldout",
+      "sources": [
+        "D2"
+      ],
+      "run_id": 9,
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+      "data_kind": "real",
+      "label_basis": "source labels with deterministic sanitation",
+      "n": 1,
+      "positive": 1,
+      "negative": 0,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "threshold": 0.35,
+          "p50_ms": 0.10859999747481197,
+          "p95_ms": 0.10859999747481197,
+          "latency_sample_count": 1,
+          "per_category_recall": {
+            "unknown": 0.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 1
+        },
+        "ml": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "threshold": 0.125,
+          "p50_ms": 0.635599993984215,
+          "p95_ms": 0.635599993984215,
+          "latency_sample_count": 1,
+          "per_category_recall": {
+            "unknown": 0.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 1
+        },
+        "combined": {
+          "accuracy": 0.0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": null,
+          "fnr": 1.0,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 1,
+          "tp": 0,
+          "threshold": 0.075,
+          "p50_ms": 0.7448999967891723,
+          "p95_ms": 0.7448999967891723,
+          "latency_sample_count": 1,
+          "per_category_recall": {
+            "unknown": 0.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 1
+        }
+      }
+    },
+    {
+      "scope": "D3_adversarial",
+      "sources": [
+        "D3"
+      ],
+      "run_id": 9,
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+      "data_kind": "real",
+      "label_basis": "source labels with deterministic sanitation",
+      "n": 9185,
+      "positive": 9185,
+      "negative": 0,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.2753402286336418,
+          "precision": 1.0,
+          "recall": 0.2753402286336418,
+          "f1": 0.4317910192931535,
+          "fpr": null,
+          "fnr": 0.7246597713663582,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 6656,
+          "tp": 2529,
+          "threshold": 0.35,
+          "p50_ms": 0.5984999952488579,
+          "p95_ms": 2.0742750020872336,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "adversarial_candidate": 0.2753402286336418
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 20
+        },
+        "ml": {
+          "accuracy": 0.9932498639085465,
+          "precision": 1.0,
+          "recall": 0.9932498639085465,
+          "f1": 0.9966135022940791,
+          "fpr": null,
+          "fnr": 0.006750136091453457,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 62,
+          "tp": 9123,
+          "threshold": 0.125,
+          "p50_ms": 1.3401000032899901,
+          "p95_ms": 2.4108000070555136,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "adversarial_candidate": 0.9932498639085465
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 20
+        },
+        "combined": {
+          "accuracy": 0.993358737071312,
+          "precision": 1.0,
+          "recall": 0.993358737071312,
+          "f1": 0.9966683052050904,
+          "fpr": null,
+          "fnr": 0.006641262928688078,
+          "roc_auc": null,
+          "tn": 0,
+          "fp": 0,
+          "fn": 61,
+          "tp": 9124,
+          "threshold": 0.075,
+          "p50_ms": 2.0114000071771443,
+          "p95_ms": 4.182175012829248,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "adversarial_candidate": 0.993358737071312
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 20
+        }
+      }
+    },
+    {
+      "scope": "D4_heldout",
+      "sources": [
+        "D4"
+      ],
+      "run_id": 9,
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+      "data_kind": "real",
+      "label_basis": "normal context plus explicit SQLi structural evidence; not human verified",
+      "n": 26618,
+      "positive": 63,
+      "negative": 26555,
+      "baselines": {
+        "rules": {
+          "accuracy": 0.997633180554512,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "fpr": 0.0,
+          "fnr": 1.0,
+          "roc_auc": 0.5,
+          "tn": 26555,
+          "fp": 0,
+          "fn": 63,
+          "tp": 0,
+          "threshold": 0.35,
+          "p50_ms": 0.09139999747276306,
+          "p95_ms": 0.225424999371171,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "benign": null,
+            "sqli_evidence": 0.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 20
+        },
+        "ml": {
+          "accuracy": 0.9785859193027274,
+          "precision": 0.027932960893854747,
+          "recall": 0.23809523809523808,
+          "f1": 0.05,
+          "fpr": 0.019657315006590095,
+          "fnr": 0.7619047619047619,
+          "roc_auc": 0.7665551879447567,
+          "tn": 26033,
+          "fp": 522,
+          "fn": 48,
+          "tp": 15,
+          "threshold": 0.125,
+          "p50_ms": 0.6087000001571141,
+          "p95_ms": 1.0519000097701792,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "benign": null,
+            "sqli_evidence": 0.23809523809523808
+          },
+          "fp_saved_count": 20,
+          "fn_saved_count": 20
+        },
+        "combined": {
+          "accuracy": 0.9785859193027274,
+          "precision": 0.027932960893854747,
+          "recall": 0.23809523809523808,
+          "f1": 0.05,
+          "fpr": 0.019657315006590095,
+          "fnr": 0.7619047619047619,
+          "roc_auc": 0.7665551879447567,
+          "tn": 26033,
+          "fp": 522,
+          "fn": 48,
+          "tp": 15,
+          "threshold": 0.075,
+          "p50_ms": 0.7231499985209666,
+          "p95_ms": 1.1863000217999797,
+          "latency_sample_count": 256,
+          "per_category_recall": {
+            "benign": null,
+            "sqli_evidence": 0.23809523809523808
+          },
+          "fp_saved_count": 20,
+          "fn_saved_count": 20
+        }
+      }
+    },
+    {
+      "scope": "D8_SYNTHETIC_COVERAGE",
+      "sources": [
+        "D8"
+      ],
+      "run_id": 9,
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+      "data_kind": "synthetic",
+      "label_basis": "generator",
+      "n": 9,
+      "positive": 8,
+      "negative": 1,
+      "baselines": {
+        "rules": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 0,
+          "tp": 8,
+          "threshold": 0.35,
+          "p50_ms": 0.1655999949434772,
+          "p95_ms": 0.21840000117663294,
+          "latency_sample_count": 9,
+          "per_category_recall": {
+            "benign": null,
+            "boolean_blind": 1.0,
+            "comment": 1.0,
+            "error_based": 1.0,
+            "second_order": 1.0,
+            "stacked": 1.0,
+            "tautology": 1.0,
+            "time_based": 1.0,
+            "union": 1.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 0
+        },
+        "ml": {
+          "accuracy": 0.7777777777777778,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "fpr": 0.0,
+          "fnr": 0.25,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 2,
+          "tp": 6,
+          "threshold": 0.125,
+          "p50_ms": 0.6685000116704032,
+          "p95_ms": 0.7959000009577721,
+          "latency_sample_count": 9,
+          "per_category_recall": {
+            "benign": null,
+            "boolean_blind": 1.0,
+            "comment": 0.0,
+            "error_based": 1.0,
+            "second_order": 1.0,
+            "stacked": 0.0,
+            "tautology": 1.0,
+            "time_based": 1.0,
+            "union": 1.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 2
+        },
+        "combined": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fpr": 0.0,
+          "fnr": 0.0,
+          "roc_auc": 1.0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 0,
+          "tp": 8,
+          "threshold": 0.075,
+          "p50_ms": 0.8533000072930008,
+          "p95_ms": 0.9857999975793064,
+          "latency_sample_count": 9,
+          "per_category_recall": {
+            "benign": null,
+            "boolean_blind": 1.0,
+            "comment": 1.0,
+            "error_based": 1.0,
+            "second_order": 1.0,
+            "stacked": 1.0,
+            "tautology": 1.0,
+            "time_based": 1.0,
+            "union": 1.0
+          },
+          "fp_saved_count": 0,
+          "fn_saved_count": 0
+        }
+      }
+    }
+  ]
+}

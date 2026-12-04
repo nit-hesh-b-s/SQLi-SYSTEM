@@ -1,0 +1,14 @@
+{
+  "name": "generate_final_qa_reports",
+  "started_utc": "2026-12-03T18:34:52.616599+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\make_reports.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\make_reports.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 1.0658,
+  "stdout": "{\n  \"unique_recorded_checks\": 626,\n  \"pytest_cases\": 116,\n  \"extended_cases\": 383,\n  \"browser_observations\": 22,\n  \"reports_written\": 11,\n  \"areas\": {\n    \"PostgreSQL\": 37,\n    \"API\": 87,\n    \"Input validation\": 162,\n    \"Investigation assistant\": 10,\n    \"SQLi prevention\": 50,\n    \"External integrations (mocked)\": 11,\n    \"Dataset/DVC\": 24,\n    \"Streamlit\": 23,\n    \"Hybrid scoring\": 24,\n    \"ML inference\": 57,\n    \"SQLi detection\": 74,\n    \"Performance\": 11,\n    \"Recovery\": 4,\n    \"Operational verification\": 44,\n    \"Docker\": 2,\n    \"Release integrity\": 6\n  },\n  \"secret_scan\": {\n    \"files_scanned\": 129,\n    \"actual_secret_values_detected\": 0,\n    \"secret_values_printed\": false,\n    \"scope\": \"New QA evidence only; ignored secret configuration remains private.\"\n  }\n}\n",
+  "stderr": ""
+}

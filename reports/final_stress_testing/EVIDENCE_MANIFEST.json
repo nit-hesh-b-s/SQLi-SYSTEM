@@ -1,0 +1,782 @@
+{
+  "generated_utc": "2026-12-03T18:37:46.616717+00:00",
+  "source_commit": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+  "counts": {
+    "unique_recorded_checks": 626,
+    "verified": 626,
+    "failed_final": 0,
+    "blocked_execution": 0,
+    "skipped_execution": 0,
+    "pytest_unique_cases": 116,
+    "windows_pytest_passed": 116,
+    "linux_pytest_passed": 116,
+    "repeated_suites_not_added_to_unique_total": true,
+    "extended_cases": 383,
+    "browser_observations": 22,
+    "areas": {
+      "PostgreSQL": 37,
+      "API": 87,
+      "Input validation": 162,
+      "Investigation assistant": 10,
+      "SQLi prevention": 50,
+      "External integrations (mocked)": 11,
+      "Dataset/DVC": 24,
+      "Streamlit": 23,
+      "Hybrid scoring": 24,
+      "ML inference": 57,
+      "SQLi detection": 74,
+      "Performance": 11,
+      "Recovery": 4,
+      "Operational verification": 44,
+      "Docker": 2,
+      "Release integrity": 6
+    },
+    "source_code_defects_fixed": 4,
+    "environment_defects_fixed": 1,
+    "scope_exceptions_not_counted_as_executed_tests": [
+      "No offensive/lab/external-target exploitation; latest instruction excludes it.",
+      "No live external-provider credential/quota tests or paid AI requests. HTTP acquisition failures mocked; no runtime external LLM adapter exists.",
+      "No hosted GitHub CI or publication.",
+      "No retraining of the frozen model; existing small synthetic unit-model fits remain isolated test fixtures.",
+      "No cross-browser, mobile or sustained-soak certification.",
+      "No user-supplied timestamp API exists: dates may be ordinary payload text; timestamp columns are server-managed."
+    ]
+  },
+  "files": [
+    {
+      "path": "reports\\final_stress_testing\\additional_db_provider_tests.xml",
+      "bytes": 4992,
+      "sha256": "f1dd2c466505bb925d2cf4b95d1f4ed904bf2eaa320b8e7cfffbe8b1c1e243eb"
+    },
+    {
+      "path": "reports\\final_stress_testing\\additional_db_provider_tests_fixed.xml",
+      "bytes": 3877,
+      "sha256": "df7806ae8105619515046bca24f0a0f0bd2f36fae8484f3c9d038012700d798d"
+    },
+    {
+      "path": "reports\\final_stress_testing\\ALL_CASES.json",
+      "bytes": 1009723,
+      "sha256": "4f92e663b14d57b3f9b0d0535866e1dd4867b33de84efa6682d01737ed1c009a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\auth_after_fix.xml",
+      "bytes": 7809,
+      "sha256": "f349c2b3a8764335eb92fc4c19f3833b7f0a74657970e48016069169704df660"
+    },
+    {
+      "path": "reports\\final_stress_testing\\auth_before_fix.xml",
+      "bytes": 7039,
+      "sha256": "8db6885a502cfb5f50219247ec2d6d9148b146556a50d53c43ec4925e70b0709"
+    },
+    {
+      "path": "reports\\final_stress_testing\\BASELINE.json",
+      "bytes": 1919,
+      "sha256": "173e24c2a10ec00e904d664d191d19dffb891cb1e330f72600f077504bf45af0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\baseline_regression.xml",
+      "bytes": 8296,
+      "sha256": "c72043b0915be5262f7f2e2b430f7412371f46c53476f8035de46749d104b54a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\benchmark_results.json",
+      "bytes": 828,
+      "sha256": "a936af43bfcc0de4a98a1ff81f2705c6d0dd4d3d550e8fd7cc747781ad3563bf"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_alerts_open_idx_after.txt",
+      "bytes": 7427,
+      "sha256": "cf41db1de089b8aa4b1c4942918e8598a758c78477f51d7133ff2eaf01b3ed22"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_alerts_open_idx_before.txt",
+      "bytes": 7138,
+      "sha256": "1f11bef83304af571b6a0c5a496ee720ddfbeacd8316125817d5baedf3f22a7f"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_incident_alerts_alert_idx_after.txt",
+      "bytes": 24444,
+      "sha256": "de8e9c2399b0692125c806557c385f0e236994797f2020e9e3310bf117b8ddc6"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_incident_alerts_alert_idx_before.txt",
+      "bytes": 23974,
+      "sha256": "cb123b62436ba5ae392aed23aeb923132f4be0763614920bbbe683d44faedc1a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_endpoint_ts_idx_after.txt",
+      "bytes": 12777,
+      "sha256": "8370e3159f6d8dae08548e0558fe548d22ec5c15b64b5998a848360687b5622c"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_endpoint_ts_idx_before.txt",
+      "bytes": 7883,
+      "sha256": "6db0d00ebfb15f97ab94bca993c8a2493700b85c50f3c4b10b077415e496c8f0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_hash_idx_after.txt",
+      "bytes": 7474,
+      "sha256": "9653719e275a2989d0152df6f9789314353d0f76632f7ed85a7a9307c83a06fe"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_hash_idx_before.txt",
+      "bytes": 7037,
+      "sha256": "fec8ba80055a54efc50c692e6fe034cd2b496a5154f602681d36574b1fd1e58b"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_ts_idx_after.txt",
+      "bytes": 7397,
+      "sha256": "320b0b0d0e9e9799945bcfa3ac5d233fe7f626d2f8c67aa809e344910fd7c4aa"
+    },
+    {
+      "path": "reports\\final_stress_testing\\benchmark\\explain_requests_ts_idx_before.txt",
+      "bytes": 6962,
+      "sha256": "ebc66c3563efeac4fab17f068c22b665b71c4d363c5c25c6c9560a5cb749ae55"
+    },
+    {
+      "path": "reports\\final_stress_testing\\browser_actions.json",
+      "bytes": 12621,
+      "sha256": "c7f1c34bea404c11bbae425f1962392c2b4c3a89d7cee50ad2244982bf7bd0e3"
+    },
+    {
+      "path": "reports\\final_stress_testing\\cleanup_status.json",
+      "bytes": 322,
+      "sha256": "bdc560bfe5f3d8bc913799a07d619294f52a87ff74084b3704e4699fbcfde7ab"
+    },
+    {
+      "path": "reports\\final_stress_testing\\COMMAND_INDEX.json",
+      "bytes": 22749,
+      "sha256": "d55b90b690578d4d980fbc3c875f55fa8c3f18d2a4442acb41e9ba0ed0b831ca"
+    },
+    {
+      "path": "reports\\final_stress_testing\\contract_probe_before.json",
+      "bytes": 2558,
+      "sha256": "b7aa29833c7cc2e8f5388e0179a852ab6d1735ef26ffc24b0e00f613df4b2ea7"
+    },
+    {
+      "path": "reports\\final_stress_testing\\contract_probe_refined.json",
+      "bytes": 2606,
+      "sha256": "3bf3f5b554141bc143f93a56e33e693ed9d5ec0dee2f3f478557153fbf488a9e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\COUNTS.json",
+      "bytes": 1502,
+      "sha256": "cd1c9826ebca6ae3858e20967ca330bb5245b5117e30ab71112b78e96eb9a200"
+    },
+    {
+      "path": "reports\\final_stress_testing\\data_reproduction.json",
+      "bytes": 1336,
+      "sha256": "4f5d9b42fd705023ea37a6543c6140fc3561d81dd01d63fe368e4b44cf848131"
+    },
+    {
+      "path": "reports\\final_stress_testing\\data_stage_progress.json",
+      "bytes": 778,
+      "sha256": "77750da262cfdf4a096b8252ab923e7192652bef9184f4ae92f23322bb1d373d"
+    },
+    {
+      "path": "reports\\final_stress_testing\\DEFECTS_AND_FIXES.md",
+      "bytes": 4445,
+      "sha256": "0f2189fc8a22305fc577e25284d8406bca31b53329155eeca3a82b79f72afb09"
+    },
+    {
+      "path": "reports\\final_stress_testing\\DELIVERY_VERIFICATION.json",
+      "bytes": 554,
+      "sha256": "cc84022f0132fd43991a36fe12dfe0696c53858a069ffde63b1406e8f173e76e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\disposable_environment.json",
+      "bytes": 229,
+      "sha256": "1ce2c5114f66a0449c3b98746d48e40df3f23dda7c4fd2a6394bf7ee78645c31"
+    },
+    {
+      "path": "reports\\final_stress_testing\\docker_regression.xml",
+      "bytes": 19338,
+      "sha256": "2e73a279e96450e05c1d69d324aeba7118fb4d7f77f83c9f1b5e5e816f0e8fab"
+    },
+    {
+      "path": "reports\\final_stress_testing\\extended_cases.json",
+      "bytes": 862366,
+      "sha256": "0fcd5fe0d9e0e673a7313b25143c27c4dba582f281e64b048e0fc8465d160874"
+    },
+    {
+      "path": "reports\\final_stress_testing\\extended_cases_run_1.jsonl",
+      "bytes": 580722,
+      "sha256": "65cb282a1145c2de2e98459c08cbebb09cf9b85271c6435bb60b16209d01de72"
+    },
+    {
+      "path": "reports\\final_stress_testing\\extended_cases_run_2.jsonl",
+      "bytes": 592528,
+      "sha256": "04dda1cdcd684ab7758c994025af7c212c3b5e50b305fd43d9a601dec7f986e0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\extra_integrity_checks.json",
+      "bytes": 1512,
+      "sha256": "0776d9dacd07e8e0ee6243ccc2a9b953374eaf243b91e9e323f1b77cace17932"
+    },
+    {
+      "path": "reports\\final_stress_testing\\final_regression.xml",
+      "bytes": 19333,
+      "sha256": "1c5282874d469cb34617917aba50a1f17f4c57a4ca3ec6e5b5854d04cea2879e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\FINAL_TEST_REPORT.md",
+      "bytes": 5018,
+      "sha256": "ca7d4adaf7a8b1c020e761f5a8c993ac48e8c52a5364ddf8f98a616a261ac483"
+    },
+    {
+      "path": "reports\\final_stress_testing\\FINAL_VERIFICATION_SUMMARY.md",
+      "bytes": 1853,
+      "sha256": "2284badc3d8d2dcfe0305bd1515645431c4f90b29de1223c8826d076b5c6db6c"
+    },
+    {
+      "path": "reports\\final_stress_testing\\investigator_history.json",
+      "bytes": 582,
+      "sha256": "2a27bcde8318fbc448929046523579bd08d4f57f18128f0450786e34b005ae91"
+    },
+    {
+      "path": "reports\\final_stress_testing\\live_workflows.json",
+      "bytes": 9087,
+      "sha256": "f00910288025eaf5714b7041a72b15b158cb4f1c2733aef886d78161976c9ad4"
+    },
+    {
+      "path": "reports\\final_stress_testing\\load_rerun_cases.json",
+      "bytes": 5283,
+      "sha256": "e5a679bdecc05122cdc0903616eefde314c324dcb2ce1f0f0510e05c23039580"
+    },
+    {
+      "path": "reports\\final_stress_testing\\load_results.json",
+      "bytes": 7239,
+      "sha256": "372204655c66788d2232c531bf4af3a26ab0530d934bcbd61ec456080fa18027"
+    },
+    {
+      "path": "reports\\final_stress_testing\\load_results_launcher_only_superseded.json",
+      "bytes": 7233,
+      "sha256": "a13db171a6557752bb4705bb2d64ac6108d523f9d880fdd8ad613f551a6c8c01"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\additional_db_provider_tests_20261203T181903971072.json",
+      "bytes": 2546,
+      "sha256": "60e20ee6041a942cf093ff147cd8b1c91cc000feaae0acfb8b73e7054e2373a6"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\additional_db_provider_tests_fixed_20261203T181943773226.json",
+      "bytes": 933,
+      "sha256": "0447588d99ca082f5ac7d0590ac7a625590a368f6ff701376861f97f01f4d92e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\auth_regression_before_fix_20261203T180357976187.json",
+      "bytes": 2516,
+      "sha256": "08acbee3e5bb0661e43a00222bcdd55bb6363ab94fe35c83fa179577e7ff56ea"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\auth_regression_fixed_20261203T180421651063.json",
+      "bytes": 882,
+      "sha256": "bc8eb276ad6b683ed6656262d463d585ae7cca3cfe82e79c5ee5a3eeef697661"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\baseline_collect_20261203T175302083658.json",
+      "bytes": 5670,
+      "sha256": "3584eb824c05cee48c44366375efe8941cfd50c9ab3fd70607c79fb398079533"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\baseline_collect_20261203T175347791308.json",
+      "bytes": 5670,
+      "sha256": "e2df9e32d96ceda31a802b4585349d4a1567bf044f058a102d47d68ccf3cfdf1"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\bootstrap_resume_20261203T175348632597.json",
+      "bytes": 9303,
+      "sha256": "1869a62cc2886f3abcf0641207749bfafdea156425ff424e852ca7c7cdf48244"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\bounded_investigation_history_20261203T182423033394.json",
+      "bytes": 1058,
+      "sha256": "b089fec314740b921e03e3eec8b855f2766a7f5da55204bb519752868bfeabbb"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\build_repaired_docker_image_20261203T182048875106.json",
+      "bytes": 2362,
+      "sha256": "5508c14253c1ae0641c7e9cf153a47050e82783bd0278c99a526920f5c254cd4"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\compose_version_20261203T175255434755.json",
+      "bytes": 449,
+      "sha256": "87fe3914f7ea3e1dad4a42034cab8f809cd8c672f4db118c01e1f80a3ca5de88"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\compose_version_20261203T175342414362.json",
+      "bytes": 449,
+      "sha256": "78c552f20d68bbbd28773899c430b26d8771413e4b8bc5035bac7e655ec80ead"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\confirmed_qa_cleanup_20261203T183056654250.json",
+      "bytes": 1212,
+      "sha256": "ec76012fa09877891c174b0a6dd0d6cff0eaffcfc4d6640202bbc18fb6b99dd1"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\containers_before_20261203T175255857695.json",
+      "bytes": 1219,
+      "sha256": "2f35aca8acd29d5a96b4fbd528c74a6af982a5ca123f2aa5faef11307185395d"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\containers_before_20261203T175342755436.json",
+      "bytes": 1284,
+      "sha256": "f560915828fe9ed023afab726ba8fbe27feec53f7da552d81f4b5562da066537"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\contract_probes_before_20261203T175630546957.json",
+      "bytes": 3250,
+      "sha256": "b14e7f58ffb639203559589b825e57996a2367a37ea25b6ac0322a70a41d7adb"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\contract_probes_refined_20261203T175701780727.json",
+      "bytes": 3299,
+      "sha256": "d0994e751742c8137161745e9aa69eb5a2d713ea5dd4dfa7e5dab649109afd64"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\create_disposable_postgres_20261203T175302832225.json",
+      "bytes": 1177,
+      "sha256": "21eb181650b0680867d8170b6702f3197130656dd91c04fe9c8746ee3b87e228"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_01_20261203T180041875139.json",
+      "bytes": 664,
+      "sha256": "22f799ad5a153b135ac4b64436eb3b07f76de445444c77f4ccde65b2d959e443"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_02_20261203T180051393722.json",
+      "bytes": 562,
+      "sha256": "573798dadd6b44bd186a12031e1a97f78b7ae656dd0976ee9772bf12b3802024"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_03_20261203T180100078366.json",
+      "bytes": 545,
+      "sha256": "1239cb2567721610c6cb2e0b0e4583245acbd23db3df7428d06eef21a0baa993"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_04_20261203T180103292032.json",
+      "bytes": 545,
+      "sha256": "ba98f1494ab1dbc5f3a183f5c7cf7db09e66c52bfdb0df83630b90a9e0f8ce6d"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_05_20261203T180106456719.json",
+      "bytes": 545,
+      "sha256": "c1d9445c35c2f83ccf39553a53b913c85a70d82e209ae47fef6b95066113eb55"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_06_20261203T180109772043.json",
+      "bytes": 545,
+      "sha256": "fe7afab84ab1d77ce2e715bf3cd74d78261c3f416a8cd8965722319ac3f07278"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_07_20261203T180113343930.json",
+      "bytes": 545,
+      "sha256": "1249766e9cde64178c510ad1f8056102234df87ca77e14690b0c599bc157047e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_08_20261203T180117341846.json",
+      "bytes": 544,
+      "sha256": "7e0d8d59819fcdc134473ed64c96cfe2625b50dc77b11fc933b1dc746f9c7f9c"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_09_20261203T180120330015.json",
+      "bytes": 643,
+      "sha256": "f83534508653167a54710d25de67927b469225a7d5ff86fa12edd77bd0faa5af"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_10_20261203T180135641727.json",
+      "bytes": 546,
+      "sha256": "099029819cb047ce18cbf65e24d174bad4fdaf30fa67b85b4f6af81c2008ad67"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_11_20261203T180138823656.json",
+      "bytes": 545,
+      "sha256": "9356b7116370b5cc2728693b1803cc9015eceb20942ec02cfaa69d62f1a64299"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_12_20261203T180147478202.json",
+      "bytes": 697,
+      "sha256": "c30dbc300250d2cd045f2036491cecac2297f53c3bbc40fb24312890d3cfd9ef"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_13_20261203T180154780595.json",
+      "bytes": 901,
+      "sha256": "d5f3a8283eaefcb61101fe2c245e7bc593f6787b85ebbac4fef6f1d771dac70f"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_14_20261203T180158118944.json",
+      "bytes": 545,
+      "sha256": "30818fd44c1b81692b6290b569014349349b9af21a984879b3b8389d36066f34"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_15_20261203T180206418650.json",
+      "bytes": 591,
+      "sha256": "2bcef259ca8c53568188ea757d01a88cd5b3faab99449c2a13a7f4382f019770"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\data_stage_16_20261203T180209383397.json",
+      "bytes": 1428,
+      "sha256": "afd24bdc8ce2b10ce812807517790111fe2d35ae4233fd8590a9d927705f20d8"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\dependency_consistency_20261203T182226641434.json",
+      "bytes": 392,
+      "sha256": "e2b5dcdca6d54af5ef5690722a567d1778d262efba6b872a8919a822726a6c94"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\docker_full_regression_20261203T182305045014.json",
+      "bytes": 2194,
+      "sha256": "d55e1c267e78482a16431cf480dfe5dc3bf17a2f563333d576864882f9d46dcd"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\docker_version_20261203T175254887307.json",
+      "bytes": 1834,
+      "sha256": "8dea07ca6709eb4a8aaa7d7e89f9cea210e3c2a69729af7c09c9142ca5852ee2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\docker_version_20261203T175342056924.json",
+      "bytes": 1833,
+      "sha256": "0ba86da2c05774474cae220445c1fd7933e060e30f4940d1329eacc2bbf322a0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\existing_cache_location_20261203T180035398536.json",
+      "bytes": 485,
+      "sha256": "746636f10510d9d90a49c59e310bf83cb1c00e2bf35fd5eb83a0cc79aee29c18"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\extended_contracts_20261203T180252717489.json",
+      "bytes": 2083,
+      "sha256": "a28877e8d7fa85a04d6c8ff9f77d3aae512c9530077c070d9e6c52ef40b8d870"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\extended_contracts_final_20261203T180429622646.json",
+      "bytes": 483,
+      "sha256": "dcc20a1113cc7639c9a7a8f1c3acbd4f01159975c95192e44cc5dd89800405b1"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\extended_contracts_refined_20261203T180325963803.json",
+      "bytes": 849,
+      "sha256": "60303995f35197f4e902837b9b578932d44204b5f32e50758ebf2a6b9acbb87b"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\extra_integrity_20261203T183021633558.json",
+      "bytes": 2050,
+      "sha256": "1a645e36453efc72fa171a90fae39a17efa9be2999c0f23f998141f348bce662"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\final_container_states_20261203T182702427747.json",
+      "bytes": 1280,
+      "sha256": "4215af15ffd9202a21354dd9d2749cab54cf814586b7c14b6aabcc882697fede"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\final_native_regression_20261203T182220912118.json",
+      "bytes": 782,
+      "sha256": "0a8b33ab63e27e277eff89d64f49941274f1f14984737abdf9452ca442d70b6a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\final_normal_audit_20261203T182704013721.json",
+      "bytes": 8533,
+      "sha256": "1194c46dfda2d6320a60ec6e66101c65983883d4cbe265320c3e8c3d470f1e46"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\final_source_diff_20261203T182703597784.json",
+      "bytes": 5784,
+      "sha256": "24b76ffe5090d8ae52a21c99dd3d945fdb37cd65a3236c4ba577c84118e03b60"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\finalize_report_text_20261203T183642307275.json",
+      "bytes": 1270,
+      "sha256": "5b4ef7c6cb3cafa7299d6480a740c95dd3de93f3231bb59c58c85153e47726cf"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\full_regression_after_auth_fix_20261203T180438151708.json",
+      "bytes": 815,
+      "sha256": "d2286fd0423c1daa0e10f2aa7db3ff42b04896a3de8e42a82954fa28e2a696a8"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\full_regression_after_repairs_20261203T175828552174.json",
+      "bytes": 811,
+      "sha256": "6c73645c69fe63051cce48ea14b55a511308c6faea24a015c49b32a73446db29"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\generate_final_qa_reports_20261203T183453683170.json",
+      "bytes": 1275,
+      "sha256": "09b4a6c4412754f046999e5f3de9b6b327cc3ad8598bcd3b3e0498be34577ea6"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\lab_stopped_sqli-continuation-lab_postgres-1_20261203T182703022505.json",
+      "bytes": 576,
+      "sha256": "5cedf1f44d2fccbe354db125445b9d3aef2566623a30c7a9aa7c5392069e669f"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\lab_stopped_sqli-continuation-vuln_lab-1_20261203T182702693724.json",
+      "bytes": 564,
+      "sha256": "c18bfae2a44ec78077bc133eea317dd3d55b7938414d4ab5728c9ea7e2d9ffd3"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\lint_20261203T182222042533.json",
+      "bytes": 481,
+      "sha256": "3502a57d2f5ea119e03d93c4dc1f0e0aa997acf188e5b95de4c8b1a3c88d6ef0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\live_load_recovery_20261203T181710852785.json",
+      "bytes": 1419,
+      "sha256": "b7e1de6657f577f7ec18ce549a6f0b69cfa541e49c03926b9cf6bcc75d054ca0"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\load_resource_sampling_corrected_20261203T181948083873.json",
+      "bytes": 684,
+      "sha256": "697d2bdfbe658e979c58c626d9158df1a35de0ee549aabf844ace17e2e34bfc7"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\new_regressions_before_fix_20261203T175748314432.json",
+      "bytes": 23936,
+      "sha256": "9a494ede6ed1ea43ffbbfcf3b29f580a02abf79c06fa682d34ef329c579e8b79"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\preserve_prior_docker_tag_20261203T182333234302.json",
+      "bytes": 490,
+      "sha256": "5fa0d2009e41da47e7fef0e44918f43a89aa2f0772d82fd52e812e3169356d66"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\preserved_snapshot_20261203T175339653389.json",
+      "bytes": 971,
+      "sha256": "84664d3456deb7e1046fdb2566dc84cd9a1633e50abd2b1dd5e2bf20c42c50a2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\recompute_frozen_metrics_20261203T180015069534.json",
+      "bytes": 862,
+      "sha256": "b0cca39e20e2429f0c7ac307fb3e683e0e3033bc5e90987c97c9ea9c856993fa"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\register_frozen_model_qa_20261203T180730670377.json",
+      "bytes": 454,
+      "sha256": "810ce15a930ee91929ad153b1993710e3b6743277763b66a80424a8d9c10fa31"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\regression_baseline_20261203T175447189622.json",
+      "bytes": 786,
+      "sha256": "465594dc1d82a2344fc538c790b543a385a1e9bd0bba7b31a6c9e3d8be2f2541"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\repaired_regressions_20261203T175820032346.json",
+      "bytes": 1047,
+      "sha256": "f9decad9a2e33b5dc334bcbee301cd6902a5683ce4e39d3d822645712e54962a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\replica_cache_restore_20261203T180038248805.json",
+      "bytes": 558,
+      "sha256": "0da4077c4d23f76774d95cb92b017cbf69da88238244f1379d62d6f5ee8a58f1"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\replica_dvc_init_20261203T180034387217.json",
+      "bytes": 1224,
+      "sha256": "2a8cd2a8462acac4429f009e2cb6fc9968390eab92fe82a1f9d4523de689fa5f"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\replica_restore_raw_20261203T180038761932.json",
+      "bytes": 593,
+      "sha256": "aa33836b7c73c11f8f8ebf2132754b3188b813f47890161dc4ded448f50ad7fb"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\replica_use_authorized_cache_20261203T180036681420.json",
+      "bytes": 603,
+      "sha256": "84295c7f3cb3bcca6e9309ce6a18bc626aca494593ee48101638bce66762e06f"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\reproduce_sixteen_data_stages_20261203T180209447663.json",
+      "bytes": 9350,
+      "sha256": "1537354d7e577fd756b86520fd1c922cf48e735b7d331944dac7bfd4a3e4c08e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\restore_only_disposable_postgres_20261203T181706706295.json",
+      "bytes": 488,
+      "sha256": "486731aed158fa6cbac6638542ebe88ccc713adb824b39b4e51d9c6f6b5abcca"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\rollback_index_benchmark_20261203T182057863070.json",
+      "bytes": 1062,
+      "sha256": "4ab4086933f709b2108d4723670cdf6c39eac98d345e3a783515c94550cb2d44"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\running_api_source_hashes_20261203T182703444299.json",
+      "bytes": 1256,
+      "sha256": "b32779901e0d9f6c5367191551a3d807d604801cb3aaa3c34db9224d0c5197c2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\runtime_20261203T175109325472.json",
+      "bytes": 657,
+      "sha256": "19c97f9e05eb61899e4e10a7a863627fd49b887619aa680bedae23706dd48731"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\select_verified_local_image_20261203T182333861510.json",
+      "bytes": 476,
+      "sha256": "74dce629a621cff323401f67be4f155b073a9620356437879cbbcd2a46c3d069"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\stale_runtime_reproducer_20261203T183155968950.json",
+      "bytes": 568,
+      "sha256": "d6d7b88e61db07f76ea4d9f526b7c43021ad0269c29028cf134ee7ff07089cd5"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\start_qa_services_20261203T180736449156.json",
+      "bytes": 584,
+      "sha256": "34208cc84b338fb8515e51147ca0975b3e49c68a0ac504d3e7f3917406cc4ac3"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\start_verified_normal_apps_20261203T182348129600.json",
+      "bytes": 1272,
+      "sha256": "fd5db1fcca01d0f6e783feb0aef2ffc8deadc78d873d924b9a6bc7e2423a1247"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\stop_finished_qa_postgres_20261203T183023339048.json",
+      "bytes": 521,
+      "sha256": "ca18b134db7ca2bd42df6ae4838be1ba82c8cffd34e253bcc7d7e60254d6ae5a"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\stop_finished_qa_postgres_20261203T183054365912.json",
+      "bytes": 521,
+      "sha256": "e1eca6e32c33760100d4276e97d6057b7d1d6b07a184f0ff497922590fd0ad6c"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\stop_finished_qa_services_20261203T183024895366.json",
+      "bytes": 1215,
+      "sha256": "5b56606d598f73393660d64b9b0dfebdde2baad0694ef9c305f2397cac495245"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\stop_only_disposable_postgres_20261203T181703549222.json",
+      "bytes": 575,
+      "sha256": "661eaa96ada03069217c41b3f6a2847ff05c1bf3011ba7cf1c7761781b17e674"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\verify_linux_image_20261203T182305127138.json",
+      "bytes": 1002,
+      "sha256": "d3be0401cb72fe1bb12386419885e9d3e9be843066177e7f2a47d04e60bcc954"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\verify_qa_container_ownership_20261203T183022612188.json",
+      "bytes": 590,
+      "sha256": "7681d6737c01433db1d61dee29d4c5b746ce1bcd271139f7f0ce573e8e93c4c8"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\verify_qa_container_ownership_20261203T183054113643.json",
+      "bytes": 590,
+      "sha256": "bcfef1f726aa33ef80c3f95422a3587c3f8ee4f2fa2ff60920a2003c252bfabb"
+    },
+    {
+      "path": "reports\\final_stress_testing\\logs\\verify_real_worker_restarts_20261203T182536404070.json",
+      "bytes": 1472,
+      "sha256": "5d1a53c5a56b766c20fff1591fb307539096a502f7016610f2ce3c0ef06085b9"
+    },
+    {
+      "path": "reports\\final_stress_testing\\new_regressions_before_fix.xml",
+      "bytes": 24149,
+      "sha256": "7a2bb465d942260bafb5305a6d980f90a741edc8cd3d74751af2568183abd3ca"
+    },
+    {
+      "path": "reports\\final_stress_testing\\normal_database_after.json",
+      "bytes": 2009,
+      "sha256": "b50c3eeacc7cfbbcbb66a5dd03e5fa7c61eb226d6462047bc4375a390dc66ba2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\normal_database_before.json",
+      "bytes": 2009,
+      "sha256": "b50c3eeacc7cfbbcbb66a5dd03e5fa7c61eb226d6462047bc4375a390dc66ba2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\normal_service_checks.json",
+      "bytes": 19900,
+      "sha256": "eafa8cba785f591162e8ed10d61002819bb8b9b5e1a4c118e8989e2a10a82d33"
+    },
+    {
+      "path": "reports\\final_stress_testing\\PERFORMANCE_REPORT.md",
+      "bytes": 2495,
+      "sha256": "cbcbec44ff04b790436a8c3484d5c9522ebdb1373131f0499e389a642cffe97c"
+    },
+    {
+      "path": "reports\\final_stress_testing\\postgres_catalog.json",
+      "bytes": 32148,
+      "sha256": "8ddd3d55384ce4f69234d384a99f1971bbc360a546e08ce2705e1faeaa8d48f2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\PRESERVATION_AND_STATUS.json",
+      "bytes": 6292,
+      "sha256": "4475a2bf2a4c1987427a66dadc2b049131d5614d279c30ccd3cc2a83b43a6119"
+    },
+    {
+      "path": "reports\\final_stress_testing\\process_restart_proof.json",
+      "bytes": 1243,
+      "sha256": "0cb763a18c573a5b749c6d67328b38784efdabae0d4168a094f193c8c0eab212"
+    },
+    {
+      "path": "reports\\final_stress_testing\\PROGRESS.md",
+      "bytes": 1199,
+      "sha256": "36fe8c9ae86ed88908ed6c0f40fe64639f306636259e13de40f2c4ca02f3f86b"
+    },
+    {
+      "path": "reports\\final_stress_testing\\recomputed_metrics.json",
+      "bytes": 7658,
+      "sha256": "e05153e825c407d33b7e1e4dba7b23036c6c9c751b19e85bd97d5707d7b53db9"
+    },
+    {
+      "path": "reports\\final_stress_testing\\regression_after_auth_fix.xml",
+      "bytes": 15679,
+      "sha256": "f9b5862a58be013a3bba91a7f167f65ba101281bc7f15151ef1fff163093f360"
+    },
+    {
+      "path": "reports\\final_stress_testing\\regression_after_repairs.xml",
+      "bytes": 10295,
+      "sha256": "bca04aa5daa08eddb39f44b4b4e9b3ecdc58f937d92852ebb8683be85688fde2"
+    },
+    {
+      "path": "reports\\final_stress_testing\\repaired_component_tests.xml",
+      "bytes": 3928,
+      "sha256": "cc4fd1ca03fb5f42ebb422084b7f74778b83da585140b7c7c3ae61955a4c4bc4"
+    },
+    {
+      "path": "reports\\final_stress_testing\\secret_scan.json",
+      "bytes": 185,
+      "sha256": "f9871171a8c72d749f7ea9bea0a3593a704a880f41dc6c5ecaac502a408801a8"
+    },
+    {
+      "path": "reports\\final_stress_testing\\SECURITY_TEST_REPORT.md",
+      "bytes": 2127,
+      "sha256": "ee6eecdc1957d7b0d96ac9a3f15d2c74e739cee7ad829d09d0d82940c36df90e"
+    },
+    {
+      "path": "reports\\final_stress_testing\\TEST_COVERAGE_MATRIX.md",
+      "bytes": 2171,
+      "sha256": "f2bcb2191cf1cf109c9b54a50c1811e840a8bacd2169f8414f38a8141b89fba5"
+    },
+    {
+      "path": "reports\\final_stress_testing\\TEST_STRATEGY.md",
+      "bytes": 2894,
+      "sha256": "fc0edad1fdb9e606fa969df6a265dcc9050c515a873632fbd3951d6da674e306"
+    },
+    {
+      "path": "reports\\final_qa\\COMPLEX_INPUT_TEST_RESULTS.md",
+      "bytes": 2268,
+      "sha256": "37fd62e7eb681d354956d4f98cf71bd5d9f005accd937b35ac8cc715dd4f15f6"
+    },
+    {
+      "path": "reports\\final_qa\\DEFECTS_AND_FIXES.md",
+      "bytes": 4445,
+      "sha256": "0f2189fc8a22305fc577e25284d8406bca31b53329155eeca3a82b79f72afb09"
+    },
+    {
+      "path": "reports\\final_qa\\FINAL_PROJECT_STATUS.md",
+      "bytes": 1853,
+      "sha256": "2284badc3d8d2dcfe0305bd1515645431c4f90b29de1223c8826d076b5c6db6c"
+    },
+    {
+      "path": "reports\\final_qa\\FINAL_QA_REPORT.md",
+      "bytes": 5018,
+      "sha256": "ca7d4adaf7a8b1c020e761f5a8c993ac48e8c52a5364ddf8f98a616a261ac483"
+    },
+    {
+      "path": "reports\\final_qa\\REGRESSION_RESULTS.md",
+      "bytes": 1430,
+      "sha256": "24b78fce128c7b41e03b63c8b25e667631a704745760cf195065caea66f177ab"
+    }
+  ]
+}

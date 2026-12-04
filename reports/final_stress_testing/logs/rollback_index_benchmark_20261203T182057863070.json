@@ -1,0 +1,15 @@
+{
+  "name": "rollback_index_benchmark",
+  "started_utc": "2026-12-03T18:20:47.237141+00:00",
+  "command": ".venv\\Scripts\\python.exe -m scripts.benchmark",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.benchmark"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 10.6268,
+  "stdout": "[\n  {\n    \"index\": \"requests_ts_idx\",\n    \"before_ms\": 4.742,\n    \"after_ms\": 0.216,\n    \"benefit_observed\": true\n  },\n  {\n    \"index\": \"requests_hash_idx\",\n    \"before_ms\": 6.851,\n    \"after_ms\": 0.027,\n    \"benefit_observed\": true\n  },\n  {\n    \"index\": \"requests_endpoint_ts_idx\",\n    \"before_ms\": 0.384,\n    \"after_ms\": 0.052,\n    \"benefit_observed\": true\n  },\n  {\n    \"index\": \"alerts_open_idx\",\n    \"before_ms\": 4.47,\n    \"after_ms\": 0.101,\n    \"benefit_observed\": true\n  },\n  {\n    \"index\": \"incident_alerts_alert_idx\",\n    \"before_ms\": 2.704,\n    \"after_ms\": 0.043,\n    \"benefit_observed\": true\n  }\n]\n",
+  "stderr": ""
+}

@@ -1,0 +1,25 @@
+{
+  "name": "start_verified_normal_apps",
+  "started_utc": "2026-12-03T18:23:33.999567+00:00",
+  "command": ".venv\\Scripts\\python.exe -m scripts.docker compose up -d --no-deps --no-build --wait --wait-timeout 120 api dashboard",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.docker",
+    "compose",
+    "up",
+    "-d",
+    "--no-deps",
+    "--no-build",
+    "--wait",
+    "--wait-timeout",
+    "120",
+    "api",
+    "dashboard"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 14.1295,
+  "stdout": "",
+  "stderr": " Container sqli-continuation-api-1 Recreate \n Container sqli-continuation-api-1 Recreated \n Container sqli-continuation-dashboard-1 Recreate \n Container sqli-continuation-dashboard-1 Recreated \n Container sqli-continuation-api-1 Starting \n Container sqli-continuation-api-1 Started \n Container sqli-continuation-api-1 Waiting \n Container sqli-continuation-api-1 Healthy \n Container sqli-continuation-dashboard-1 Starting \n Container sqli-continuation-dashboard-1 Started \n Container sqli-continuation-api-1 Waiting \n Container sqli-continuation-dashboard-1 Waiting \n Container sqli-continuation-api-1 Healthy \n Container sqli-continuation-dashboard-1 Healthy \n"
+}

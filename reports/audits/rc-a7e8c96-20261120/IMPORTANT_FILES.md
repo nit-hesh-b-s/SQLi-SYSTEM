@@ -1,0 +1,22 @@
+# Important file locations
+
+- [CODEX_MASTER_PROMPT.md](<C:/Users/nithe/DBMS CYBER/CODEX_MASTER_PROMPT.md>) — original acceptance contract, preserved
+- [AGENTS.md](<C:/Users/nithe/DBMS CYBER/AGENTS.md>) — repository rules, preserved
+- [docker-compose.yml](<C:/Users/nithe/DBMS CYBER/docker-compose.yml>) — current normal services and stopped profile-gated lab
+- [app/routes.py](<C:/Users/nithe/DBMS CYBER/app/routes.py>) — API contract and report/figure/tool allowlists
+- [app/services.py](<C:/Users/nithe/DBMS CYBER/app/services.py>) — atomic writes/correlation/optimistic locking; not invoked for writes now
+- [app/investigator.py](<C:/Users/nithe/DBMS CYBER/app/investigator.py>) — four read-only typed tools and deterministic citations
+- [dashboard/workbench.py](<C:/Users/nithe/DBMS CYBER/dashboard/workbench.py>) — nine-section frontend
+- [db/schema.sql](<C:/Users/nithe/DBMS CYBER/db/schema.sql>) — base relational design
+- [db/migrations](<C:/Users/nithe/DBMS CYBER/db/migrations>) — ordered additive upgrades
+- [db/reports.sql](<C:/Users/nithe/DBMS CYBER/db/reports.sql>) — twelve SQL reports
+- [db/views.sql](<C:/Users/nithe/DBMS CYBER/db/views.sql>) — base views, supplemented by migrations
+- [config/model_trust.json](<C:/Users/nithe/DBMS CYBER/config/model_trust.json>) — trusted artifact and metadata hashes
+- [models/metadata.json](<C:/Users/nithe/DBMS CYBER/models/metadata.json>) — locally retained training/threshold provenance; binary excluded
+- [reports/metrics/active.json](<C:/Users/nithe/DBMS CYBER/reports/metrics/active.json>) — frozen aggregate evaluation scopes
+- [reports/prevention_results.csv](<C:/Users/nithe/DBMS CYBER/reports/prevention_results.csv>) — existing bounded synthetic comparison
+- [reports/evidence/phase_11/continuation_clean.xml](<C:/Users/nithe/DBMS CYBER/reports/evidence/phase_11/continuation_clean.xml>) — historical74-test clean run
+- [reports/evidence/phase_10](<C:/Users/nithe/DBMS CYBER/reports/evidence/phase_10>) — historical Docker/CI/restart/cold-start checks
+- [reports/evidence_bundle/manifest.json](<C:/Users/nithe/DBMS CYBER/reports/evidence_bundle/manifest.json>) — 252-source-file evidence checksum map
+- [docs/presentation.md](<C:/Users/nithe/DBMS CYBER/docs/presentation.md>) — original narrative, now qualified by this read-only rehearsal
+- [docs/viva_questions.md](<C:/Users/nithe/DBMS CYBER/docs/viva_questions.md>) — 58 existing viva answers, with threshold/waiver clarifications in this audit

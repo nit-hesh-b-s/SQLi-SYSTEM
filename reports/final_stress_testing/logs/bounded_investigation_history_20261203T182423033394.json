@@ -1,0 +1,14 @@
+{
+  "name": "bounded_investigation_history",
+  "started_utc": "2026-12-03T18:24:19.792561+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\investigator_history.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\investigator_history.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 3.2402,
+  "stdout": "{\n  \"id\": \"INVESTIGATOR-BOUNDED-HISTORY\",\n  \"area\": \"Investigation assistant\",\n  \"input\": {\n    \"synthetic_alerts\": 205,\n    \"concurrency\": 20,\n    \"incident_id\": 558\n  },\n  \"expected\": \"205 related alerts; at most 200 cited events; facts/hypotheses separated; read-only\",\n  \"actual\": {\n    \"linked_alerts\": 205,\n    \"citations\": 200,\n    \"timeline_rows\": 200,\n    \"hypotheses_present\": true,\n    \"audit_count_unchanged_by_read\": true\n  },\n  \"status\": \"VERIFIED\",\n  \"run_mode\": \"synthetic\",\n  \"evidence\": \"reports/final_stress_testing/investigator_history.json\"\n}\n",
+  "stderr": ""
+}

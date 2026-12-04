@@ -1,0 +1,14 @@
+{
+  "name": "extended_contracts",
+  "started_utc": "2026-12-03T18:02:47.326385+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\extended_cases.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\extended_cases.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 1,
+  "duration_s": 5.3898,
+  "stdout": "INPUT-INVALID-011 FAILED {'exception': 'UnicodeEncodeError', 'message': \"'utf-8' codec can't encode character '\\\\ud800' in position 94: surrogates not allowed\"}\nINPUT-INVALID-012 FAILED {'exception': 'UnicodeEncodeError', 'message': \"'utf-8' codec can't encode character '\\\\udfff' in position 94: surrogates not allowed\"}\n",
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\extended_cases.py\", line 88, in <module>\n    case(f'BOUND-SQL-{i:02}-{j}','SQLi prevention',{'payload':variant},'200; no protected catalog exposure regardless of verdict',lambda variant=variant:valid_case(variant))\n  File \"C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\extended_cases.py\", line 32, in case\n    (OUT/'extended_cases.json').write_text(json.dumps(records,indent=2,ensure_ascii=True),encoding='utf-8')\n  File \"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\Lib\\pathlib.py\", line 1047, in write_text\n    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\Lib\\pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 22] Invalid argument: 'C:\\\\Users\\\\nithe\\\\DBMS CYBER\\\\reports\\\\final_stress_testing\\\\extended_cases.json'\n"
+}

@@ -1,0 +1,70 @@
+{
+  "version": "PostgreSQL 16.6 (Debian 16.6-1.pgdg120+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14) 12.2.0, 64-bit",
+  "database": "sqli",
+  "tables": {
+    "active_dataset": {
+      "rows": 1,
+      "logical_digest_md5": "037931f97aa5e202bd75e591fbb751bb"
+    },
+    "alerts": {
+      "rows": 11,
+      "logical_digest_md5": "0edd041fde131d07e04043c5bf35f1cb"
+    },
+    "audit_log": {
+      "rows": 72,
+      "logical_digest_md5": "bbbb0a7d1bf7e0a4da05dcd980c01cbb"
+    },
+    "catalog": {
+      "rows": 2,
+      "logical_digest_md5": "1206b6cb490063038f268f84b58ca9f9"
+    },
+    "data_sources": {
+      "rows": 8,
+      "logical_digest_md5": "0c385311b4496c4d42e388bfc605ff41"
+    },
+    "dataset_snapshots": {
+      "rows": 1,
+      "logical_digest_md5": "1ff2462757eecb2c60868024a5845193"
+    },
+    "detection_results": {
+      "rows": 14,
+      "logical_digest_md5": "4a76da5c2ce5c47c58541a03eea2f8a6"
+    },
+    "evaluation_metrics": {
+      "rows": 255,
+      "logical_digest_md5": "ca38238dd722f6330b20e95853557b36"
+    },
+    "incident_alerts": {
+      "rows": 11,
+      "logical_digest_md5": "597a226cba37791e688e7749c961e582"
+    },
+    "incidents": {
+      "rows": 3,
+      "logical_digest_md5": "ec384047c451aac1e3c5ac23561f1725"
+    },
+    "labelled_samples": {
+      "rows": 66705,
+      "logical_digest_md5": "6566ac2606781a987409afdcbbe52dee"
+    },
+    "model_runs": {
+      "rows": 3,
+      "logical_digest_md5": "29a283300be53092e7c25c6e138d341c"
+    },
+    "principal_map": {
+      "rows": 4,
+      "logical_digest_md5": "adac0146874a7d12f889a1c3080894e7"
+    },
+    "requests": {
+      "rows": 14,
+      "logical_digest_md5": "1aee3482bf7f3789b06510f6d6af8a24"
+    },
+    "sample_snapshot_members": {
+      "rows": 66705,
+      "logical_digest_md5": "dd87037101d944c3fae3a1556b2a7f86"
+    },
+    "users": {
+      "rows": 4,
+      "logical_digest_md5": "6cd2bd06cf5d61e751586e6991e59eec"
+    }
+  }
+}

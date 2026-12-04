@@ -1,0 +1,17 @@
+{
+  "name": "data_stage_09",
+  "started_utc": "2026-12-03T18:01:17.343848+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m ml.pipeline --stage 9",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ml.pipeline",
+    "--stage",
+    "9"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 2.9859,
+  "stdout": "{\"input_rows\": 77779, \"policy\": \"All conflicting exact-label rows excluded before splitting, with traceable row IDs\", \"output_rows\": 77779}\n",
+  "stderr": ""
+}

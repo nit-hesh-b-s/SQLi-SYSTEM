@@ -1,0 +1,18 @@
+{
+  "name": "auth_regression_before_fix",
+  "started_utc": "2026-12-03T18:03:53.239384+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q tests/integration/test_auth_safety.py --junitxml=reports/final_stress_testing/auth_before_fix.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/integration/test_auth_safety.py",
+    "--junitxml=reports/final_stress_testing/auth_before_fix.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 1,
+  "duration_s": 4.7363,
+  "stdout": "FF.                                                                      [100%]\n================================== FAILURES ===================================\n______________ test_invalid_header_bytes_are_unauthorized[\\xff] _______________\n\ntoken = b'\\xff'\n\n    @pytest.mark.parametrize(\"token\", [b\"\\xff\", b\"\\xc3\\xa9\", b\"a\" * 5000])\n    def test_invalid_header_bytes_are_unauthorized(token):\n        from app.main import app\n    \n        with TestClient(app, raise_server_exceptions=False) as client:\n            response = client.get(\"/api/status\", headers=[(b\"Authorization\", b\"Bearer \" + token)])\n>       assert response.status_code == 401\nE       assert 500 == 401\nE        +  where 500 = <Response [500 Internal Server Error]>.status_code\n\ntests\\integration\\test_auth_safety.py:13: AssertionError\n____________ test_invalid_header_bytes_are_unauthorized[\\xc3\\xa9] _____________\n\ntoken = b'\\xc3\\xa9'\n\n    @pytest.mark.parametrize(\"token\", [b\"\\xff\", b\"\\xc3\\xa9\", b\"a\" * 5000])\n    def test_invalid_header_bytes_are_unauthorized(token):\n        from app.main import app\n    \n        with TestClient(app, raise_server_exceptions=False) as client:\n            response = client.get(\"/api/status\", headers=[(b\"Authorization\", b\"Bearer \" + token)])\n>       assert response.status_code == 401\nE       assert 500 == 401\nE        +  where 500 = <Response [500 Internal Server Error]>.status_code\n\ntests\\integration\\test_auth_safety.py:13: AssertionError\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\auth_before_fix.xml -\n=========================== short test summary info ===========================\nFAILED tests/integration/test_auth_safety.py::test_invalid_header_bytes_are_unauthorized[\\xff]\nFAILED tests/integration/test_auth_safety.py::test_invalid_header_bytes_are_unauthorized[\\xc3\\xa9]\n2 failed, 1 passed in 3.40s\n",
+  "stderr": ""
+}

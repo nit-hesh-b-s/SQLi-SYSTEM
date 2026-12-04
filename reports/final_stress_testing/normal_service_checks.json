@@ -1,0 +1,747 @@
+[
+  {
+    "id": "NORMAL-HEALTH",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/health",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 18
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-OPENAPI",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/openapi.json",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 10315
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-DOCS",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/docs",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 933
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-DASHBOARD",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8504/_stcore/health",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-STATUS-API",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/status",
+      "role": "API"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 98,
+      "mode": "hybrid",
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "fallback": null,
+      "role": "app"
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-STATUS-ANALYST",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/status",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 102,
+      "mode": "hybrid",
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "fallback": null,
+      "role": "analyst"
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-STATUS-ADMIN",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/status",
+      "role": "ADMIN"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 100,
+      "mode": "hybrid",
+      "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+      "fallback": null,
+      "role": "admin"
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_top_attacking_sources",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_top_attacking_sources",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 197,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_hourly_attack_volume",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_hourly_attack_volume",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 121,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_incident_summary",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_incident_summary",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 608,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_detection_accuracy",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_detection_accuracy",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2,
+      "rows": 0
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_model_comparison",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_model_comparison",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 28864,
+      "rows": 200
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_dataset_split_summary",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_dataset_split_summary",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 564,
+      "rows": 10
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-v_audit_completeness",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/v_audit_completeness",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 25,
+      "rows": 1
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-model_runs",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/model_runs",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2163,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-evaluation_metrics",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/evaluation_metrics",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 18464,
+      "rows": 200
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-data_sources",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/data_sources",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 5096,
+      "rows": 8
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-alert_severity",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/alert_severity",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 55,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-incident_status",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/incident_status",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 81,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-security_overview",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/security_overview",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 84,
+      "rows": 1
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_01",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_01",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 1273,
+      "rows": 11
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_02",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_02",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 98,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_03",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_03",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 897,
+      "rows": 14
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_04",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_04",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 62,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_05",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_05",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 189,
+      "rows": 2
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_06",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_06",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 251,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_07",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_07",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2055,
+      "rows": 11
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_08",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_08",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2,
+      "rows": 0
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_09",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_09",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 2,
+      "rows": 0
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_10",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_10",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 25,
+      "rows": 1
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_11",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_11",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 111,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-REPORT-report_12",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/reports/report_12",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 892,
+      "rows": 10
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/requests",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/requests",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 6204,
+      "rows": 14
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/alerts",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/alerts",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 1983,
+      "rows": 11
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/incidents",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/incidents",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 608,
+      "rows": 3
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/incidents/1/investigation",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/incidents/1/investigation",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 3396
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/audit/events",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/audit/events",
+      "role": "ADMIN"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 9192,
+      "rows": 50
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/evaluation/summary",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/evaluation/summary",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 7763
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/evaluation/figure/D1_test/roc",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/evaluation/figure/D1_test/roc",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 33236
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-READ-/api/prevention/results",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/prevention/results",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 200",
+    "actual": {
+      "status_code": 200,
+      "bytes": 1992
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-MISSING-AUTH",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/status",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 401",
+    "actual": {
+      "status_code": 401,
+      "bytes": 36
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-ANALYST-AUDIT-DENIED",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/audit/events",
+      "role": "ANALYST"
+    },
+    "expected": "HTTP 403",
+    "actual": {
+      "status_code": 403,
+      "bytes": 34
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-NONASCII-AUTH-FIX",
+    "area": "Operational verification",
+    "input": {
+      "method": "GET",
+      "url": "http://127.0.0.1:8004/api/status",
+      "role": "unauthenticated"
+    },
+    "expected": "HTTP 401",
+    "actual": {
+      "status_code": 401,
+      "bytes": 36
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  },
+  {
+    "id": "NORMAL-INVALID-TEXT-FIX",
+    "area": "Operational verification",
+    "input": {
+      "method": "POST",
+      "url": "http://127.0.0.1:8004/api/requests/evaluate",
+      "role": "API"
+    },
+    "expected": "HTTP 422",
+    "actual": {
+      "status_code": 422,
+      "bytes": 169
+    },
+    "status": "VERIFIED",
+    "evidence": "reports/final_stress_testing/normal_service_checks.json"
+  }
+]

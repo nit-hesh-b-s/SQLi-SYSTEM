@@ -1,0 +1,6 @@
+stages:
+  synthetic_smoke:
+    wdir: ..
+    cmd: python -m scripts.generate_traffic
+    deps: [scripts/generate_traffic.py, scripts/prevention.py]
+    outs: [data/raw/D8/fixtures.csv]

@@ -1,0 +1,173 @@
+{
+  "normal_database_all_16_logical_tables_unchanged": true,
+  "normal_counts": {
+    "active_dataset": 1,
+    "alerts": 11,
+    "audit_log": 72,
+    "catalog": 2,
+    "data_sources": 8,
+    "dataset_snapshots": 1,
+    "detection_results": 14,
+    "evaluation_metrics": 255,
+    "incident_alerts": 11,
+    "incidents": 3,
+    "labelled_samples": 66705,
+    "model_runs": 3,
+    "principal_map": 4,
+    "requests": 14,
+    "sample_snapshot_members": 66705,
+    "users": 4
+  },
+  "frozen_hashes_unchanged": {
+    "models/pipeline.joblib": "44d10750a5919a3c4dfe0868fa80a56c6bd05dfc0ce4872d5112598f99e7175f",
+    "models/metadata.json": "f60d124479f0722b19b6da242ebb1b503712b3331eb21fe6cde5a5a94c2b1c7d",
+    "config/model_trust.json": "fac6da2e58530312e7174fd4e50356b7cf56f4ccde1d6b36476d752c87a9eb3a",
+    "config/thresholds.json": "f60d124479f0722b19b6da242ebb1b503712b3331eb21fe6cde5a5a94c2b1c7d",
+    "config/detection.yaml": "062c85703cbe134b6d9cbfa260ce06500eda17bab4221929bb2f90eb0a0f9eac",
+    "data/manifest.csv": "4fde2ed7b170febefe1d8bed6f7ff5930a26dab7c8141c1c6fc4ca7b9fcbf6ff",
+    "data/processed/samples.parquet": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+    "dvc.yaml": "7e54630a812c69a3ac32a0d6f673a06195e8b089adfc9bd24363349258bd718a",
+    "dvc.lock": "65f61b99b8a3c2cab520be59582a6713aeb3770b01cbfccca97583b082eede1b",
+    "raw_sources.dvc": "67a240d5249587f5d03ca33a85a3bfda7343c9dd354dc53704276b39086e6284"
+  },
+  "raw_files_verified": [
+    {
+      "source_id": "D1",
+      "file": "data/raw/D1/Modified_SQL_Dataset.csv",
+      "sha256": "60af1d160dcc5c3f61440dc8f0c019e8898243951e283402857c10294c6f5cc5",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D2",
+      "file": "data/raw/D2/sqli.csv",
+      "sha256": "dc4c9d5dea6a4a7f4258b3cb3e3afacc77f4fd31a530ed1122a644f39b91238f",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D2",
+      "file": "data/raw/D2/sqliv2.csv",
+      "sha256": "335744e645438127cbf69ba38d4fe96da1959ea0c7ab593a985ad05fbb147820",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D2",
+      "file": "data/raw/D2/SQLiV3.csv",
+      "sha256": "c48b9e66fc9482817d5f2f42cbe47fa6a8f5a6f5199248cc635eaaa5bf0894ea",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/sqli.csv",
+      "sha256": "dc4c9d5dea6a4a7f4258b3cb3e3afacc77f4fd31a530ed1122a644f39b91238f",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/sqliv2.csv",
+      "sha256": "335744e645438127cbf69ba38d4fe96da1959ea0c7ab593a985ad05fbb147820",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/SQLiV3.csv",
+      "sha256": "31ef330c3e61c0a707a6bb81e613b67d96a620bf41f04b828c806b2f5aec5683",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/SQLiV3.json",
+      "sha256": "3118cffe61faff15407724890235f9d08ca04eb24093e46defa053e5a5e36357",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/SQLiV3_clean.json",
+      "sha256": "d419d71b508935c0db6b4f5f24220eb6476e6cbed51a80c0ac2b6684059284d2",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/SQLiV4.json",
+      "sha256": "dfc91a444ba43c628d75833e63ec3a26027888c3f06f1849e12f64b1e21a01a4",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D3",
+      "file": "data/raw/D3/SQLiV5.json",
+      "sha256": "2c4f579b1922b7e1b37e1ac9450276dddebbf0edca37fda4cf03e573c5544821",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D4",
+      "file": "data/raw/D4/normalTrafficTraining.txt",
+      "sha256": "d51de812d9201ef2b173b6ae3e3e740c309047ac85545c06c51d6fb1ddbc1e63",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D4",
+      "file": "data/raw/D4/normalTrafficTest.txt",
+      "sha256": "f05dfc312d5d14fd1ed8371de27a9e4deab3dc09265f5d7f9df2643df8385089",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D4",
+      "file": "data/raw/D4/anomalousTrafficTest.txt",
+      "sha256": "12fa4f0d496ceb859bb2652abf7f0f0ed8c59e1d9ce501b8a9a0ef38a625c046",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D4",
+      "file": "data/raw/D4/README.md",
+      "sha256": "c8ceb802ce21b51e6db6412f9d8ad646bb5151d297b4c2ab28c86f37134fbe93",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D6",
+      "file": "data/raw/D6/SQLI_Dataset.csv",
+      "sha256": "47c62d0e4feddaa56132ce459cf5bbc8d170427212b01208ab784fce0d21ed03",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D7",
+      "file": "data/raw/D7/SQL Injection/README.md",
+      "sha256": "c773de91d0939bf760851d5a0eaf212cd44aacc426969f9f4112f9e200c0e961",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D7",
+      "file": "data/raw/D7/SQL Injection/PostgreSQL Injection.md",
+      "sha256": "ba62b06d11085dc9f2c81296e794acedc30613bc6c61621320233d99b76cfc15",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D7",
+      "file": "data/raw/D7/LICENSE",
+      "sha256": "a1c631e8d42f463b2275167321bb8c9ea1d40ee5f6f797c9f2e3cd5768263247",
+      "status": "ACQUIRED"
+    },
+    {
+      "source_id": "D8",
+      "file": "data/raw/D8/fixtures.csv",
+      "sha256": "f9ec4748638996ef642b3455fd5f44c6f5f1c2a255be360371ad154589234e7d",
+      "status": "SYNTHETIC"
+    }
+  ],
+  "running_api_matches_repaired_source": {
+    "app/main.py": "105db52e62cae41adb24c1234cf7e01b9defeca64f58a7ef1377022b95a24f56",
+    "app/schemas.py": "6568793131bca0ffa95c4515bce4b5c4858b1cfee4b8f66b6e80855d61cd8494",
+    "app/auth.py": "7119514451dfc8cdaed7c57ea5b583a67826c2bcae2dc21fdca2121488830d7c",
+    "app/detection/scoring.py": "860469c7d1ad0ca0252ebd05be4d5345b6db696d00ac7fc095be379edaf0ffb1"
+  },
+  "modified_tracked_files": [
+    "app/auth.py",
+    "app/detection/scoring.py",
+    "app/main.py",
+    "app/schemas.py",
+    "docs/dbms_mapping.md"
+  ],
+  "api_url": "http://127.0.0.1:8004",
+  "dashboard_url": "http://127.0.0.1:8504",
+  "vulnerable_lab_running": false,
+  "normal_runtime_checks": 44,
+  "new_normal_events_inserted": 0
+}

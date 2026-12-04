@@ -1,0 +1,74 @@
+{
+  "scope": "D3_adversarial",
+  "sources": [
+    "D3"
+  ],
+  "run_id": 9,
+  "data_kind": "real",
+  "n": 9185,
+  "positive": 9185,
+  "negative": 0,
+  "latency": {
+    "p50_ms": 1.7042999970726669,
+    "p95_ms": 3.770880005322396,
+    "sample_count": 9185,
+    "environment": "Windows-11-10.0.26200-SP0",
+    "measurement": "SQL rules plus per-sample model prediction; no DB/network"
+  },
+  "baselines": {
+    "rules": {
+      "accuracy": 0.2753402286336418,
+      "precision": 1.0,
+      "recall": 0.2753402286336418,
+      "f1": 0.4317910192931535,
+      "fpr": null,
+      "fnr": 0.7246597713663582,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 6656,
+      "tp": 2529,
+      "per_category_recall": {
+        "adversarial_candidate": 0.2753402286336418
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    },
+    "ml": {
+      "accuracy": 0.7703864997278171,
+      "precision": 1.0,
+      "recall": 0.7703864997278171,
+      "f1": 0.8703031793862616,
+      "fpr": null,
+      "fnr": 0.2296135002721829,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 2109,
+      "tp": 7076,
+      "per_category_recall": {
+        "adversarial_candidate": 0.7703864997278171
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    },
+    "combined": {
+      "accuracy": 0.993358737071312,
+      "precision": 1.0,
+      "recall": 0.993358737071312,
+      "f1": 0.9966683052050904,
+      "fpr": null,
+      "fnr": 0.006641262928688078,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 61,
+      "tp": 9124,
+      "per_category_recall": {
+        "adversarial_candidate": 0.993358737071312
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    }
+  }
+}

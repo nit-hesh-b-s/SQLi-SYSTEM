@@ -1,0 +1,82 @@
+{
+  "scope": "D2_heldout",
+  "sources": [
+    "D2"
+  ],
+  "run_id": 9,
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "data_kind": "real",
+  "label_basis": "source labels with deterministic sanitation",
+  "n": 1,
+  "positive": 1,
+  "negative": 0,
+  "baselines": {
+    "rules": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "threshold": 0.35,
+      "p50_ms": 0.10859999747481197,
+      "p95_ms": 0.10859999747481197,
+      "latency_sample_count": 1,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    },
+    "ml": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "threshold": 0.125,
+      "p50_ms": 0.635599993984215,
+      "p95_ms": 0.635599993984215,
+      "latency_sample_count": 1,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    },
+    "combined": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "threshold": 0.075,
+      "p50_ms": 0.7448999967891723,
+      "p95_ms": 0.7448999967891723,
+      "latency_sample_count": 1,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    }
+  }
+}

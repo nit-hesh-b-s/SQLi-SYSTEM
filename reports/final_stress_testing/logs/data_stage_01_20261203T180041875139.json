@@ -1,0 +1,17 @@
+{
+  "name": "data_stage_01",
+  "started_utc": "2026-12-03T18:00:38.762930+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m ml.pipeline --stage 1",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "ml.pipeline",
+    "--stage",
+    "1"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 3.1125,
+  "stdout": "Checked 19 acquired files; blocked sources are not acquired\n{\"verified\": true, \"raw_policy\": \"raw files chmod read-only; hashes checked; no raw transformations\"}\n",
+  "stderr": ""
+}

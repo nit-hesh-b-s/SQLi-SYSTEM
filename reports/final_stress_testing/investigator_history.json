@@ -1,0 +1,20 @@
+{
+  "id": "INVESTIGATOR-BOUNDED-HISTORY",
+  "area": "Investigation assistant",
+  "input": {
+    "synthetic_alerts": 205,
+    "concurrency": 20,
+    "incident_id": 558
+  },
+  "expected": "205 related alerts; at most 200 cited events; facts/hypotheses separated; read-only",
+  "actual": {
+    "linked_alerts": 205,
+    "citations": 200,
+    "timeline_rows": 200,
+    "hypotheses_present": true,
+    "audit_count_unchanged_by_read": true
+  },
+  "status": "VERIFIED",
+  "run_mode": "synthetic",
+  "evidence": "reports/final_stress_testing/investigator_history.json"
+}

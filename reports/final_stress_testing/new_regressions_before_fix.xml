@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="14" time="4.283" timestamp="2026-12-03T23:27:43.681960+05:30" hostname="Nithesh"><testcase classname="tests.integration.test_validation_safety" name="test_invalid_storage_text_is_422_without_partial_evidence[\x00]" time="2.436"><failure message="AssertionError: {&quot;detail&quot;:&quot;Service temporarily unavailable&quot;}&#10;assert 503 == 422&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">db = &lt;psycopg.Connection [IDLE] (host=127.0.0.1 port=55436 user=migration_login database=sqli_test_stress_20261203) at 0x1a340a17b90&gt;
+payload = '\x00'
+
+    @pytest.mark.parametrize("payload", ["\x00", "coffee\x00", "\ud800", "\udfff"])
+    def test_invalid_storage_text_is_422_without_partial_evidence(db, payload):
+        from app.main import app
+    
+        request_id = str(uuid.uuid4())
+        body = json.dumps({"request_id": request_id, "payload": payload}, ensure_ascii=True)
+        with TestClient(app, raise_server_exceptions=False) as client:
+            response = client.post(
+                "/api/requests/evaluate",
+                content=body,
+                headers={
+                    "Authorization": "Bearer " + os.environ["API_TOKEN"],
+                    "Content-Type": "application/json",
+                },
+            )
+&gt;       assert response.status_code == 422, response.text
+E       AssertionError: {"detail":"Service temporarily unavailable"}
+E       assert 503 == 422
+E        +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code
+
+tests\integration\test_validation_safety.py:26: AssertionError</failure></testcase><testcase classname="tests.integration.test_validation_safety" name="test_invalid_storage_text_is_422_without_partial_evidence[coffee\x00]" time="0.032"><failure message="AssertionError: {&quot;detail&quot;:&quot;Service temporarily unavailable&quot;}&#10;assert 503 == 422&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">db = &lt;psycopg.Connection [IDLE] (host=127.0.0.1 port=55436 user=migration_login database=sqli_test_stress_20261203) at 0x1a35b74b200&gt;
+payload = 'coffee\x00'
+
+    @pytest.mark.parametrize("payload", ["\x00", "coffee\x00", "\ud800", "\udfff"])
+    def test_invalid_storage_text_is_422_without_partial_evidence(db, payload):
+        from app.main import app
+    
+        request_id = str(uuid.uuid4())
+        body = json.dumps({"request_id": request_id, "payload": payload}, ensure_ascii=True)
+        with TestClient(app, raise_server_exceptions=False) as client:
+            response = client.post(
+                "/api/requests/evaluate",
+                content=body,
+                headers={
+                    "Authorization": "Bearer " + os.environ["API_TOKEN"],
+                    "Content-Type": "application/json",
+                },
+            )
+&gt;       assert response.status_code == 422, response.text
+E       AssertionError: {"detail":"Service temporarily unavailable"}
+E       assert 503 == 422
+E        +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code
+
+tests\integration\test_validation_safety.py:26: AssertionError</failure></testcase><testcase classname="tests.integration.test_validation_safety" name="test_invalid_storage_text_is_422_without_partial_evidence[\ud800]" time="0.023"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 422&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">db = &lt;psycopg.Connection [IDLE] (host=127.0.0.1 port=55436 user=migration_login database=sqli_test_stress_20261203) at 0x1a35b74bd40&gt;
+payload = '\ud800'
+
+    @pytest.mark.parametrize("payload", ["\x00", "coffee\x00", "\ud800", "\udfff"])
+    def test_invalid_storage_text_is_422_without_partial_evidence(db, payload):
+        from app.main import app
+    
+        request_id = str(uuid.uuid4())
+        body = json.dumps({"request_id": request_id, "payload": payload}, ensure_ascii=True)
+        with TestClient(app, raise_server_exceptions=False) as client:
+            response = client.post(
+                "/api/requests/evaluate",
+                content=body,
+                headers={
+                    "Authorization": "Bearer " + os.environ["API_TOKEN"],
+                    "Content-Type": "application/json",
+                },
+            )
+&gt;       assert response.status_code == 422, response.text
+E       AssertionError: Internal Server Error
+E       assert 500 == 422
+E        +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code
+
+tests\integration\test_validation_safety.py:26: AssertionError</failure></testcase><testcase classname="tests.integration.test_validation_safety" name="test_invalid_storage_text_is_422_without_partial_evidence[\udfff]" time="0.026"><failure message="AssertionError: Internal Server Error&#10;assert 500 == 422&#10; +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code">db = &lt;psycopg.Connection [IDLE] (host=127.0.0.1 port=55436 user=migration_login database=sqli_test_stress_20261203) at 0x1a35b80c5f0&gt;
+payload = '\udfff'
+
+    @pytest.mark.parametrize("payload", ["\x00", "coffee\x00", "\ud800", "\udfff"])
+    def test_invalid_storage_text_is_422_without_partial_evidence(db, payload):
+        from app.main import app
+    
+        request_id = str(uuid.uuid4())
+        body = json.dumps({"request_id": request_id, "payload": payload}, ensure_ascii=True)
+        with TestClient(app, raise_server_exceptions=False) as client:
+            response = client.post(
+                "/api/requests/evaluate",
+                content=body,
+                headers={
+                    "Authorization": "Bearer " + os.environ["API_TOKEN"],
+                    "Content-Type": "application/json",
+                },
+            )
+&gt;       assert response.status_code == 422, response.text
+E       AssertionError: Internal Server Error
+E       assert 500 == 422
+E        +  where 500 = &lt;Response [500 Internal Server Error]&gt;.status_code
+
+tests\integration\test_validation_safety.py:26: AssertionError</failure></testcase><testcase classname="tests.integration.test_validation_safety" name="test_validation_error_with_unpaired_surrogate_is_serializable" time="0.005"><failure message="UnicodeEncodeError: 'utf-8' codec can't encode character '\ud800' in position 113: surrogates not allowed">scope = {'app': &lt;fastapi.applications.FastAPI object at 0x000001A340A17E90&gt;, 'client': ['testclient', 50000], 'endpoint': &lt;function submit at 0x000001A35B531DA0&gt;, 'extensions': {'http.response.debug': {}}, ...}
+receive = &lt;function _TestClientTransport.handle_request.&lt;locals&gt;.receive at 0x000001A35B805300&gt;
+send = &lt;function wrap_app_handling_exceptions.&lt;locals&gt;.wrapped_app.&lt;locals&gt;.sender at 0x000001A35B8056C0&gt;
+
+    async def wrapped_app(scope: Scope, receive: Receive, send: Send) -&gt; None:
+        response_started = False
+    
+        async def sender(message: Message) -&gt; None:
+            nonlocal response_started
+    
+            if message["type"] == "http.response.start":
+                response_started = True
+            await send(message)
+    
+        try:
+&gt;           await app(scope, receive, sender)
+
+.venv\Lib\site-packages\starlette\_exception_handler.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\starlette\routing.py:73: in app
+    response = await f(request)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+request = &lt;starlette.requests.Request object at 0x000001A35B838290&gt;
+
+    async def app(request: Request) -&gt; Response:
+        response: Union[Response, None] = None
+        async with AsyncExitStack() as file_stack:
+            try:
+                body: Any = None
+                if body_field:
+                    if is_body_form:
+                        body = await request.form()
+                        file_stack.push_async_callback(body.close)
+                    else:
+                        body_bytes = await request.body()
+                        if body_bytes:
+                            json_body: Any = Undefined
+                            content_type_value = request.headers.get("content-type")
+                            if not content_type_value:
+                                json_body = await request.json()
+                            else:
+                                message = email.message.Message()
+                                message["content-type"] = content_type_value
+                                if message.get_content_maintype() == "application":
+                                    subtype = message.get_content_subtype()
+                                    if subtype == "json" or subtype.endswith("+json"):
+                                        json_body = await request.json()
+                            if json_body != Undefined:
+                                body = json_body
+                            else:
+                                body = body_bytes
+            except json.JSONDecodeError as e:
+                validation_error = RequestValidationError(
+                    [
+                        {
+                            "type": "json_invalid",
+                            "loc": ("body", e.pos),
+                            "msg": "JSON decode error",
+                            "input": {},
+                            "ctx": {"error": e.msg},
+                        }
+                    ],
+                    body=e.doc,
+                )
+                raise validation_error from e
+            except HTTPException:
+                # If a middleware raises an HTTPException, it should be raised again
+                raise
+            except Exception as e:
+                http_error = HTTPException(
+                    status_code=400, detail="There was an error parsing the body"
+                )
+                raise http_error from e
+            errors: List[Any] = []
+            async with AsyncExitStack() as async_exit_stack:
+                solved_result = await solve_dependencies(
+                    request=request,
+                    dependant=dependant,
+                    body=body,
+                    dependency_overrides_provider=dependency_overrides_provider,
+                    async_exit_stack=async_exit_stack,
+                    embed_body_fields=embed_body_fields,
+                )
+                errors = solved_result.errors
+                if not errors:
+                    raw_response = await run_endpoint_function(
+                        dependant=dependant,
+                        values=solved_result.values,
+                        is_coroutine=is_coroutine,
+                    )
+                    if isinstance(raw_response, Response):
+                        if raw_response.background is None:
+                            raw_response.background = solved_result.background_tasks
+                        response = raw_response
+                    else:
+                        response_args: Dict[str, Any] = {
+                            "background": solved_result.background_tasks
+                        }
+                        # If status_code was set, use it, otherwise use the default from the
+                        # response class, in the case of redirect it's 307
+                        current_status_code = (
+                            status_code
+                            if status_code
+                            else solved_result.response.status_code
+                        )
+                        if current_status_code is not None:
+                            response_args["status_code"] = current_status_code
+                        if solved_result.response.status_code:
+                            response_args["status_code"] = (
+                                solved_result.response.status_code
+                            )
+                        content = await serialize_response(
+                            field=response_field,
+                            response_content=raw_response,
+                            include=response_model_include,
+                            exclude=response_model_exclude,
+                            by_alias=response_model_by_alias,
+                            exclude_unset=response_model_exclude_unset,
+                            exclude_defaults=response_model_exclude_defaults,
+                            exclude_none=response_model_exclude_none,
+                            is_coroutine=is_coroutine,
+                        )
+                        response = actual_response_class(content, **response_args)
+                        if not is_body_allowed_for_status_code(response.status_code):
+                            response.body = b""
+                        response.headers.raw.extend(solved_result.response.headers.raw)
+            if errors:
+                validation_error = RequestValidationError(
+                    _normalize_errors(errors), body=body
+                )
+&gt;               raise validation_error
+E               fastapi.exceptions.RequestValidationError: [{'type': 'extra_forbidden', 'loc': ('body', 'unexpected'), 'msg': 'Extra inputs are not permitted', 'input': '\ud800'}]
+
+.venv\Lib\site-packages\fastapi\routing.py:346: RequestValidationError
+
+During handling of the above exception, another exception occurred:
+
+client = &lt;starlette.testclient.TestClient object at 0x000001A35B80F590&gt;
+
+    def test_validation_error_with_unpaired_surrogate_is_serializable(client):
+        body = json.dumps(
+            {"request_id": str(uuid.uuid4()), "payload": "coffee", "unexpected": "\ud800"},
+            ensure_ascii=True,
+        )
+&gt;       response = client.post(
+            "/api/requests/evaluate",
+            content=body,
+            headers={
+                "Authorization": "Bearer " + os.environ["API_TOKEN"],
+                "Content-Type": "application/json",
+            },
+        )
+
+tests\integration\test_validation_safety.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\starlette\testclient.py:593: in post
+    return super().post(
+.venv\Lib\site-packages\httpx\_client.py:1144: in post
+    return self.request(
+.venv\Lib\site-packages\starlette\testclient.py:484: in request
+    return super().request(
+.venv\Lib\site-packages\httpx\_client.py:825: in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+.venv\Lib\site-packages\httpx\_client.py:914: in send
+    response = self._send_handling_auth(
+.venv\Lib\site-packages\httpx\_client.py:942: in _send_handling_auth
+    response = self._send_handling_redirects(
+.venv\Lib\site-packages\httpx\_client.py:979: in _send_handling_redirects
+    response = self._send_single_request(request)
+.venv\Lib\site-packages\httpx\_client.py:1014: in _send_single_request
+    response = transport.handle_request(request)
+.venv\Lib\site-packages\starlette\testclient.py:377: in handle_request
+    raise exc
+.venv\Lib\site-packages\starlette\testclient.py:374: in handle_request
+    portal.call(self.app, scope, receive, send)
+.venv\Lib\site-packages\anyio\from_thread.py:290: in call
+    return cast(T_Retval, self.start_task_soon(func, *args).result())
+C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\concurrent\futures\_base.py:456: in result
+    return self.__get_result()
+C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\concurrent\futures\_base.py:401: in __get_result
+    raise self._exception
+.venv\Lib\site-packages\anyio\from_thread.py:221: in _call_func
+    retval = await retval_or_awaitable
+.venv\Lib\site-packages\fastapi\applications.py:1054: in __call__
+    await super().__call__(scope, receive, send)
+.venv\Lib\site-packages\starlette\applications.py:113: in __call__
+    await self.middleware_stack(scope, receive, send)
+.venv\Lib\site-packages\starlette\middleware\errors.py:187: in __call__
+    raise exc
+.venv\Lib\site-packages\starlette\middleware\errors.py:165: in __call__
+    await self.app(scope, receive, _send)
+.venv\Lib\site-packages\starlette\middleware\exceptions.py:62: in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+.venv\Lib\site-packages\starlette\_exception_handler.py:53: in wrapped_app
+    raise exc
+.venv\Lib\site-packages\starlette\_exception_handler.py:42: in wrapped_app
+    await app(scope, receive, sender)
+.venv\Lib\site-packages\starlette\routing.py:715: in __call__
+    await self.middleware_stack(scope, receive, send)
+.venv\Lib\site-packages\starlette\routing.py:735: in app
+    await route.handle(scope, receive, send)
+.venv\Lib\site-packages\starlette\routing.py:288: in handle
+    await self.app(scope, receive, send)
+.venv\Lib\site-packages\starlette\routing.py:76: in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+.venv\Lib\site-packages\starlette\_exception_handler.py:59: in wrapped_app
+    response = await handler(conn, exc)
+.venv\Lib\site-packages\fastapi\exception_handlers.py:23: in request_validation_exception_handler
+    return JSONResponse(
+.venv\Lib\site-packages\starlette\responses.py:180: in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+.venv\Lib\site-packages\starlette\responses.py:43: in __init__
+    self.body = self.render(content)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;starlette.responses.JSONResponse object at 0x000001A35B80E570&gt;
+content = {'detail': [{'input': '\ud800', 'loc': ['body', 'unexpected'], 'msg': 'Extra inputs are not permitted', 'type': 'extra_forbidden'}]}
+
+    def render(self, content: typing.Any) -&gt; bytes:
+        return json.dumps(
+            content,
+            ensure_ascii=False,
+            allow_nan=False,
+            indent=None,
+            separators=(",", ":"),
+&gt;       ).encode("utf-8")
+E       UnicodeEncodeError: 'utf-8' codec can't encode character '\ud800' in position 113: surrogates not allowed
+
+.venv\Lib\site-packages\starlette\responses.py:189: UnicodeEncodeError</failure></testcase><testcase classname="tests.integration.test_validation_safety" name="test_representable_unicode_remains_valid[]" time="0.027" /><testcase classname="tests.integration.test_validation_safety" name="test_representable_unicode_remains_valid[\u0c95\u0ca8\u0ccd\u0ca8\u0ca1]" time="0.026" /><testcase classname="tests.integration.test_validation_safety" name="test_representable_unicode_remains_valid[\U0001f642]" time="0.025" /><testcase classname="tests.integration.test_validation_safety" name="test_representable_unicode_remains_valid[line\nnext\tvalue]" time="0.019" /><testcase classname="tests.integration.test_validation_safety" name="test_representable_unicode_remains_valid[O'Reilly]" time="0.020" /><testcase classname="tests.unit.test_model_output_safety" name="test_invalid_probability_uses_safe_rules_fallback[nan]" time="0.002"><failure message="AssertionError: assert 'hybrid' == 'rules'&#10;  &#10;  - rules&#10;  + hybrid">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001A35B839700&gt;
+score = nan
+
+    @pytest.mark.parametrize("score", [float("nan"), float("inf"), -0.1, 1.1])
+    def test_invalid_probability_uses_safe_rules_fallback(monkeypatch, score):
+        from app.detection.scoring import evaluate
+    
+        class InvalidOutput:
+            def predict_proba(self, payloads):
+                return np.array([[1 - score, score]])
+    
+        monkeypatch.setenv("DETECTION_MODE", "hybrid")
+        monkeypatch.delenv("MODEL_SHA256", raising=False)
+        monkeypatch.setattr("app.detection.scoring.load_verified", lambda *args: InvalidOutput())
+        result = evaluate("' OR 1=1--")
+&gt;       assert result["mode"] == "rules"
+E       AssertionError: assert 'hybrid' == 'rules'
+E         
+E         - rules
+E         + hybrid
+
+tests\unit\test_model_output_safety.py:21: AssertionError</failure></testcase><testcase classname="tests.unit.test_model_output_safety" name="test_invalid_probability_uses_safe_rules_fallback[inf]" time="0.002"><failure message="AssertionError: assert 'hybrid' == 'rules'&#10;  &#10;  - rules&#10;  + hybrid">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001A35B74A870&gt;
+score = inf
+
+    @pytest.mark.parametrize("score", [float("nan"), float("inf"), -0.1, 1.1])
+    def test_invalid_probability_uses_safe_rules_fallback(monkeypatch, score):
+        from app.detection.scoring import evaluate
+    
+        class InvalidOutput:
+            def predict_proba(self, payloads):
+                return np.array([[1 - score, score]])
+    
+        monkeypatch.setenv("DETECTION_MODE", "hybrid")
+        monkeypatch.delenv("MODEL_SHA256", raising=False)
+        monkeypatch.setattr("app.detection.scoring.load_verified", lambda *args: InvalidOutput())
+        result = evaluate("' OR 1=1--")
+&gt;       assert result["mode"] == "rules"
+E       AssertionError: assert 'hybrid' == 'rules'
+E         
+E         - rules
+E         + hybrid
+
+tests\unit\test_model_output_safety.py:21: AssertionError</failure></testcase><testcase classname="tests.unit.test_model_output_safety" name="test_invalid_probability_uses_safe_rules_fallback[-0.1]" time="0.002"><failure message="AssertionError: assert 'hybrid' == 'rules'&#10;  &#10;  - rules&#10;  + hybrid">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001A35B74A4E0&gt;
+score = -0.1
+
+    @pytest.mark.parametrize("score", [float("nan"), float("inf"), -0.1, 1.1])
+    def test_invalid_probability_uses_safe_rules_fallback(monkeypatch, score):
+        from app.detection.scoring import evaluate
+    
+        class InvalidOutput:
+            def predict_proba(self, payloads):
+                return np.array([[1 - score, score]])
+    
+        monkeypatch.setenv("DETECTION_MODE", "hybrid")
+        monkeypatch.delenv("MODEL_SHA256", raising=False)
+        monkeypatch.setattr("app.detection.scoring.load_verified", lambda *args: InvalidOutput())
+        result = evaluate("' OR 1=1--")
+&gt;       assert result["mode"] == "rules"
+E       AssertionError: assert 'hybrid' == 'rules'
+E         
+E         - rules
+E         + hybrid
+
+tests\unit\test_model_output_safety.py:21: AssertionError</failure></testcase><testcase classname="tests.unit.test_model_output_safety" name="test_invalid_probability_uses_safe_rules_fallback[1.1]" time="0.002"><failure message="AssertionError: assert 'hybrid' == 'rules'&#10;  &#10;  - rules&#10;  + hybrid">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001A35B74A2A0&gt;
+score = 1.1
+
+    @pytest.mark.parametrize("score", [float("nan"), float("inf"), -0.1, 1.1])
+    def test_invalid_probability_uses_safe_rules_fallback(monkeypatch, score):
+        from app.detection.scoring import evaluate
+    
+        class InvalidOutput:
+            def predict_proba(self, payloads):
+                return np.array([[1 - score, score]])
+    
+        monkeypatch.setenv("DETECTION_MODE", "hybrid")
+        monkeypatch.delenv("MODEL_SHA256", raising=False)
+        monkeypatch.setattr("app.detection.scoring.load_verified", lambda *args: InvalidOutput())
+        result = evaluate("' OR 1=1--")
+&gt;       assert result["mode"] == "rules"
+E       AssertionError: assert 'hybrid' == 'rules'
+E         
+E         - rules
+E         + hybrid
+
+tests\unit\test_model_output_safety.py:21: AssertionError</failure></testcase></testsuite></testsuites>

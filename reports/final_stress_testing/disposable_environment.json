@@ -1,0 +1,8 @@
+{
+  "container": "sqli-stress-20261203-qa",
+  "database": "sqli_test_stress_20261203",
+  "postgres_port": 55436,
+  "storage": "sqli_stress_20261203_data",
+  "existing_databases_untouched": true,
+  "run_mode": "synthetic"
+}

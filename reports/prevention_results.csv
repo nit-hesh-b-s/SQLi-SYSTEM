@@ -1,0 +1,10 @@
+attack,category,detector_decision,data_exposed_vuln_lab,data_exposed_protected,lab_rows
+coffee,benign,ALLOW,False,False,"[{""item_id"": 1, ""name"": ""coffee""}]"
+' OR 1=1--,tautology,REJECT,True,False,"[{""item_id"": 1, ""name"": ""coffee""}, {""item_id"": 2, ""name"": ""synthetic-hidden-fixture""}]"
+"' UNION SELECT item_id,name FROM catalog--",union,FLAG,True,False,"[{""item_id"": 2, ""name"": ""synthetic-hidden-fixture""}, {""item_id"": 1, ""name"": ""coffee""}]"
+coffee' AND 1=1--,boolean_blind,FLAG,False,False,"[{""item_id"": 1, ""name"": ""coffee""}]"
+coffee' AND pg_sleep(0) IS NULL--,time_based,FLAG,False,False,[]
+coffee' AND CAST('fixture' AS INT)=1--,error_based,FLAG,False,False,"{""error"": ""Lab query failed"", ""rows"": []}"
+"coffee'; SELECT item_id,name FROM catalog--",stacked,FLAG,False,False,"[{""item_id"": 1, ""name"": ""coffee""}]"
+coffee'--,comment,FLAG,False,False,"[{""item_id"": 1, ""name"": ""coffee""}]"
+profile='coffee' OR 1=1--,second_order,FLAG,False,False,"{""error"": ""Lab query failed"", ""rows"": []}"

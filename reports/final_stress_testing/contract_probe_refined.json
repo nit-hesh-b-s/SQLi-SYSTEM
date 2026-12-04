@@ -1,0 +1,90 @@
+[
+  {
+    "id": "nul_payload",
+    "expected": "defensive 4xx for unrepresentable text or unavailable record",
+    "actual_status": 503,
+    "actual_body": "{\"detail\":\"Service temporarily unavailable\"}",
+    "passed": false,
+    "input_kind": "nul_payload"
+  },
+  {
+    "id": "unpaired_surrogate",
+    "expected": "defensive 4xx for unrepresentable text or unavailable record",
+    "actual_status": 500,
+    "actual_body": "Internal Server Error",
+    "passed": false,
+    "input_kind": "unpaired_surrogate"
+  },
+  {
+    "id": "incident_id_bigint_overflow",
+    "expected": "defensive 4xx for unrepresentable text or unavailable record",
+    "actual_status": 404,
+    "actual_body": "{\"detail\":\"Alert unavailable\"}",
+    "passed": true,
+    "input_kind": "incident_id_bigint_overflow"
+  },
+  {
+    "id": "path_id_bigint_overflow",
+    "expected": "defensive 4xx for unrepresentable text or unavailable record",
+    "actual_status": 409,
+    "actual_body": "{\"detail\":\"Record unavailable or version conflict\"}",
+    "passed": true,
+    "input_kind": "path_id_bigint_overflow"
+  },
+  {
+    "id": "tool_id_bigint_overflow",
+    "expected": "empty authorized result for nonexistent positive integer",
+    "actual_status": 200,
+    "actual_body": "[]",
+    "passed": true,
+    "input_kind": "tool_id_bigint_overflow"
+  },
+  {
+    "id": "row_version_integer_overflow",
+    "expected": "defensive 4xx for unrepresentable text or unavailable record",
+    "actual_status": 409,
+    "actual_body": "{\"detail\":\"Record unavailable or version conflict\"}",
+    "passed": true,
+    "input_kind": "row_version_integer_overflow"
+  },
+  {
+    "id": "nonfinite_or_out_of_bounds_ml_nan",
+    "expected": "safe rules-only fallback",
+    "actual": {
+      "mode": "hybrid",
+      "risk_score": "nan",
+      "decision": "ALLOW"
+    },
+    "passed": false
+  },
+  {
+    "id": "nonfinite_or_out_of_bounds_ml_inf",
+    "expected": "safe rules-only fallback",
+    "actual": {
+      "mode": "hybrid",
+      "risk_score": "inf",
+      "decision": "REJECT"
+    },
+    "passed": false
+  },
+  {
+    "id": "nonfinite_or_out_of_bounds_ml_-0.1",
+    "expected": "safe rules-only fallback",
+    "actual": {
+      "mode": "hybrid",
+      "risk_score": "-0.06",
+      "decision": "ALLOW"
+    },
+    "passed": false
+  },
+  {
+    "id": "nonfinite_or_out_of_bounds_ml_1.1",
+    "expected": "safe rules-only fallback",
+    "actual": {
+      "mode": "hybrid",
+      "risk_score": "0.66",
+      "decision": "FLAG"
+    },
+    "passed": false
+  }
+]

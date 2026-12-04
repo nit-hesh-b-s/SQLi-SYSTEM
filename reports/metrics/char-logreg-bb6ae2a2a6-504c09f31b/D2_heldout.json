@@ -1,0 +1,74 @@
+{
+  "scope": "D2_heldout",
+  "sources": [
+    "D2"
+  ],
+  "run_id": 9,
+  "data_kind": "real",
+  "n": 1,
+  "positive": 1,
+  "negative": 0,
+  "latency": {
+    "p50_ms": 1.117300009354949,
+    "p95_ms": 1.117300009354949,
+    "sample_count": 1,
+    "environment": "Windows-11-10.0.26200-SP0",
+    "measurement": "SQL rules plus per-sample model prediction; no DB/network"
+  },
+  "baselines": {
+    "rules": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    },
+    "ml": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    },
+    "combined": {
+      "accuracy": 0.0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": null,
+      "fnr": 1.0,
+      "roc_auc": null,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "tp": 0,
+      "per_category_recall": {
+        "unknown": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 1
+    }
+  }
+}

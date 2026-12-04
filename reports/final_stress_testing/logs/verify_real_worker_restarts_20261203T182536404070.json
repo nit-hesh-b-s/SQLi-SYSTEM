@@ -1,0 +1,14 @@
+{
+  "name": "verify_real_worker_restarts",
+  "started_utc": "2026-12-03T18:25:30.692069+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\verify_actual_restarts.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\verify_actual_restarts.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 5.7118,
+  "stdout": "{\"id\": \"RECOVERY-API-RESTART\", \"area\": \"Recovery\", \"input\": {\"owned_loopback_port\": 8016}, \"expected\": \"Actual listener stops; new worker PID serves healthy app; request IDs unchanged\", \"actual\": {\"listener_pids_before\": [23528], \"listener_pids_after\": [12440], \"port_confirmed_closed_between_processes\": true, \"health\": 200, \"request_ids_preserved\": 1084}, \"status\": \"VERIFIED\", \"run_mode\": \"synthetic\", \"evidence\": \"reports/final_stress_testing/process_restart_proof.json\"}\n{\"id\": \"RECOVERY-DASHBOARD-RESTART\", \"area\": \"Recovery\", \"input\": {\"owned_loopback_port\": 8516}, \"expected\": \"Actual listener stops; new worker PID serves healthy app; request IDs unchanged\", \"actual\": {\"listener_pids_before\": [12500], \"listener_pids_after\": [23128], \"port_confirmed_closed_between_processes\": true, \"health\": 200, \"request_ids_preserved\": 1084}, \"status\": \"VERIFIED\", \"run_mode\": \"synthetic\", \"evidence\": \"reports/final_stress_testing/process_restart_proof.json\"}\n",
+  "stderr": ""
+}

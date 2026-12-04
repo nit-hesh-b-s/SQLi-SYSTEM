@@ -1,0 +1,14 @@
+{
+  "name": "stop_finished_qa_services",
+  "started_utc": "2026-12-03T18:30:21.774602+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\cleanup_qa.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\cleanup_qa.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 1,
+  "duration_s": 3.1208,
+  "stdout": "{\"name\": \"verify_qa_container_ownership\", \"exit_code\": 0, \"duration_s\": 0.2664, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\verify_qa_container_ownership_20261203T183022612188.json\", \"stdout\": \"20261203\\n\", \"stderr\": \"\"}\n{\"name\": \"stop_finished_qa_postgres\", \"exit_code\": 0, \"duration_s\": 0.7248, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\stop_finished_qa_postgres_20261203T183023339048.json\", \"stdout\": \"sqli-stress-20261203-qa\\n\", \"stderr\": \"\"}\n",
+  "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\cleanup_qa.py\", line 20, in <module>\n    assert all(not ports[str(p)] for p in [55436,8016,8017,8516])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

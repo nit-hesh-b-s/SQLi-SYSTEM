@@ -1,0 +1,14 @@
+{
+  "name": "extended_contracts_final",
+  "started_utc": "2026-12-03T18:04:21.786208+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\extended_cases.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\extended_cases.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 7.836,
+  "stdout": "{\n  \"unique_cases\": 383,\n  \"VERIFIED\": 383,\n  \"FAILED\": 0\n}\n",
+  "stderr": ""
+}

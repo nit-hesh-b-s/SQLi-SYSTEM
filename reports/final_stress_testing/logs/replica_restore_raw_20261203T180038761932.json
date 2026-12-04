@@ -1,0 +1,16 @@
+{
+  "name": "replica_restore_raw",
+  "started_utc": "2026-12-03T18:00:38.300392+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m scripts.cache_sources --restore",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.cache_sources",
+    "--restore"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER\\.tools\\stress_qa_20261203\\pipeline_replica",
+  "exit_code": 0,
+  "duration_s": 0.4616,
+  "stdout": "Restored verified source bytes; existing different files were never overwritten\n",
+  "stderr": ""
+}

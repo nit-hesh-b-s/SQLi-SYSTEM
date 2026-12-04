@@ -1,0 +1,293 @@
+{
+  "cases": [
+    {
+      "id": "BROWSER-01",
+      "area": "Streamlit",
+      "input": {
+        "action": "Anonymous state",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "All nine tabs displayed; persisted data gated by access token.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-02",
+      "area": "Streamlit",
+      "input": {
+        "action": "Analyst authentication",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Masked disposable fixture accepted; HYBRID ACTIVE and analyst role shown.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-03",
+      "area": "Streamlit",
+      "input": {
+        "action": "Overview",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "PostgreSQL-backed counters, charts and missing detections=0 displayed.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-04",
+      "area": "Streamlit",
+      "input": {
+        "action": "Benign browser submission",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "coffee produced ALLOW; rule 0.000, ML 0.065, risk 0.039; one bound catalog row.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-05",
+      "area": "Streamlit",
+      "input": {
+        "action": "Controlled classification fixture",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Synthetic tautology fixture produced REJECT, R01 span [2,8], rule 0.900, ML 0.983, risk 0.950; zero bound rows.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-06",
+      "area": "Streamlit",
+      "input": {
+        "action": "Alert queue",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Persisted queue, bounded page control and expected row-version form displayed.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-07",
+      "area": "Streamlit",
+      "input": {
+        "action": "Alert triage",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Alert 295 updated to version 2 through the browser.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-08",
+      "area": "Streamlit",
+      "input": {
+        "action": "Incident timeline",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Incident 328 timeline loaded through its control; second data table appeared.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-09",
+      "area": "Streamlit",
+      "input": {
+        "action": "Incident update",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Browser displayed Incident updated to version 2.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-10",
+      "area": "Streamlit",
+      "input": {
+        "action": "Analytical report selection",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "SQL report selector changed from report_01 to report_02.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-11",
+      "area": "Streamlit",
+      "input": {
+        "action": "D1 evaluation",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "D1_test displayed n=4635 with 1706 positives and 2929 negatives.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-12",
+      "area": "Streamlit",
+      "input": {
+        "action": "D4 evaluation",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "After rerun, D4_heldout displayed n=26618, 63 positives, 26555 negatives and not-human-verified weak-label text.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-13",
+      "area": "Streamlit",
+      "input": {
+        "action": "Dataset provenance",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "D1 source displayed ACQUIRED and licence UNKNOWN with a provenance link.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-14",
+      "area": "Streamlit",
+      "input": {
+        "action": "Analyst audit restriction",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Audit section displayed that global events require the admin token.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-15",
+      "area": "Streamlit",
+      "input": {
+        "action": "Admin audit access",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Admin fixture displayed audit event limit 50 and global audit table controls.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-16",
+      "area": "Streamlit",
+      "input": {
+        "action": "Investigation",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Incident 328 returned one linked event, real request/alert/detection IDs, risk/model/rule explanation and Facts/Hypotheses sections.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-17",
+      "area": "Streamlit",
+      "input": {
+        "action": "Invalid access",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Invalid synthetic token displayed generic Request unavailable errors without a stack trace.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-18",
+      "area": "Streamlit",
+      "input": {
+        "action": "Session recovery",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Restoring the valid fixture restored authenticated counters and HYBRID ACTIVE.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-19",
+      "area": "Streamlit",
+      "input": {
+        "action": "Browser console",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "dev.logs(levels=[error]) returned [] after the exercised controls.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-20",
+      "area": "Streamlit",
+      "input": {
+        "action": "Normal dashboard",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Verified normal dashboard at port 8504 opened with all nine tabs and normal authentication gating; left open.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-21",
+      "area": "Streamlit",
+      "input": {
+        "action": "Status filter",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Alert status filter selected triaged in the browser.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    },
+    {
+      "id": "BROWSER-22",
+      "area": "Streamlit",
+      "input": {
+        "action": "Empty page boundary",
+        "surface": "local in-app browser; QA port8516 except final normal port8504"
+      },
+      "expected": "Applicable visible control/role/data contract works",
+      "actual": "Alert page set to maximum 100; No persisted records in this view displayed without an exception.",
+      "evidence": "reports/final_stress_testing/browser_actions.json",
+      "status": "VERIFIED",
+      "execution": "interactive browser observation"
+    }
+  ],
+  "screenshots": "Actual browser screenshots were captured and inspected in the tool session; no PNG export path is asserted.",
+  "scope": "One in-app browser engine; no cross-engine/mobile compatibility certification. Actions use disposable data and public synthetic QA-only fixture tokens, never normal credentials.",
+  "automation_recovery": "One transient duplicate-locator during a Streamlit rerun was resolved by refreshing the DOM; no application rewrite."
+}

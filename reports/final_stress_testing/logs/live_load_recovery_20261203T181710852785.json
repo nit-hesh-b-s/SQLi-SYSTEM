@@ -1,0 +1,14 @@
+{
+  "name": "live_load_recovery",
+  "started_utc": "2026-12-03T18:16:52.313850+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\live_workflows.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\live_workflows.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 18.5381,
+  "stdout": "LIVE-INTEGRATION VERIFIED\nLOAD-1-1 VERIFIED\nLOAD-10-1 VERIFIED\nLOAD-2-2 VERIFIED\nLOAD-10-10 VERIFIED\nLOAD-50-50 VERIFIED\nLOAD-100-100 VERIFIED\nLOAD-SAME-UUID-100 VERIFIED\nRECOVERY-API-RESTART VERIFIED\nRECOVERY-DASHBOARD-RESTART VERIFIED\n{\"name\": \"stop_only_disposable_postgres\", \"exit_code\": 0, \"duration_s\": 0.8677, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\stop_only_disposable_postgres_20261203T181703549222.json\", \"stdout\": \"Flag --time has been deprecated, use --timeout instead\\nsqli-stress-20261203-qa\\n\", \"stderr\": \"\"}\n{\"name\": \"restore_only_disposable_postgres\", \"exit_code\": 0, \"duration_s\": 0.5386, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\restore_only_disposable_postgres_20261203T181706706295.json\", \"stdout\": \"sqli-stress-20261203-qa\\n\", \"stderr\": \"\"}\nRECOVERY-POSTGRES-OUTAGE VERIFIED\nRECOVERY-MODEL-MISSING VERIFIED\nLIVE-FINAL-INTEGRITY VERIFIED\n{\n  \"cases\": 13,\n  \"verified\": 13,\n  \"failed\": 0\n}\n",
+  "stderr": ""
+}

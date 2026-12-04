@@ -1,0 +1,14 @@
+{
+  "name": "stale_runtime_reproducer",
+  "started_utc": "2026-12-03T18:31:55.932320+00:00",
+  "command": ".tools\\stress_qa_20261203\\stale_venv\\Scripts\\python.exe --version",
+  "argv": [
+    ".tools\\stress_qa_20261203\\stale_venv\\Scripts\\python.exe",
+    "--version"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 103,
+  "duration_s": 0.0363,
+  "stdout": "",
+  "stderr": "No Python at '\"C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1117-835-0_26.1117.835.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe'\n"
+}

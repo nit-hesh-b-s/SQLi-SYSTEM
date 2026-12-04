@@ -1,0 +1,20 @@
+{
+  "name": "auth_regression_fixed",
+  "started_utc": "2026-12-03T18:04:16.151832+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q tests/integration/test_auth_safety.py tests/security tests/integration/test_api.py --junitxml=reports/final_stress_testing/auth_after_fix.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/integration/test_auth_safety.py",
+    "tests/security",
+    "tests/integration/test_api.py",
+    "--junitxml=reports/final_stress_testing/auth_after_fix.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 5.4983,
+  "stdout": "......................                                                   [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\auth_after_fix.xml -\n22 passed in 4.15s\n",
+  "stderr": ""
+}

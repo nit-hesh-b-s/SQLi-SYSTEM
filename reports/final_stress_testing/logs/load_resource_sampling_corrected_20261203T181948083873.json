@@ -1,0 +1,15 @@
+{
+  "name": "load_resource_sampling_corrected",
+  "started_utc": "2026-12-03T18:19:43.978340+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\live_workflows.py --load-only",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\live_workflows.py",
+    "--load-only"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 4.1062,
+  "stdout": "LOAD-1-1 VERIFIED\nLOAD-10-1 VERIFIED\nLOAD-2-2 VERIFIED\nLOAD-10-10 VERIFIED\nLOAD-50-50 VERIFIED\nLOAD-100-100 VERIFIED\nLoad tiers rerun with complete Python process-family resource sampling; no additional restart experiments.\n",
+  "stderr": ""
+}

@@ -1,0 +1,23 @@
+{
+  "name": "final_container_states",
+  "started_utc": "2026-12-03T18:27:02.103653+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker ps -a --format \"{{.Names}} {{.Image}} {{.Status}} {{.Ports}}\"",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "ps",
+    "-a",
+    "--format",
+    "{{.Names}} {{.Image}} {{.Status}} {{.Ports}}"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.3241,
+  "stdout": "sqli-continuation-dashboard-1 sqli-dbms:local Up 3 minutes (healthy) 127.0.0.1:8504->8501/tcp\nsqli-continuation-api-1 sqli-dbms:local Up 3 minutes (healthy) 127.0.0.1:8004->8000/tcp\nsqli-stress-20261203-qa postgres:16.6-bookworm Up 9 minutes 127.0.0.1:55436->5432/tcp\nsqli-continuation-test_runner-1 a7703e33e68b Exited (0) 13 days ago \nsqli-continuation-postgres_test-1 postgres:16.6-bookworm Exited (0) 13 days ago \nsqli-continuation-model_registry-1 a7703e33e68b Exited (0) 13 days ago \nsqli-continuation-postgres-1 postgres:16.6-bookworm Up 34 minutes (healthy) 127.0.0.1:55434->5432/tcp\nsqli-continuation-vuln_lab-1 7a4150bb3166 Exited (0) 2 weeks ago \nsqli-continuation-lab_postgres-1 postgres:16.6-bookworm Exited (0) 2 weeks ago \n",
+  "stderr": ""
+}

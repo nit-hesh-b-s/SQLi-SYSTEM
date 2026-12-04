@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-11-20T15:08:58.505397+00:00",
+  "status": "READY_FOR_LOCAL_READ_ONLY_DEMONSTRATION",
+  "original_requirement_fulfillment": "QUALIFIED_PARTIAL",
+  "release_candidate": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+  "api_health": 200,
+  "dashboard_health": 200,
+  "api_checks": 91,
+  "browser_sections": 9,
+  "browser_observations": 12,
+  "verified_existing_evidence_files": 252,
+  "verified_source_files": 20,
+  "source_file_protection_exceptions": [
+    "data/raw/D8/fixtures.csv"
+  ],
+  "tracked_source_unchanged": true,
+  "database_rows_and_sequences_unchanged": true,
+  "trained_model_unchanged": true,
+  "lab_stopped": true,
+  "retraining_performed": false,
+  "source_changes": false,
+  "new_dependencies": false,
+  "pushed_or_published": false,
+  "backups_or_database_dumps_created": false
+}

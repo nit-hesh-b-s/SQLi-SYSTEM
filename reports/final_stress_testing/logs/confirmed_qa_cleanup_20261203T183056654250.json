@@ -1,0 +1,14 @@
+{
+  "name": "confirmed_qa_cleanup",
+  "started_utc": "2026-12-03T18:30:53.340339+00:00",
+  "command": ".venv\\Scripts\\python.exe .tools\\stress_qa_20261203\\cleanup_qa.py",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    ".tools\\stress_qa_20261203\\cleanup_qa.py"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 3.3138,
+  "stdout": "{\"name\": \"verify_qa_container_ownership\", \"exit_code\": 0, \"duration_s\": 0.3063, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\verify_qa_container_ownership_20261203T183054113643.json\", \"stdout\": \"20261203\\n\", \"stderr\": \"\"}\n{\"name\": \"stop_finished_qa_postgres\", \"exit_code\": 0, \"duration_s\": 0.2515, \"evidence\": \"reports\\\\final_stress_testing\\\\logs\\\\stop_finished_qa_postgres_20261203T183054365912.json\", \"stdout\": \"sqli-stress-20261203-qa\\n\", \"stderr\": \"\"}\n{\"qa_services_stopped\": true, \"qa_volume_retained\": \"sqli_stress_20261203_data\", \"data_deleted\": false, \"normal_api_ready\": true, \"normal_dashboard_ready\": true, \"ports_open\": {\"55436\": false, \"8016\": false, \"8017\": false, \"8516\": false, \"8004\": true, \"8504\": true}}\n",
+  "stderr": ""
+}

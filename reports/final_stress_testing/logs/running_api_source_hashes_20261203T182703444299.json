@@ -1,0 +1,24 @@
+{
+  "name": "running_api_source_hashes",
+  "started_utc": "2026-12-03T18:27:03.024500+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker exec sqli-continuation-api-1 python -c \"import pathlib,hashlib,json;print(json.dumps({p:hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest() for p in ['app/main.py', 'app/schemas.py', 'app/auth.py', 'app/detection/scoring.py']}))\"",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "exec",
+    "sqli-continuation-api-1",
+    "python",
+    "-c",
+    "import pathlib,hashlib,json;print(json.dumps({p:hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest() for p in ['app/main.py', 'app/schemas.py', 'app/auth.py', 'app/detection/scoring.py']}))"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.4206,
+  "stdout": "{\"app/main.py\": \"105db52e62cae41adb24c1234cf7e01b9defeca64f58a7ef1377022b95a24f56\", \"app/schemas.py\": \"6568793131bca0ffa95c4515bce4b5c4858b1cfee4b8f66b6e80855d61cd8494\", \"app/auth.py\": \"7119514451dfc8cdaed7c57ea5b583a67826c2bcae2dc21fdca2121488830d7c\", \"app/detection/scoring.py\": \"860469c7d1ad0ca0252ebd05be4d5345b6db696d00ac7fc095be379edaf0ffb1\"}\n",
+  "stderr": ""
+}

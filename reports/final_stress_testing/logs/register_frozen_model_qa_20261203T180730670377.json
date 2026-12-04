@@ -1,0 +1,15 @@
+{
+  "name": "register_frozen_model_qa",
+  "started_utc": "2026-12-03T18:07:29.838484+00:00",
+  "command": ".venv\\Scripts\\python.exe -m ml.register",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "ml.register"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.8318,
+  "stdout": "Verified local model, data sources and available evaluation metrics registered; no retraining\n",
+  "stderr": ""
+}

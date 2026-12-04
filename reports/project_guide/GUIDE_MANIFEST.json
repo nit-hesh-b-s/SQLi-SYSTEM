@@ -1,0 +1,100 @@
+{
+  "prepared_date_ist": "2026-12-04",
+  "purpose": "Explain the existing implementation, actual test inputs and recorded results",
+  "pages": 31,
+  "tables": 30,
+  "figures": 4,
+  "catalog_checks": 626,
+  "actual_pytest_cases_per_platform": 116,
+  "new_application_tests_executed_for_this_guide": false,
+  "database_access_during_guide_creation": false,
+  "rendering": "Installed Microsoft Word PDF export; bundled PDFium page rendering; all 31 pages visually inspected",
+  "validation": {
+    "docx_package_readable": true,
+    "pdf_pages": 31,
+    "all_cached_page_references_updated": [
+      {
+        "bookmark": "guide_3",
+        "page": "3"
+      },
+      {
+        "bookmark": "guide_5",
+        "page": "5"
+      },
+      {
+        "bookmark": "guide_9",
+        "page": "9"
+      },
+      {
+        "bookmark": "guide_11",
+        "page": "11"
+      },
+      {
+        "bookmark": "guide_14",
+        "page": "14"
+      },
+      {
+        "bookmark": "guide_17",
+        "page": "17"
+      },
+      {
+        "bookmark": "guide_20",
+        "page": "20"
+      },
+      {
+        "bookmark": "guide_25",
+        "page": "25"
+      },
+      {
+        "bookmark": "guide_27",
+        "page": "27"
+      },
+      {
+        "bookmark": "guide_29",
+        "page": "29"
+      },
+      {
+        "bookmark": "guide_31",
+        "page": "31"
+      }
+    ],
+    "catalog_equals_all_626_source_records": true,
+    "junit_116_passed_each_verified": true,
+    "out_of_page_text_characters": 0,
+    "configured_secret_values_detected": 0,
+    "frozen_artifact_and_repaired_source_hashes_still_match": true
+  },
+  "sources": {
+    "reports\\final_stress_testing\\COUNTS.json": "cd1c9826ebca6ae3858e20967ca330bb5245b5117e30ab71112b78e96eb9a200",
+    "reports\\final_stress_testing\\ALL_CASES.json": "4f92e663b14d57b3f9b0d0535866e1dd4867b33de84efa6682d01737ed1c009a",
+    "reports\\final_stress_testing\\recomputed_metrics.json": "e05153e825c407d33b7e1e4dba7b23036c6c9c751b19e85bd97d5707d7b53db9",
+    "reports\\final_stress_testing\\load_results.json": "372204655c66788d2232c531bf4af3a26ab0530d934bcbd61ec456080fa18027",
+    "reports\\final_stress_testing\\benchmark\\benchmark_results.json": "a936af43bfcc0de4a98a1ff81f2705c6d0dd4d3d550e8fd7cc747781ad3563bf",
+    "reports\\final_stress_testing\\PRESERVATION_AND_STATUS.json": "4475a2bf2a4c1987427a66dadc2b049131d5614d279c30ccd3cc2a83b43a6119",
+    "reports\\final_stress_testing\\final_regression.xml": "1c5282874d469cb34617917aba50a1f17f4c57a4ca3ec6e5b5854d04cea2879e",
+    "reports\\final_stress_testing\\docker_regression.xml": "2e73a279e96450e05c1d69d324aeba7118fb4d7f77f83c9f1b5e5e816f0e8fab"
+  },
+  "outputs": [
+    {
+      "file": "reports\\project_guide\\SQLi_Project_Working_and_Test_Guide.docx",
+      "bytes": 518477,
+      "sha256": "f0621d057f829aa0c149c9c89abd9daf56212128129209b67fe455b63b4494cf"
+    },
+    {
+      "file": "reports\\project_guide\\SQLi_Project_Working_and_Test_Guide.pdf",
+      "bytes": 880277,
+      "sha256": "12e7ab801e874927924bea2ce4f2aa932bac435c2e2a8543e21186de2f7b0fb3"
+    },
+    {
+      "file": "reports\\project_guide\\SQLi_Project_Working_and_Test_Guide_All_626_Checks.csv",
+      "bytes": 699741,
+      "sha256": "eeb13dff465dc6e8e5321550f826e37a8792bfc548af8ff28063347cce4a61ee"
+    }
+  ],
+  "disclosures": [
+    "Archived interface screenshots are dated 20 November 2026.",
+    "Synthetic, acquired-source and mocked results are identified separately.",
+    "No raw dataset, trained model binary or secret environment file is embedded.",
+    "No application/database/model change, commit, push or publication was performed."
+  ]
+}

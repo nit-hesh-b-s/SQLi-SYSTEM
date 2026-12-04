@@ -1,0 +1,5 @@
+outs:
+- md5: 5210be636ea93f1b1e02aaf4db0d4af3
+  size: 10743442
+  hash: md5
+  path: data/artifacts/raw_sources.zip

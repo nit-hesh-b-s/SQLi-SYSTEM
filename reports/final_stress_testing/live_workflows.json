@@ -1,0 +1,309 @@
+[
+  {
+    "id": "LIVE-INTEGRATION",
+    "area": "Investigation assistant",
+    "input": {
+      "synthetic_event": "tautology fixture"
+    },
+    "expected": "Linked request/detection/alert/incident and real citations",
+    "actual": {
+      "request_id": "6aefbe80-1dc0-4db4-9348-59e1c549f0cf",
+      "alert_id": 296,
+      "incident_id": 329,
+      "citations": 1
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 102.46189997997135,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-1-1",
+    "area": "Performance",
+    "input": {
+      "n": 1,
+      "concurrency": 1,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 1,
+      "concurrency": 1,
+      "successes": 1,
+      "unexpected_errors": 0,
+      "elapsed_s": 0.04897170001640916,
+      "throughput_requests_s": 20.419956825369052,
+      "p50_ms": 48.20429999381304,
+      "p95_ms": 48.20429999381304,
+      "p99_ms": null,
+      "peak_api_rss_bytes": null,
+      "peak_api_process_cpu_percent": null,
+      "resource_samples": 0,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 232.33000002801418,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-10-1",
+    "area": "Performance",
+    "input": {
+      "n": 10,
+      "concurrency": 1,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 10,
+      "concurrency": 1,
+      "successes": 10,
+      "unexpected_errors": 0,
+      "elapsed_s": 0.27681849990040064,
+      "throughput_requests_s": 36.12475323577724,
+      "p50_ms": 28.70879997499287,
+      "p95_ms": 33.441725047305226,
+      "p99_ms": null,
+      "peak_api_rss_bytes": 229052416,
+      "peak_api_process_cpu_percent": 75.6,
+      "resource_samples": 4,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 343.5229000169784,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-2-2",
+    "area": "Performance",
+    "input": {
+      "n": 2,
+      "concurrency": 2,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 2,
+      "concurrency": 2,
+      "successes": 2,
+      "unexpected_errors": 0,
+      "elapsed_s": 0.04806719999760389,
+      "throughput_requests_s": 41.60841488790065,
+      "p50_ms": 38.262550020590425,
+      "p95_ms": 46.579495014157146,
+      "p99_ms": null,
+      "peak_api_rss_bytes": null,
+      "peak_api_process_cpu_percent": null,
+      "resource_samples": 0,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 93.7258000485599,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-10-10",
+    "area": "Performance",
+    "input": {
+      "n": 10,
+      "concurrency": 10,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 10,
+      "concurrency": 10,
+      "successes": 10,
+      "unexpected_errors": 0,
+      "elapsed_s": 0.13890900008846074,
+      "throughput_requests_s": 71.98957586356354,
+      "p50_ms": 131.5504499943927,
+      "p95_ms": 134.52472500503063,
+      "p99_ms": null,
+      "peak_api_rss_bytes": 236089344,
+      "peak_api_process_cpu_percent": 148.8,
+      "resource_samples": 2,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 187.6449000556022,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-50-50",
+    "area": "Performance",
+    "input": {
+      "n": 50,
+      "concurrency": 50,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 50,
+      "concurrency": 50,
+      "successes": 50,
+      "unexpected_errors": 0,
+      "elapsed_s": 0.691881199949421,
+      "throughput_requests_s": 72.26674175227652,
+      "p50_ms": 381.9177499972284,
+      "p95_ms": 582.3459200153593,
+      "p99_ms": null,
+      "peak_api_rss_bytes": 237498368,
+      "peak_api_process_cpu_percent": 201.6,
+      "resource_samples": 9,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 759.9614999489859,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-100-100",
+    "area": "Performance",
+    "input": {
+      "n": 100,
+      "concurrency": 100,
+      "max_payload_length": 4096
+    },
+    "expected": "All requests succeed and persist uniquely; measured latency, no invented SLO",
+    "actual": {
+      "n": 100,
+      "concurrency": 100,
+      "successes": 100,
+      "unexpected_errors": 0,
+      "elapsed_s": 1.3795272000133991,
+      "throughput_requests_s": 72.48860334107853,
+      "p50_ms": 717.8729500737973,
+      "p95_ms": 1062.9882700333837,
+      "p99_ms": 1083.370699014049,
+      "peak_api_rss_bytes": 251330560,
+      "peak_api_process_cpu_percent": 277.2,
+      "resource_samples": 19,
+      "data_kind": "SYNTHETIC"
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 1450.464199995622,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LOAD-SAME-UUID-100",
+    "area": "PostgreSQL",
+    "input": {
+      "requests": 100,
+      "concurrency": 100
+    },
+    "expected": "One write and 99 idempotent replays",
+    "actual": {
+      "requests": 100,
+      "persisted_detections": 1,
+      "original_writes": 1,
+      "replays": 99
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 973.5878999345005,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "RECOVERY-API-RESTART",
+    "area": "Recovery",
+    "input": {
+      "owned_loopback_port": 8016
+    },
+    "expected": "Actual listener stops; new worker PID serves healthy app; request IDs unchanged",
+    "actual": {
+      "listener_pids_before": [
+        23528
+      ],
+      "listener_pids_after": [
+        12440
+      ],
+      "port_confirmed_closed_between_processes": true,
+      "health": 200,
+      "request_ids_preserved": 1084
+    },
+    "status": "VERIFIED",
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/process_restart_proof.json"
+  },
+  {
+    "id": "RECOVERY-DASHBOARD-RESTART",
+    "area": "Recovery",
+    "input": {
+      "owned_loopback_port": 8516
+    },
+    "expected": "Actual listener stops; new worker PID serves healthy app; request IDs unchanged",
+    "actual": {
+      "listener_pids_before": [
+        12500
+      ],
+      "listener_pids_after": [
+        23128
+      ],
+      "port_confirmed_closed_between_processes": true,
+      "health": 200,
+      "request_ids_preserved": 1084
+    },
+    "status": "VERIFIED",
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/process_restart_proof.json"
+  },
+  {
+    "id": "RECOVERY-POSTGRES-OUTAGE",
+    "area": "Recovery",
+    "input": {
+      "container": "QA only"
+    },
+    "expected": "Generic 503, no partial write, recovered IDs",
+    "actual": {
+      "health_while_down": 503,
+      "submission_while_down": 503,
+      "recovered_health": 200,
+      "partial_request_rows": 0,
+      "persisted_count_unchanged": true
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 4700.451899901964,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "RECOVERY-MODEL-MISSING",
+    "area": "Recovery",
+    "input": {
+      "missing_path": "QA-only absent model"
+    },
+    "expected": "Rules fallback persists evidence and executes bound query",
+    "actual": {
+      "status": 200,
+      "mode": "rules",
+      "protected_rows": 1,
+      "trusted_artifact_untouched": true
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 3355.0131999654695,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  },
+  {
+    "id": "LIVE-FINAL-INTEGRITY",
+    "area": "PostgreSQL",
+    "input": {},
+    "expected": "Zero missing detections, two protected fixtures",
+    "actual": {
+      "missing_detection": 0,
+      "catalog_rows": 2,
+      "connections": 2
+    },
+    "status": "VERIFIED",
+    "elapsed_ms": 65.27230003848672,
+    "run_mode": "synthetic",
+    "evidence": "reports/final_stress_testing/live_workflows.json"
+  }
+]

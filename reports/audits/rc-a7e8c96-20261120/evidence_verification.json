@@ -1,0 +1,192 @@
+{
+  "bundle_files": 252,
+  "mismatches": [],
+  "evidence_not_in_manifest": [],
+  "historical_test_runs": {
+    "continuation_native_final.xml": {
+      "tests": 74,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "continuation_clean.xml": {
+      "tests": 74,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "linux_container": {
+      "exit_code": 0,
+      "observed_summary": [
+        "test_runner-1    | 74 passed in 5.04s"
+      ]
+    }
+  },
+  "artifact_sha256": "44d10750a5919a3c4dfe0868fa80a56c6bd05dfc0ce4872d5112598f99e7175f",
+  "model_version": "char-logreg-bb6ae2a2a6-504c09f31b",
+  "source_training_git": "132b3394084ff59e81de8b8701afb06de51b25b8",
+  "training_git_dirty": true,
+  "data_hash": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+  "raw_files": [
+    {
+      "source": "D1",
+      "path": "data/raw/D1/Modified_SQL_Dataset.csv",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D2",
+      "path": "data/raw/D2/sqli.csv",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D2",
+      "path": "data/raw/D2/sqliv2.csv",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D2",
+      "path": "data/raw/D2/SQLiV3.csv",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/sqli.csv",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/sqliv2.csv",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/SQLiV3.csv",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/SQLiV3.json",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/SQLiV3_clean.json",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/SQLiV4.json",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D3",
+      "path": "data/raw/D3/SQLiV5.json",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D4",
+      "path": "data/raw/D4/normalTrafficTraining.txt",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D4",
+      "path": "data/raw/D4/normalTrafficTest.txt",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D4",
+      "path": "data/raw/D4/anomalousTrafficTest.txt",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D4",
+      "path": "data/raw/D4/README.md",
+      "status": "ACQUIRED",
+      "licence": "UNKNOWN",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D6",
+      "path": "data/raw/D6/SQLI_Dataset.csv",
+      "status": "ACQUIRED",
+      "licence": "CC BY 4.0",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D7",
+      "path": "data/raw/D7/SQL Injection/README.md",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D7",
+      "path": "data/raw/D7/SQL Injection/PostgreSQL Injection.md",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D7",
+      "path": "data/raw/D7/LICENSE",
+      "status": "ACQUIRED",
+      "licence": "MIT",
+      "sha256_matches": true,
+      "write_bit": false
+    },
+    {
+      "source": "D8",
+      "path": "data/raw/D8/fixtures.csv",
+      "status": "SYNTHETIC",
+      "licence": "Project synthetic fixtures",
+      "sha256_matches": true,
+      "write_bit": true
+    }
+  ]
+}

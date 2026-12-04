@@ -1,0 +1,77 @@
+{
+  "scope": "D4_heldout",
+  "sources": [
+    "D4"
+  ],
+  "run_id": 9,
+  "data_kind": "real",
+  "n": 26618,
+  "positive": 63,
+  "negative": 26555,
+  "latency": {
+    "p50_ms": 0.6397999968612567,
+    "p95_ms": 1.0647999901266303,
+    "sample_count": 26618,
+    "environment": "Windows-11-10.0.26200-SP0",
+    "measurement": "SQL rules plus per-sample model prediction; no DB/network"
+  },
+  "baselines": {
+    "rules": {
+      "accuracy": 0.997633180554512,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "fnr": 1.0,
+      "roc_auc": 0.5,
+      "tn": 26555,
+      "fp": 0,
+      "fn": 63,
+      "tp": 0,
+      "per_category_recall": {
+        "benign": null,
+        "sqli_evidence": 0.0
+      },
+      "fp_saved_count": 0,
+      "fn_saved_count": 20
+    },
+    "ml": {
+      "accuracy": 0.9975956119918852,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 3.765769158350593e-05,
+      "fnr": 1.0,
+      "roc_auc": 0.7665551879447567,
+      "tn": 26554,
+      "fp": 1,
+      "fn": 63,
+      "tp": 0,
+      "per_category_recall": {
+        "benign": null,
+        "sqli_evidence": 0.0
+      },
+      "fp_saved_count": 1,
+      "fn_saved_count": 20
+    },
+    "combined": {
+      "accuracy": 0.9785859193027274,
+      "precision": 0.027932960893854747,
+      "recall": 0.23809523809523808,
+      "f1": 0.05,
+      "fpr": 0.019657315006590095,
+      "fnr": 0.7619047619047619,
+      "roc_auc": 0.7665551879447567,
+      "tn": 26033,
+      "fp": 522,
+      "fn": 48,
+      "tp": 15,
+      "per_category_recall": {
+        "benign": null,
+        "sqli_evidence": 0.23809523809523808
+      },
+      "fp_saved_count": 20,
+      "fn_saved_count": 20
+    }
+  }
+}

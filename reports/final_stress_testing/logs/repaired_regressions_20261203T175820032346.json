@@ -1,0 +1,21 @@
+{
+  "name": "repaired_regressions",
+  "started_utc": "2026-12-03T17:58:14.425974+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q tests/integration/test_validation_safety.py tests/unit/test_model_output_safety.py tests/integration/test_api.py tests/unit/test_detector_modes.py --junitxml=reports/final_stress_testing/repaired_component_tests.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/integration/test_validation_safety.py",
+    "tests/unit/test_model_output_safety.py",
+    "tests/integration/test_api.py",
+    "tests/unit/test_detector_modes.py",
+    "--junitxml=reports/final_stress_testing/repaired_component_tests.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 5.6066,
+  "stdout": ".............................                                            [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\repaired_component_tests.xml -\n29 passed in 4.25s\n",
+  "stderr": ""
+}

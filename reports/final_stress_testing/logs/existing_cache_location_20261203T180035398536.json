@@ -1,0 +1,17 @@
+{
+  "name": "existing_cache_location",
+  "started_utc": "2026-12-03T18:00:34.387217+00:00",
+  "command": "\"C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe\" -m dvc cache dir",
+  "argv": [
+    "C:\\Users\\nithe\\DBMS CYBER\\.venv\\Scripts\\python.exe",
+    "-m",
+    "dvc",
+    "cache",
+    "dir"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 1.0109,
+  "stdout": "C:\\Users\\nithe\\DBMS CYBER\\.dvc\\cache\n",
+  "stderr": ""
+}

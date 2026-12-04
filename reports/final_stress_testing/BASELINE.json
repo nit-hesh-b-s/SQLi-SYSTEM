@@ -1,0 +1,45 @@
+{
+  "commit": "a7e8c969168686e6b30fb857cf22c2959badd9d0",
+  "branch": "master",
+  "working_tree": "?? reports/academic_submission/\n?? reports/audits/\n?? reports/documents/\n?? reports/final_stress_testing/\n",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "dependencies": {
+    "fastapi": "0.115.6",
+    "uvicorn": "0.34.0",
+    "SQLAlchemy": "2.0.36",
+    "psycopg": "3.2.3",
+    "scikit-learn": "1.6.0",
+    "pandas": "2.2.3",
+    "numpy": "2.2.1",
+    "pytest": "8.3.4",
+    "httpx": "0.28.1",
+    "streamlit": "1.41.1",
+    "dvc": "3.59.0",
+    "ruff": "0.8.4",
+    "joblib": "1.4.2"
+  },
+  "hashes": {
+    "models/pipeline.joblib": "44d10750a5919a3c4dfe0868fa80a56c6bd05dfc0ce4872d5112598f99e7175f",
+    "models/metadata.json": "f60d124479f0722b19b6da242ebb1b503712b3331eb21fe6cde5a5a94c2b1c7d",
+    "config/model_trust.json": "fac6da2e58530312e7174fd4e50356b7cf56f4ccde1d6b36476d752c87a9eb3a",
+    "config/thresholds.json": "f60d124479f0722b19b6da242ebb1b503712b3331eb21fe6cde5a5a94c2b1c7d",
+    "config/detection.yaml": "062c85703cbe134b6d9cbfa260ce06500eda17bab4221929bb2f90eb0a0f9eac",
+    "data/manifest.csv": "4fde2ed7b170febefe1d8bed6f7ff5930a26dab7c8141c1c6fc4ca7b9fcbf6ff",
+    "data/processed/samples.parquet": "bb6ae2a2a67cdf864c4572b9310520b61a766d0637e13ae76113a2fe5e54a1f2",
+    "dvc.yaml": "7e54630a812c69a3ac32a0d6f673a06195e8b089adfc9bd24363349258bd718a",
+    "dvc.lock": "65f61b99b8a3c2cab520be59582a6713aeb3770b01cbfccca97583b082eede1b",
+    "raw_sources.dvc": "67a240d5249587f5d03ca33a85a3bfda7343c9dd354dc53704276b39086e6284"
+  },
+  "ports": {
+    "55432": false,
+    "55434": false,
+    "55436": false,
+    "8000": true,
+    "8004": false,
+    "8501": true,
+    "8504": false,
+    "8016": false,
+    "8516": false
+  },
+  "note": "Historical test and phase statuses are not treated as current test outcomes."
+}

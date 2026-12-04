@@ -1,0 +1,16 @@
+{
+  "generated_utc": "2026-12-03T18:37:46.616717+00:00",
+  "command": ".venv/Scripts/python.exe .tools/stress_qa_20261203/verify_delivery.py",
+  "completed_checks_exit_code": 0,
+  "distinct_ledger_ids": 626,
+  "final_failed": 0,
+  "required_reports_verified": 11,
+  "prior_manifest_hashes_verified": 145,
+  "new_evidence_text_files_secret_scanned": 147,
+  "actual_credentials_found": 0,
+  "frozen_artifact_hashes_unchanged": true,
+  "health": {
+    "http://127.0.0.1:8004/health": 200,
+    "http://127.0.0.1:8504/_stcore/health": 200
+  }
+}

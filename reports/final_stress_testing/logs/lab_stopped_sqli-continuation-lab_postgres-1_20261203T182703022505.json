@@ -1,0 +1,23 @@
+{
+  "name": "lab_stopped_sqli-continuation-lab_postgres-1",
+  "started_utc": "2026-12-03T18:27:02.694724+00:00",
+  "command": "wsl.exe -d Ubuntu -u root -- docker inspect --format {{.State.Running}} sqli-continuation-lab_postgres-1",
+  "argv": [
+    "wsl.exe",
+    "-d",
+    "Ubuntu",
+    "-u",
+    "root",
+    "--",
+    "docker",
+    "inspect",
+    "--format",
+    "{{.State.Running}}",
+    "sqli-continuation-lab_postgres-1"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.3279,
+  "stdout": "false\n",
+  "stderr": ""
+}

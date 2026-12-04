@@ -1,0 +1,134 @@
+name: sqli-dbms
+services:
+  postgres:
+    restart: unless-stopped
+    image: postgres:16.6-bookworm
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-sqli}
+      POSTGRES_USER: ${POSTGRES_USER:-migration_login}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run scripts/bootstrap.py first}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?required}
+      ANALYST_DB_PASSWORD: ${ANALYST_DB_PASSWORD:?required}
+      ADMIN_API_DB_PASSWORD: ${ADMIN_API_DB_PASSWORD:?required}
+      INVESTIGATOR_DB_PASSWORD: ${INVESTIGATOR_DB_PASSWORD:?required}
+    ports: ["127.0.0.1:${POSTGRES_PORT:-55432}:5432"]
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/init.sh:/docker-entrypoint-initdb.d/01-init.sh:ro
+      - ./db:/schema:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  api:
+    image: sqli-dbms:local
+    restart: unless-stopped
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://app_login:${APP_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-sqli}
+      ANALYST_DATABASE_URL: postgresql+psycopg://analyst_alice:${ANALYST_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-sqli}
+      ADMIN_DATABASE_URL: postgresql+psycopg://admin_service:${ADMIN_API_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-sqli}
+      INVESTIGATOR_DATABASE_URL: postgresql+psycopg://investigator_alice:${INVESTIGATOR_DB_PASSWORD}@postgres:5432/${POSTGRES_DB:-sqli}
+      API_TOKEN: ${API_TOKEN:?required}
+      ANALYST_TOKEN: ${ANALYST_TOKEN:?required}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?required}
+      IP_HASH_KEY: ${IP_HASH_KEY:?required}
+      MODEL_SHA256: ${MODEL_SHA256:-}
+      RUN_MODE: ${RUN_MODE:-synthetic}
+    volumes: ["./models:/project/models:ro"]
+    ports: ["127.0.0.1:${API_PORT:-8000}:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      model_registry: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  dashboard:
+    image: sqli-dbms:local
+    restart: unless-stopped
+    build: .
+    command: ["streamlit", "run", "dashboard/app.py", "--server.address=0.0.0.0", "--server.port=8501", "--browser.gatherUsageStats=false"]
+    environment:
+      API_BASE: http://api:8000
+    ports: ["127.0.0.1:${DASHBOARD_PORT:-8501}:8501"]
+    depends_on:
+      api: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  model_registry:
+    image: sqli-dbms:local
+    build: .
+    command: ["python", "-m", "scripts.initialize_ml"]
+    environment:
+      MIGRATION_DATABASE_URL: postgresql://${POSTGRES_USER:-migration_login}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-sqli}
+    volumes:
+      - ./models:/project/models:ro
+      - ./data/processed:/project/data/processed:ro
+      - ./data/manifest.csv:/project/data/manifest.csv:ro
+    depends_on:
+      postgres: {condition: service_healthy}
+  lab_postgres:
+    image: postgres:16.6-bookworm
+    profiles: [lab]
+    environment:
+      POSTGRES_DB: lab
+      POSTGRES_USER: lab_owner
+      POSTGRES_PASSWORD: ${LAB_DB_PASSWORD:-disabled}
+    volumes:
+      - ./vuln_lab/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+      - ./vuln_lab/init.sh:/docker-entrypoint-initdb.d/02-password.sh:ro
+    networks: [lab_internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U lab_owner -d lab"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  postgres_test:
+    image: postgres:16.6-bookworm
+    profiles: [test]
+    environment:
+      POSTGRES_DB: sqli_test_compose
+      POSTGRES_USER: migration_login
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+    tmpfs: [/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U migration_login -d sqli_test_compose"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  test_runner:
+    image: sqli-dbms:local
+    build: .
+    profiles: [test]
+    command: ["sh", "-c", "python scripts/bootstrap.py && python -m scripts.ci_environment && pytest -q"]
+    environment:
+      MIGRATION_DATABASE_URL: postgresql://migration_login:${POSTGRES_PASSWORD}@postgres_test:5432/sqli_test_compose
+    depends_on:
+      postgres_test: {condition: service_healthy}
+  vuln_lab:
+    image: sqli-dbms:local
+    build: .
+    profiles: [lab]
+    command: ["uvicorn", "vuln_lab.main:app", "--host", "0.0.0.0", "--port", "8001"]
+    environment:
+      ENABLE_VULNERABLE_LAB: ${ENABLE_VULNERABLE_LAB:-0}
+      LAB_DATABASE_URL: postgresql+psycopg://lab_reader:${LAB_DB_PASSWORD:-disabled}@lab_postgres:5432/lab
+    ports: ["127.0.0.1:8001:8001"]
+    networks: [lab_internal]
+    depends_on:
+      lab_postgres: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/openapi.json')"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+networks:
+  lab_internal: {internal: true}
+volumes:
+  postgres_data:

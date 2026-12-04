@@ -1,0 +1,18 @@
+{
+  "name": "preserve_prior_docker_tag",
+  "started_utc": "2026-12-03T18:23:32.815944+00:00",
+  "command": ".venv\\Scripts\\python.exe -m scripts.docker tag sqli-dbms:local sqli-dbms:pre-stress-20261203",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.docker",
+    "tag",
+    "sqli-dbms:local",
+    "sqli-dbms:pre-stress-20261203"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 0.4181,
+  "stdout": "",
+  "stderr": ""
+}

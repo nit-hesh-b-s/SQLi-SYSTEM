@@ -1,0 +1,19 @@
+{
+  "name": "additional_db_provider_tests_fixed",
+  "started_utc": "2026-12-03T18:19:41.602522+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q tests/db/test_stress_constraints.py tests/unit/test_acquisition_failures.py --junitxml=reports/final_stress_testing/additional_db_provider_tests_fixed.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/db/test_stress_constraints.py",
+    "tests/unit/test_acquisition_failures.py",
+    "--junitxml=reports/final_stress_testing/additional_db_provider_tests_fixed.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 2.1709,
+  "stdout": ".........................                                                [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\additional_db_provider_tests_fixed.xml -\n25 passed in 1.04s\n",
+  "stderr": ""
+}

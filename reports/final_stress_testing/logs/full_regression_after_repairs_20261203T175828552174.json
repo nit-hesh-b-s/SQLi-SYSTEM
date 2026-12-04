@@ -1,0 +1,17 @@
+{
+  "name": "full_regression_after_repairs",
+  "started_utc": "2026-12-03T17:58:20.174848+00:00",
+  "command": ".venv\\Scripts\\python.exe -m pytest -q --junitxml=reports/final_stress_testing/regression_after_repairs.xml",
+  "argv": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--junitxml=reports/final_stress_testing/regression_after_repairs.xml"
+  ],
+  "cwd": "C:\\Users\\nithe\\DBMS CYBER",
+  "exit_code": 0,
+  "duration_s": 8.3764,
+  "stdout": "........................................................................ [ 81%]\n................                                                         [100%]\n- generated xml file: C:\\Users\\nithe\\DBMS CYBER\\reports\\final_stress_testing\\regression_after_repairs.xml -\n88 passed in 6.94s\n",
+  "stderr": ""
+}

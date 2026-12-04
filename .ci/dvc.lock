@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  synthetic_smoke:
+    cmd: python -m scripts.generate_traffic
+    deps:
+    - path: scripts/generate_traffic.py
+      hash: md5
+      md5: 9f708d81552fed27da9f073ca4d5e9e6
+      size: 804
+    - path: scripts/prevention.py
+      hash: md5
+      md5: 94cb8e48c135b6af325935852b560a7e
+      size: 5960
+    outs:
+    - path: data/raw/D8/fixtures.csv
+      hash: md5
+      md5: c17bfe359c209a04d200ff5d1345bbec
+      size: 518

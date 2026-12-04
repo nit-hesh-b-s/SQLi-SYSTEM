@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "A1.1",
+    "requirement": "SQLi is the single primary threat; no external attack targets",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app; db; dashboard; docs/dbms_mapping.md",
+    "evidence": "api_checks.json; database_catalog_and_runtime.json; existing regression and browser evidence",
+    "qualification": ""
+  },
+  {
+    "id": "A1.2",
+    "requirement": "Protected execution remains parameterized independently of classification",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app; db; dashboard; docs/dbms_mapping.md",
+    "evidence": "api_checks.json; database_catalog_and_runtime.json; existing regression and browser evidence",
+    "qualification": ""
+  },
+  {
+    "id": "A1.3",
+    "requirement": "Linked request/detection/alert/incident audit evidence and correlation",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app; db; dashboard; docs/dbms_mapping.md",
+    "evidence": "api_checks.json; database_catalog_and_runtime.json; existing regression and browser evidence",
+    "qualification": ""
+  },
+  {
+    "id": "A1.4",
+    "requirement": "Relational design, constraints, SQL analytics and transactions are the academic core",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app; db; dashboard; docs/dbms_mapping.md",
+    "evidence": "api_checks.json; database_catalog_and_runtime.json; existing regression and browser evidence",
+    "qualification": ""
+  },
+  {
+    "id": "A1.5",
+    "requirement": "Streamlit frontend and evidence-grounded investigator",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app; db; dashboard; docs/dbms_mapping.md",
+    "evidence": "api_checks.json; database_catalog_and_runtime.json; existing regression and browser evidence",
+    "qualification": ""
+  },
+  {
+    "id": "A1.6",
+    "requirement": "Report measured precision/recall/F1/FPR/FNR/latency and prevention outcomes",
+    "status": "QUALIFIED",
+    "implementation": "reports/metrics; reports/prevention_results.csv",
+    "evidence": "Existing frozen metrics and verified hashes",
+    "qualification": "Real scopes have label/independence limitations; synthetic coverage is separately identified."
+  },
+  {
+    "id": "A2",
+    "requirement": "Fixed PostgreSQL 16/Python/FastAPI/SQLAlchemy/psycopg/sklearn/Streamlit/Docker/DVC/CI stack",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; Dockerfile; docker-compose.yml",
+    "evidence": "Dependency check, live catalog and runtime hashes",
+    "qualification": "Ordered SQL is explicitly permitted by A7; Alembic is installed but not the migration engine. No type checker is configured."
+  },
+  {
+    "id": "A3",
+    "requirement": "Reproduce earlier claims instead of accepting unverified prior tool output",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "reports/evidence/phase_0; phase_11",
+    "evidence": "252 existing evidence mirrors and historical XML verified",
+    "qualification": "74-test historical runs are not new tests executed in this audit."
+  },
+  {
+    "id": "A4.1",
+    "requirement": "Phase-by-phase gates, exact output, retained failures, commits/tags and checklist checkpoints",
+    "status": "PARTIAL PROCEDURAL",
+    "implementation": "PLAN.md; reports/qa_progress.md; Git tags",
+    "evidence": "release_baseline.json; original evidence_index.md",
+    "qualification": "Continuation used combined commits and later grouped phase tags, rather than one required commit at each phase boundary. PLAN checkpoint cells refer generically to commits instead of recording an exact SHA for each current gate."
+  },
+  {
+    "id": "A4.2",
+    "requirement": "Never give overall PASS while mandatory original requirements remain unresolved",
+    "status": "PARTIAL CLAIM",
+    "implementation": "reports/release_state.json; final_summary.md",
+    "evidence": "This original-requirement audit",
+    "qualification": "The previous all-phase PASS labels describe narrowed local gates. They do not establish full literal compliance with the remaining review/threshold/protocol requirements."
+  },
+  {
+    "id": "A4.3",
+    "requirement": "Preserve source, data and credentials; no unauthorized installations/publication/destructive reset",
+    "status": "VERIFIED FOR THIS AUDIT",
+    "implementation": "Read-only audit instrumentation in ignored .tools",
+    "evidence": "release_baseline.json; source_and_database_integrity.json",
+    "qualification": "No implementation changed, no training/data loading/migration/test writes, no rebuild/pull/push, and no lab start."
+  },
+  {
+    "id": "A4.4",
+    "requirement": "Idempotent commands, Windows equivalents, bounded readiness, reproducibility and honest blockers",
+    "status": "QUALIFIED",
+    "implementation": "scripts; Makefile; PLAN.md",
+    "evidence": "Existing cold-start/recovery/clean logs; current API audit",
+    "qualification": "Native helper scripts assume the owned local PostgreSQL cluster. Startup via compose up can rerun an owner initializer; frozen-RC operations use existing containers instead."
+  },
+  {
+    "id": "A5.1",
+    "requirement": "Inventory Git/tree/dependencies/artifacts and variable presence without values",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "AGENTS.md; reports/evidence/phase_0",
+    "evidence": "Existing baseline logs, Git identity and local hash audit",
+    "qualification": "Baseline 62 reproduced in continuation; current audit does not rerun write-capable tests."
+  },
+  {
+    "id": "A5.2",
+    "requirement": "Record OS/Python/PostgreSQL/Docker/Compose/Git versions",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "AGENTS.md; reports/evidence/phase_0",
+    "evidence": "Existing baseline logs, Git identity and local hash audit",
+    "qualification": "Baseline 62 reproduced in continuation; current audit does not rerun write-capable tests."
+  },
+  {
+    "id": "A5.3",
+    "requirement": "Distinguish authentic sources from synthetic files",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "AGENTS.md; reports/evidence/phase_0",
+    "evidence": "Existing baseline logs, Git identity and local hash audit",
+    "qualification": "Baseline 62 reproduced in continuation; current audit does not rerun write-capable tests."
+  },
+  {
+    "id": "A5.4",
+    "requirement": "Run inherited baseline unchanged and retain exact output",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "AGENTS.md; reports/evidence/phase_0",
+    "evidence": "Existing baseline logs, Git identity and local hash audit",
+    "qualification": "Baseline 62 reproduced in continuation; current audit does not rerun write-capable tests."
+  },
+  {
+    "id": "A5.5",
+    "requirement": "Bootstrap Part-B structure/instructions",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "AGENTS.md; reports/evidence/phase_0",
+    "evidence": "Existing baseline logs, Git identity and local hash audit",
+    "qualification": "Baseline 62 reproduced in continuation; current audit does not rerun write-capable tests."
+  },
+  {
+    "id": "A6.1",
+    "requirement": "Project-local venv, compatible locked dependencies and placeholder-only .env.example",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; .gitignore; Makefile; scripts/tasks.ps1; docker-compose.yml",
+    "evidence": "Dependency/secret checks, prior cold-start/Linux logs, live service health",
+    "qualification": "The current audit preserves existing containers and storage; it does not provision a fresh environment."
+  },
+  {
+    "id": "A6.2",
+    "requirement": "Ignore secret/raw/processed/model/cache content in Git",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; .gitignore; Makefile; scripts/tasks.ps1; docker-compose.yml",
+    "evidence": "Dependency/secret checks, prior cold-start/Linux logs, live service health",
+    "qualification": "The current audit preserves existing containers and storage; it does not provision a fresh environment."
+  },
+  {
+    "id": "A6.3",
+    "requirement": "Normal postgres/API/dashboard and profile-gated lab with health checks",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; .gitignore; Makefile; scripts/tasks.ps1; docker-compose.yml",
+    "evidence": "Dependency/secret checks, prior cold-start/Linux logs, live service health",
+    "qualification": "The current audit preserves existing containers and storage; it does not provision a fresh environment."
+  },
+  {
+    "id": "A6.4",
+    "requirement": "Required Make targets and PowerShell equivalents",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; .gitignore; Makefile; scripts/tasks.ps1; docker-compose.yml",
+    "evidence": "Dependency/secret checks, prior cold-start/Linux logs, live service health",
+    "qualification": "The current audit preserves existing containers and storage; it does not provision a fresh environment."
+  },
+  {
+    "id": "A6.5",
+    "requirement": "Fresh PostgreSQL, smoke checks and actual generated-secret review",
+    "status": "VERIFIED LOCAL",
+    "implementation": "requirements.lock; .gitignore; Makefile; scripts/tasks.ps1; docker-compose.yml",
+    "evidence": "Dependency/secret checks, prior cold-start/Linux logs, live service health",
+    "qualification": "The current audit preserves existing containers and storage; it does not provision a fresh environment."
+  },
+  {
+    "id": "A7.migrations",
+    "requirement": "Fresh PG16 schema and twice-idempotent seed through one authoritative path",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; ordered db/migrations; db/init.sh; scripts/migrate.py",
+    "evidence": "Clean/CI/cold-start logs and tests/db",
+    "qualification": "Ordered SQL instead of Alembic is a permitted alternative, not an unrecorded waiver. No migrations were run now."
+  },
+  {
+    "id": "A7.1.users",
+    "requirement": "Required users columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.requests",
+    "requirement": "Required requests columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.detection_results",
+    "requirement": "Required detection_results columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.alerts",
+    "requirement": "Required alerts columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.incidents",
+    "requirement": "Required incidents columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.incident_alerts",
+    "requirement": "Required incident_alerts columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.audit_log",
+    "requirement": "Required audit_log columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.data_sources",
+    "requirement": "Required data_sources columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.labelled_samples",
+    "requirement": "Required labelled_samples columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.model_runs",
+    "requirement": "Required model_runs columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.evaluation_metrics",
+    "requirement": "Required evaluation_metrics columns, types, keys, checks and FK actions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/schema.sql; db/migrations; docs/database_schema.md",
+    "evidence": "Live columns/constraints in database_catalog_and_runtime.json; historical DB tests",
+    "qualification": ""
+  },
+  {
+    "id": "A7.1.audit",
+    "requirement": "Append-only monthly audit, partition-compatible composite PK, safe creation and tests",
+    "status": "QUALIFIED",
+    "implementation": "db/schema.sql; tests/db; docs/database_schema.md",
+    "evidence": "Live November/December 2026 partitions; archived immutable-audit tests",
+    "qualification": "Future monthly partition maintenance is manual; no scheduler exists. It is not claimed to have been automated."
+  },
+  {
+    "id": "A7.1.design",
+    "requirement": "ER cardinalities, relational mapping and FDs through 1NF/2NF/3NF/BCNF",
+    "status": "DOCUMENTED + TESTED CONSTRAINTS",
+    "implementation": "docs/er_diagram.md; relational_mapping.md; normalization.md",
+    "evidence": "Documents readable and hashes unchanged; live constraints",
+    "qualification": "Formal normalization reasoning is documentation, not a theorem mechanically proved by pytest. Snapshot/legacy split denormalization is explicitly documented."
+  },
+  {
+    "id": "A7.2.app_rw",
+    "requirement": "Least-privilege app_rw runtime/migration boundary",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/roles.sql; db/grants.sql; app/config.py",
+    "evidence": "Live role attributes/owners and archived permission-negative tests",
+    "qualification": "Runtime API has no migration URL; the current administrative fingerprint connection uses an explicit READ ONLY transaction."
+  },
+  {
+    "id": "A7.2.admin_dba",
+    "requirement": "Least-privilege admin_dba runtime/migration boundary",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/roles.sql; db/grants.sql; app/config.py",
+    "evidence": "Live role attributes/owners and archived permission-negative tests",
+    "qualification": "Runtime API has no migration URL; the current administrative fingerprint connection uses an explicit READ ONLY transaction."
+  },
+  {
+    "id": "A7.2.investigator_ro",
+    "requirement": "Least-privilege investigator_ro runtime/migration boundary",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/roles.sql; db/grants.sql; app/config.py",
+    "evidence": "Live role attributes/owners and archived permission-negative tests",
+    "qualification": "Runtime API has no migration URL; the current administrative fingerprint connection uses an explicit READ ONLY transaction."
+  },
+  {
+    "id": "A7.2.analyst",
+    "requirement": "Original analyst_ro SELECT/views/incident-only update permission contract",
+    "status": "QUALIFIED EXTENSION",
+    "implementation": "db/grants.sql",
+    "evidence": "Live source/catalog and archived column-grant tests",
+    "qualification": "Actual analyst role also reads requests/detections/model/data tables and can update alerts.status/updated_at for dashboard triage. Column-scoped extension is implemented, not the literal minimal grant list; no blanket DDL/DELETE rights are implied."
+  },
+  {
+    "id": "A7.2.rls",
+    "requirement": "Authenticated session-user incident RLS, admin visibility, safe views/tools",
+    "status": "VERIFIED LOCAL",
+    "implementation": "principal_map; permitted_incident; security-barrier views",
+    "evidence": "Live policy/catalog; API 401/403; historical alice/bob tests",
+    "qualification": "Application tokens map to fixed local identities. Investigator remains alice-scoped even for an admin caller."
+  },
+  {
+    "id": "A7.3.requests(ts)",
+    "requirement": "Workload-justified requests(ts) and saved before/after EXPLAIN ANALYZE",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; scripts/benchmark.py; docs/indexing.md",
+    "evidence": "reports/evidence/phase_2/continuation_benchmark; verified bundle",
+    "qualification": "50,000 synthetic records, warm-up and five measured warmed runs; not a universal performance guarantee."
+  },
+  {
+    "id": "A7.3.requests(request_hash)",
+    "requirement": "Workload-justified requests(request_hash) and saved before/after EXPLAIN ANALYZE",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; scripts/benchmark.py; docs/indexing.md",
+    "evidence": "reports/evidence/phase_2/continuation_benchmark; verified bundle",
+    "qualification": "50,000 synthetic records, warm-up and five measured warmed runs; not a universal performance guarantee."
+  },
+  {
+    "id": "A7.3.requests(endpoint,ts)",
+    "requirement": "Workload-justified requests(endpoint,ts) and saved before/after EXPLAIN ANALYZE",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; scripts/benchmark.py; docs/indexing.md",
+    "evidence": "reports/evidence/phase_2/continuation_benchmark; verified bundle",
+    "qualification": "50,000 synthetic records, warm-up and five measured warmed runs; not a universal performance guarantee."
+  },
+  {
+    "id": "A7.3.alerts(created_at) WHERE status='open'",
+    "requirement": "Workload-justified alerts(created_at) WHERE status='open' and saved before/after EXPLAIN ANALYZE",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; scripts/benchmark.py; docs/indexing.md",
+    "evidence": "reports/evidence/phase_2/continuation_benchmark; verified bundle",
+    "qualification": "50,000 synthetic records, warm-up and five measured warmed runs; not a universal performance guarantee."
+  },
+  {
+    "id": "A7.3.incident_alerts(alert_id)",
+    "requirement": "Workload-justified incident_alerts(alert_id) and saved before/after EXPLAIN ANALYZE",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "db/schema.sql; scripts/benchmark.py; docs/indexing.md",
+    "evidence": "reports/evidence/phase_2/continuation_benchmark; verified bundle",
+    "qualification": "50,000 synthetic records, warm-up and five measured warmed runs; not a universal performance guarantee."
+  },
+  {
+    "id": "A7.3.request_fk",
+    "requirement": "Standalone detection_results(request_id) index",
+    "status": "PERMITTED EQUIVALENT",
+    "implementation": "Unique index on (request_id,model_run_id)",
+    "evidence": "Live index definitions; docs/indexing.md",
+    "qualification": "The leftmost prefix serves the workload; a redundant separate index was deliberately omitted. Optional GIN was not justified by a measured JSON workload."
+  },
+  {
+    "id": "A7.4.v_top_attacking_sources",
+    "requirement": "Required analytical view v_top_attacking_sources",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.v_hourly_attack_volume",
+    "requirement": "Required analytical view v_hourly_attack_volume",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.v_incident_summary",
+    "requirement": "Required analytical view v_incident_summary",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.v_detection_accuracy",
+    "requirement": "Required analytical view v_detection_accuracy",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.v_model_comparison",
+    "requirement": "Required analytical view v_model_comparison",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.v_dataset_split_summary",
+    "requirement": "Required analytical view v_dataset_split_summary",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/views.sql; migrations; API report allowlist",
+    "evidence": "91 live API checks and browser analytics",
+    "qualification": "Live v_detection_accuracy is empty: all 14 runtime requests have NULL ground_truth_label; benchmark evaluation lives in evaluation_metrics."
+  },
+  {
+    "id": "A7.4.report_01",
+    "requirement": "Four-plus-table linked joins",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_02",
+    "requirement": "GROUP BY/HAVING",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_03",
+    "requirement": "Correlated subquery",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_04",
+    "requirement": "CTE severity analysis",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_05",
+    "requirement": "Rolling-hour window",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_06",
+    "requirement": "Hourly endpoint dense rank",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_07",
+    "requirement": "Chained incident-timeline CTE",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_08",
+    "requirement": "False-positive rate per model with undefined denominator handling",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_09",
+    "requirement": "LEFT JOIN orphan-alert coverage",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_10",
+    "requirement": "Audit completeness",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_11",
+    "requirement": "M:N alert counts",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.4.report_12",
+    "requirement": "Source/label/split lineage",
+    "status": "VERIFIED LOCAL",
+    "implementation": "db/reports.sql",
+    "evidence": "All 12 allowlisted SQL reports returned 200; browser chained timeline and six views",
+    "qualification": "An empty result is not converted to an invented metric."
+  },
+  {
+    "id": "A7.5.1",
+    "requirement": "Atomic request/detection/alert rollback on deliberate failure",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.2",
+    "requirement": "Mandatory audit failure fails closed",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.3",
+    "requirement": "Optimistic row versions and HTTP409 conflicts",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.4",
+    "requirement": "READ COMMITTED lost-update demonstration",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.5",
+    "requirement": "FOR UPDATE correction",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.6",
+    "requirement": "SERIALIZABLE 40001 and retry",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.7",
+    "requirement": "Fifty concurrent writes and integrity/correlation races",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A7.5.8",
+    "requirement": "FK/status-transition/unauthorized-audit negatives",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "tests/db; tests/integration; tests/security; docs/concurrency.md",
+    "evidence": "Archived full regression XML/logs, hash-verified",
+    "qualification": "Deliberate write/failure/concurrency experiments were not repeated against the preserved RC database."
+  },
+  {
+    "id": "A8.D1",
+    "requirement": "Acquire/verify intended D1 source, provenance, licence and eligibility",
+    "status": "ACQUIRED / RIGHTS UNRESOLVED",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "Original v1 primary CSV, observed columns/labels/hash; source licence UNKNOWN. No raw/derived record/model redistribution cleared."
+  },
+  {
+    "id": "A8.D2",
+    "requirement": "Acquire/verify intended D2 source, provenance, licence and eligibility",
+    "status": "ACQUIRED / INDEPENDENCE LIMITED",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "Original canonical V3 and additional CSVs acquired. Exact/template exclusion leaves one positive; no reliable generalization estimate."
+  },
+  {
+    "id": "A8.D3",
+    "requirement": "Acquire/verify intended D3 source, provenance, licence and eligibility",
+    "status": "PARTIAL ADVERSARIAL CLAIM",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "V5-minus-V3 exact strings are candidate mutations, not proven per-row mutation lineage. MIT source retained locally; positives only after exclusion."
+  },
+  {
+    "id": "A8.D4",
+    "requirement": "Acquire/verify intended D4 source, provenance, licence and eligibility",
+    "status": "ACQUIRED MIRROR / WEAK LABELS",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "Pinned original raw CSIC streams from attributed public mirror, not original official archive. UNKNOWN licence; 63 structural-evidence positives need adjudication."
+  },
+  {
+    "id": "A8.D5",
+    "requirement": "Acquire/verify intended D5 source, provenance, licence and eligibility",
+    "status": "OPTIONAL / DEFERRED",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "No exact authorized IEEE source/account acquired; optional absence is not a successful acquisition."
+  },
+  {
+    "id": "A8.D6",
+    "requirement": "Acquire/verify intended D6 source, provenance, licence and eligibility",
+    "status": "OPTIONAL / INELIGIBLE FORMAT",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "Official checksum/CC BY4.0 verified; 47,463 numeric-feature rows have no query text. Acquired but excluded from text evaluation, not silently substituted."
+  },
+  {
+    "id": "A8.D7",
+    "requirement": "Acquire/verify intended D7 source, provenance, licence and eligibility",
+    "status": "PARTIAL CATEGORY REVIEW",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "MIT reference subset acquired; 51 fenced source lines automatically section-tagged across six categories. No manual tagging/ground truth; no fenced second-order/comment examples in this extraction."
+  },
+  {
+    "id": "A8.D8",
+    "requirement": "Acquire/verify intended D8 source, provenance, licence and eligibility",
+    "status": "PARTIAL ORIGINAL SCOPE",
+    "implementation": "data/manifest.csv; docs/data_acquisition.md; reports/data",
+    "evidence": "20 current source-file hashes; existing acquisition evidence",
+    "qualification": "Nine fixed synthetic fixtures and ten-event live scenario exist. The original sqlmap traffic acquisition was not performed; no realistic sqlmap dataset is claimed."
+  },
+  {
+    "id": "A9.1",
+    "requirement": "Raw hashes and read-only preservation",
+    "status": "PARTIAL CURRENT READ-ONLY PROTECTION",
+    "implementation": "ml/pipeline.py: stage1 chmod applies only to status ACQUIRED",
+    "evidence": "evidence_verification.json records20 matching hashes and file write bits",
+    "qualification": "All19 ACQUIRED source files are read-only; SYNTHETIC data/raw/D8/fixtures.csv retains the user-write bit. Its hash matches and its bytes were not changed. No permission repair was performed under the RC freeze."
+  },
+  {
+    "id": "A9.2",
+    "requirement": "Observed columns/dtypes/counts/nulls/labels/encoding and samples",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.3",
+    "requirement": "Harmonized payload/label/source/row schema",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.4",
+    "requirement": "Explicit binary label mapping",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.5",
+    "requirement": "Empty/null logging",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.6",
+    "requirement": "UTF-8/normalized encoding and separate decoded copy",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.7",
+    "requirement": "Stored SQL punctuation/case preservation",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.8",
+    "requirement": "Exact deduplication with trace",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.9",
+    "requirement": "Conflict policy and traceable exclusion",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.10",
+    "requirement": "Literal/number template grouping",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.11",
+    "requirement": "Cross-source group exclusion",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.12",
+    "requirement": "Class ratios; no pre-split oversampling",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.13",
+    "requirement": "Group-aware primary 70/15/15 split",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.14",
+    "requirement": "Separate held-out/adversarial scopes",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.15",
+    "requirement": "Repeatable DB load with active snapshot counts",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.16",
+    "requirement": "Zero exact/template overlap report",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "dvc.yaml; ml/pipeline.py; supporting ml modules",
+    "evidence": "Saved stage logs; clean reproduction; current data SHA and DB splits",
+    "qualification": "No DVC repro/data loading was run in this audit; those commands can write outputs/database state."
+  },
+  {
+    "id": "A9.review",
+    "requirement": "100 D1/D2 rows per class manually reviewed, observed label error rate",
+    "status": "PARTIAL",
+    "implementation": "ml/profile_data.py; reports/data/profiles",
+    "evidence": "Automated queues of 200 per source; human_status=PENDING",
+    "qualification": "Human-verified count is zero and label-error rate unavailable. Rule disagreement is automated screening, not manual label adjudication. The prompt permits automatic review where feasible but this does not establish human-approved labels."
+  },
+  {
+    "id": "A9.adversarial_flag",
+    "requirement": "Literal is_adversarial=1 tag for D3",
+    "status": "REPRESENTATION DEVIATION",
+    "implementation": "ml/pipeline.py; processed schema",
+    "evidence": "source inspection and existing parquet metadata",
+    "qualification": "Representation is split=adversarial plus category=adversarial_candidate; no literal is_adversarial column is provided."
+  },
+  {
+    "id": "A9.context",
+    "requirement": "D4 HTTP method/URL/query/body context retained and SQLi-only evidence used",
+    "status": "QUALIFIED",
+    "implementation": "ml/csic.py; ml/pipeline.py",
+    "evidence": "Parser tests, source profile and current artifact hash",
+    "qualification": "Parser extracts method/URL but the unified text table keeps payload/source/row/category rather than all context columns; labels are heuristic, not human truth."
+  },
+  {
+    "id": "A10.rules",
+    "requirement": "All eight SQLi marker categories with explainable IDs/weights/spans and SQL-aware tokens",
+    "status": "VERIFIED HISTORICALLY + READ-ONLY INFERENCE",
+    "implementation": "app/detection/rules.py",
+    "evidence": "Category unit evidence and readonly_inference.json",
+    "qualification": "Second-order detection is a marker; no full stored multi-stage exploit was implemented/proved."
+  },
+  {
+    "id": "A10.fit",
+    "requirement": "Character TF-IDF/Logistic Regression train-only fitting with negative non-train fit tests",
+    "status": "VERIFIED",
+    "implementation": "ml/train.py; tests/unit/test_model.py",
+    "evidence": "Verified source/metadata hashes and archived tests",
+    "qualification": "Training was not run now."
+  },
+  {
+    "id": "A10.selection",
+    "requirement": "Validation-only n-gram/class-weight/hybrid-weight and flag-threshold selection",
+    "status": "VERIFIED WITH LIMITED SEARCH",
+    "implementation": "ml/train.py; models/metadata.json",
+    "evidence": "Frozen selection metadata; code inspection",
+    "qualification": "Search is two n-gram ranges, two class-weight choices, two rule weights; not an exhaustive model study. ML-only uses the selected shared classifier and its own validation-selected flag threshold."
+  },
+  {
+    "id": "A10.reject",
+    "requirement": "Choose decision thresholds on validation",
+    "status": "PARTIAL",
+    "implementation": "ml/train.py: thresholds.reject=max(0.7,flag)",
+    "evidence": "Actual frozen reject=0.7, flag=0.075, ml_flag=0.125, rules_flag=0.35",
+    "qualification": "Only flag/ML-flag thresholds are validation-selected. Reject 0.70 and rules flag 0.35 are policy constants. Saying all decision thresholds were validation-tuned overstates the implementation."
+  },
+  {
+    "id": "A10.config",
+    "requirement": "Weights/policy in config with saved thresholds and rationale",
+    "status": "QUALIFIED",
+    "implementation": "config/detection.yaml; config/thresholds.json; models/metadata.json; docs/decisions.md",
+    "evidence": "Current hashes and runtime hybrid status",
+    "qualification": "config/detection.yaml still labels initial defaults; it is the rules fallback. Trusted model metadata overrides the runtime hybrid policy."
+  },
+  {
+    "id": "A10.trust",
+    "requirement": "Versioned pipeline, hash-before-load, compatibility and distinct rules fallback",
+    "status": "VERIFIED",
+    "implementation": "app/detection/ml_model.py; scoring.py; config/model_trust.json",
+    "evidence": "Current artifact/metadata trust; archived corruption/mode tests",
+    "qualification": "Hash establishes identity of the trusted local artifact, not copyright clearance or a public signature."
+  },
+  {
+    "id": "A10.provenance",
+    "requirement": "Model Git SHA, seeds, split/data fingerprint and version registered",
+    "status": "QUALIFIED",
+    "implementation": "models/metadata.json; model_runs; ml/register.py",
+    "evidence": "Current source-training SHA, dirty flag, data hash and source fingerprint",
+    "qualification": "Original artifact records Git132b339 with git_dirty=true. Clean5ddac95 reproduced its bytes. Do not call it a model trained from a pristine final a7e8c96 checkout."
+  },
+  {
+    "id": "A10.once",
+    "requirement": "Untouched held-out data evaluated once after policy freeze",
+    "status": "QUALIFIED PROTOCOL",
+    "implementation": "ml/evaluation.py; training/evaluation history",
+    "evidence": "Legacy output, protocol2 and clean reproduction retained",
+    "qualification": "The legacy fixed-0.5 baseline was followed by protocol2 using the preselected validation flag. This is not a single original evaluation protocol. Model/policy hashes stayed frozen and no evidence of test-driven tuning was found. A12 itself requires clean reproduction; repeating an unchanged evaluation for that purpose is not, by itself, a defect or waiver."
+  },
+  {
+    "id": "A10.metrics",
+    "requirement": "Accuracy/precision/recall/F1/FPR/FNR/AUC/confusion/ROC/PR/baselines/ablation/latency with true denominators",
+    "status": "VERIFIED OUTPUT / LIMITED INFERENCE",
+    "implementation": "reports/metrics/...-protocol2; evaluation_metrics",
+    "evidence": "All five scopes and 30 figure endpoints read successfully",
+    "qualification": "D2 n=1; D3 all positives; D4 weak labels/poor transfer. D1 hybrid FPR5.91% is not the validation FPR. Synthetic cases are separate. Latency excludes DB/network/deserialization and uses <=256 samples/scope."
+  },
+  {
+    "id": "A10.categories",
+    "requirement": "Per-category recall for actual SQLi threat categories",
+    "status": "PARTIAL REAL-DATA COVERAGE",
+    "implementation": "ml/evaluation.py; frozen scope JSON",
+    "evidence": "Available category fields and synthetic category metrics",
+    "qualification": "Authentic D1/D2 are mostly unknown categories, D3 candidate mutations and D4 structural evidence. All eight named categories are covered by controlled fixtures, not an independently adjudicated real benchmark."
+  },
+  {
+    "id": "A10.error_analysis",
+    "requirement": "Twenty FP/FN examples per mode/scope (or all fewer), with explanations",
+    "status": "QUALIFIED",
+    "implementation": "Frozen *_fp.csv and *_fn.csv",
+    "evidence": "Saved counts and SHA-verified local evidence",
+    "qualification": "Examples exist locally, but notes are generic hypotheses rather than case-by-case adjudication. Excluded from the portable manifest because they contain derived dataset records."
+  },
+  {
+    "id": "A11.API.POST/api/requests/evaluate",
+    "requirement": "POST /api/requests/evaluate",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.GET/api/requests",
+    "requirement": "GET /api/requests",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.GET/api/alerts",
+    "requirement": "GET /api/alerts",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.PATCH/api/alerts/{id}",
+    "requirement": "PATCH /api/alerts/{id}",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.POST/api/incidents",
+    "requirement": "POST /api/incidents",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.GET/api/incidents",
+    "requirement": "GET /api/incidents",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.PATCH/api/incidents/{id}",
+    "requirement": "PATCH /api/incidents/{id}",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.GET/api/reports/{name}",
+    "requirement": "GET /api/reports/{name}",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.GET/health",
+    "requirement": "GET /health",
+    "status": "VERIFIED CONTRACT / HISTORICAL WRITES",
+    "implementation": "app/routes.py; app/services.py; app/schemas.py",
+    "evidence": "api_checks.json and archived integration tests",
+    "qualification": "This audit executes GET/read-only tools and rejection paths only. Successful evaluate/create/status changes are deliberately not repeated."
+  },
+  {
+    "id": "A11.API.safety",
+    "requirement": "Bounded input, pagination, authenticated roles, idempotency, privacy, atomic audit and failure handling",
+    "status": "VERIFIED LOCAL + ARCHIVED NEGATIVES",
+    "implementation": "app; db; tests/integration/security",
+    "evidence": "Live 401/403/404/422, role tests, archived rollback/conflict/outage tests",
+    "qualification": "Static tokens represent local identities; there is no production user identity provider. No new production identity system is an original mandatory requirement."
+  },
+  {
+    "id": "A11.prevention",
+    "requirement": "Actual same-fixture protected/lab comparison with independent binding and integrity proof",
+    "status": "VERIFIED BOUNDED STUDY",
+    "implementation": "scripts/prevention.py; reports/prevention_results.csv",
+    "evidence": "Existing nine-case CSV and isolation evidence verified",
+    "qualification": "Two actual hidden-row exposures in lab, zero protected exposures. Docker internal bridge suppressed host publication; HTTP used container loopback via exec. Lab is stopped and was not rerun. No full second-order exploit or sqlmap campaign implied."
+  },
+  {
+    "id": "A11.UI.Overview",
+    "requirement": "Database-backed Overview section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Live Playground",
+    "requirement": "Database-backed Live Playground section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Alert Queue",
+    "requirement": "Database-backed Alert Queue section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Incident Workbench",
+    "requirement": "Database-backed Incident Workbench section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Analytics",
+    "requirement": "Database-backed Analytics section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Model Evaluation",
+    "requirement": "Database-backed Model Evaluation section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Dataset Management",
+    "requirement": "Database-backed Dataset Management section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.Audit Evidence",
+    "requirement": "Database-backed Audit Evidence section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.UI.AI Investigator",
+    "requirement": "Database-backed AI Investigator section",
+    "status": "VERIFIED READ-ONLY NOW",
+    "implementation": "dashboard/workbench.py",
+    "evidence": "browser_checks.json and new screenshots",
+    "qualification": "Write buttons inspected but not submitted; original control/write evidence is retained. Nine sections are a compatible extension of the six requested areas."
+  },
+  {
+    "id": "A11.AI.get_incident",
+    "requirement": "Allowlisted typed read-only get_incident",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app/investigator.py; investigator_ro",
+    "evidence": "Live tool calls, matching citation IDs, read-only transaction and historical security tests",
+    "qualification": "Offline deterministic provider is explicitly allowed; external LLM is optional and not configured. Investigator is fixed to alice scope."
+  },
+  {
+    "id": "A11.AI.list_alerts_for_incident",
+    "requirement": "Allowlisted typed read-only list_alerts_for_incident",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app/investigator.py; investigator_ro",
+    "evidence": "Live tool calls, matching citation IDs, read-only transaction and historical security tests",
+    "qualification": "Offline deterministic provider is explicitly allowed; external LLM is optional and not configured. Investigator is fixed to alice scope."
+  },
+  {
+    "id": "A11.AI.get_request_meta",
+    "requirement": "Allowlisted typed read-only get_request_meta",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app/investigator.py; investigator_ro",
+    "evidence": "Live tool calls, matching citation IDs, read-only transaction and historical security tests",
+    "qualification": "Offline deterministic provider is explicitly allowed; external LLM is optional and not configured. Investigator is fixed to alice scope."
+  },
+  {
+    "id": "A11.AI.get_timeline",
+    "requirement": "Allowlisted typed read-only get_timeline",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app/investigator.py; investigator_ro",
+    "evidence": "Live tool calls, matching citation IDs, read-only transaction and historical security tests",
+    "qualification": "Offline deterministic provider is explicitly allowed; external LLM is optional and not configured. Investigator is fixed to alice scope."
+  },
+  {
+    "id": "A11.AI.trust",
+    "requirement": "Retrieved evidence never changes tools; facts/hypotheses/actual IDs and access restrictions",
+    "status": "VERIFIED LOCAL",
+    "implementation": "app/investigator.py; typed QUERIES",
+    "evidence": "Current summary/timeline citation equality; arbitrary-tool/UUID/role rejections",
+    "qualification": "An event decision is not proof of exploitation; hypotheses remain qualified."
+  },
+  {
+    "id": "A11.Docker",
+    "requirement": "Pinned compatible images, normal readiness, lab off, cold-start/restart/storage proof",
+    "status": "VERIFIED HISTORICALLY + CURRENT HEALTH",
+    "implementation": "docker-compose.yml; Dockerfile",
+    "evidence": "Current service inspection/source hashes and prior cold/recovery logs",
+    "qualification": "Existing normal services already running; no restart/build/up was needed now. One-shot initializer is intentionally not rerun by this audit."
+  },
+  {
+    "id": "A11.DVC",
+    "requirement": "Data/model DVC tracking, safe local cache, no raw/model/secret Git content",
+    "status": "VERIFIED LOCAL METADATA",
+    "implementation": "dvc.yaml; dvc.lock; raw_sources.dvc; .gitignore",
+    "evidence": "Artifact/source hashes and archived authorized-cache restoration",
+    "qualification": "No DVC remote supplied: local-cache-only is explicitly permitted. Portable export excludes data/model/cache; it is not a self-contained hybrid data bundle."
+  },
+  {
+    "id": "A11.CI",
+    "requirement": "GitHub Actions lint/Postgres tests/build/DVC dry run, typecheck if configured",
+    "status": "LOCAL EQUIVALENTS / HOSTED DEFERRED",
+    "implementation": ".github/workflows/ci.yml",
+    "evidence": "Archived Linux74/build/actual synthetic CI results; current dependency/style checks",
+    "qualification": "No authorized remote/run exists. No hosted GitHub execution or code signing was performed. Typecheck was not configured and is conditional, not a missing mandatory check."
+  },
+  {
+    "id": "A12.clean",
+    "requirement": "Clean clone/new venv/disposable PG full workflow and real application demo",
+    "status": "PARTIAL FINAL-REVISION PROVENANCE",
+    "implementation": "scripts/continuation_regression.py",
+    "evidence": "Verified 5ddac95 clean run, byte-identical model and same frozen metric counts",
+    "qualification": "The clean source revision is 5ddac95, not final a7e8c96. Windows Python equivalents are permitted by A4.1 and resuming repaired gates is permitted self-repair, not a waiver. Final UI/image was separately tested74 and all14 current app files match the running image. Core fixtures default to rules mode; dedicated mode/model tests and live hybrid demo are separate, not 74 independent real-data hybrid trials."
+  },
+  {
+    "id": "A12.demo",
+    "requirement": "Benign/all-category burst, incident linkage/analyst triage/dashboard verification",
+    "status": "VERIFIED HISTORICALLY",
+    "implementation": "scripts/demo_simulation.py; prior browser log",
+    "evidence": "Historical ten-event demo and current existing incident1/9 alerts",
+    "qualification": "Current audit/presentation reuses existing records; no replay, insertion, status update, new incident or lab traffic occurs."
+  },
+  {
+    "id": "A12.document.README.md",
+    "requirement": "Required document README.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "README.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/er_diagram.md",
+    "requirement": "Required document docs/er_diagram.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/er_diagram.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/relational_mapping.md",
+    "requirement": "Required document docs/relational_mapping.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/relational_mapping.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/normalization.md",
+    "requirement": "Required document docs/normalization.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/normalization.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/indexing.md",
+    "requirement": "Required document docs/indexing.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/indexing.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/concurrency.md",
+    "requirement": "Required document docs/concurrency.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/concurrency.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/dbms_mapping.md",
+    "requirement": "Required document docs/dbms_mapping.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/dbms_mapping.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/database_schema.md",
+    "requirement": "Required document docs/database_schema.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/database_schema.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/threat_model.md",
+    "requirement": "Required document docs/threat_model.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/threat_model.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/correlation.md",
+    "requirement": "Required document docs/correlation.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/correlation.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/data_acquisition.md",
+    "requirement": "Required document docs/data_acquisition.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/data_acquisition.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/decisions.md",
+    "requirement": "Required document docs/decisions.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/decisions.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/limitations.md",
+    "requirement": "Required document docs/limitations.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/limitations.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.reports/final_report.md",
+    "requirement": "Required document reports/final_report.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "reports/final_report.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/demo_script.md",
+    "requirement": "Required document docs/demo_script.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/demo_script.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.docs/viva_questions.md",
+    "requirement": "Required document docs/viva_questions.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "docs/viva_questions.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.reports/final_summary.md",
+    "requirement": "Required document reports/final_summary.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "reports/final_summary.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.reports/verification_matrix.md",
+    "requirement": "Required document reports/verification_matrix.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "reports/verification_matrix.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.document.reports/evidence_index.md",
+    "requirement": "Required document reports/evidence_index.md",
+    "status": "PRESENT / HASH VERIFIED",
+    "implementation": "reports/evidence_index.md",
+    "evidence": "Existing package verification:22 required docs,58 viva answers",
+    "qualification": "Existing documents are preserved. This audit adds qualifications without silently rewriting their earlier PASS claims."
+  },
+  {
+    "id": "A12.summary",
+    "requirement": "One-page summary, final statuses, metrics/blockers and complete evidence bundle",
+    "status": "QUALIFIED",
+    "implementation": "Existing final_summary.md; evidence_bundle; this audit SUMMARY.md",
+    "evidence": "252 mirrors verified; new concise audit summary",
+    "qualification": "Existing summary is a long Markdown/table report rather than a literal one-page handout. Existing all-PASS labels omit strict exceptions catalogued here."
+  },
+  {
+    "id": "A12.integrity",
+    "requirement": "Final source/diff/secret review and operational URLs; normal services running, lab stopped",
+    "status": "VERIFIED THIS AUDIT",
+    "implementation": "New audit folder only",
+    "evidence": "source_and_database_integrity.json; commands.json; browser/API evidence",
+    "qualification": "No code, dependency, Git commit/tag, trained artifact or application data changed. Final audit artifacts remain outside the frozen commit."
+  },
+  {
+    "id": "A13.1",
+    "requirement": "Owned/local lab only, separate DB/role/internal network/loopback/profile/flag",
+    "status": "VERIFIED SCOPE",
+    "implementation": "docker-compose.yml; vuln_lab; protected SQL; privacy code",
+    "evidence": "Current stopped-lab state, local ports, archived isolation and source audit",
+    "qualification": "The current audit does not enable or contact the lab and does not publish or send any external messages."
+  },
+  {
+    "id": "A13.2",
+    "requirement": "No external attack targets or publicly exposed vulnerable lab",
+    "status": "VERIFIED SCOPE",
+    "implementation": "docker-compose.yml; vuln_lab; protected SQL; privacy code",
+    "evidence": "Current stopped-lab state, local ports, archived isolation and source audit",
+    "qualification": "The current audit does not enable or contact the lab and does not publish or send any external messages."
+  },
+  {
+    "id": "A13.3",
+    "requirement": "Synthetic/anonymized/redacted identifiers, no stored passwords/tokens/raw bodies",
+    "status": "VERIFIED SCOPE",
+    "implementation": "docker-compose.yml; vuln_lab; protected SQL; privacy code",
+    "evidence": "Current stopped-lab state, local ports, archived isolation and source audit",
+    "qualification": "The current audit does not enable or contact the lab and does not publish or send any external messages."
+  },
+  {
+    "id": "A13.4",
+    "requirement": "No malware, arbitrary scanning or exploit tooling outside fixed local fixtures",
+    "status": "VERIFIED SCOPE",
+    "implementation": "docker-compose.yml; vuln_lab; protected SQL; privacy code",
+    "evidence": "Current stopped-lab state, local ports, archived isolation and source audit",
+    "qualification": "The current audit does not enable or contact the lab and does not publish or send any external messages."
+  }
+]
